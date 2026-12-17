@@ -35,6 +35,16 @@ Compare the ratios for $(3,4,4)$ and $(2,4,5)$. In either order we prove the lar
 
 [One-orbital projection PDF](upper24.pdf) · [source](upper24.md) · [rational certificate](verify336.py). The maximum squared volume for $(3,3,6)$ lies in $[84/11,103/12)$. This improves on the dimension bound $24276/2783$ available from the [preceding version](https://github.com/DelicateNorman/pc-90157/tree/d4b98eb6ba60b36cafee8bd5e1474fb8c47ac698). It applies to six of twelve or six of eighteen particles in 24 orbitals. The upper endpoint is **not** the conjectured sharp value. The projection estimate (2) keeps one orbital fixed. Equation (3) gives an occupation constraint for two-particle eigenvectors of any unit even form.
 
+## Two ten-forms in 24 orbitals
+
+[Comparison PDF](ten24.pdf) · [source](ten24.md) · [rational certificate](verify255.py) · [determinant examples](check255.py). For $R=F_{255}/(147/22)$ and $Q=F_{345}/(98/11)$ the comparison is
+
+$$
+Q\ge R(21R-1)/(8R+12).
+$$
+
+Equality requires $R=Q=1$, and in that case all maximizing $(2,5,5)$ triples are paired. A sharp proof for $(3,4,5)$ would therefore settle $(2,5,5)$ too. Unconditionally $147/22\le F_{255}<7.5931$. The previous projection bound was $12103/1518$. Neither triple is claimed sharp unconditionally. The proof combines a projection on two copies of a ten-form with contractions of its reductions. See also the [preceding pin](https://github.com/DelicateNorman/pc-90157/tree/c1294a08174526abd5658ea7388e0aceb3b7fcac).
+
 ## Reading order
 
 Read the papers in table order. The twelve-orbital proof covers the sign exception in the four-form estimate. The sixteen-orbital proof uses the four-form result and supplies the determinant identity used later. The balanced proof uses two bounds on a purity. The mixed proof uses the balanced result, a matrix trace inequality and an exact two-variable polynomial check. For example its cuts retaining four of ten, four of twelve and six of fourteen have traces 210, 495 and 3003 respectively.
@@ -53,6 +63,11 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the 24-orbital comparison involving $(2,5,5)$, both commands use the standard library. The first checks the triangular system, the lift coefficients, both polynomial signs (93 coefficients) and the numerical upper bound. The second checks the contractions against direct transfers between two copies, and uses a polynomial spectral projector on a small example.
+
+    python3 -B verify255.py
+    python3 -B check255.py
 
 For the additional $(3,3,6)$ upper bound, the first command checks the dimension factors, occupation floor, all 164 positive coefficients and both contradiction margins using only rational arithmetic and the standard library. The second is an optional numerical check on complex inputs (NumPy 2.5.5).
 

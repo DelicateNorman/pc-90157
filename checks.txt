@@ -120,3 +120,13 @@ paired trial and all first-slot occupation counts passed
 84/11 8330/759 33320/26059 80/63 6025/792
 case 1 positive coefficients 82 gap 313697029/40788000000 slope 32886097/648900000
 case 2 positive coefficients 82 gap 18905713/20394000000 slope 34522757/259560000
+
+combination of moment rows: 16793/166 16071/11039 0 -2145/1411 0 -1188/581
+number of strings checked 11 F, S2, mass at k=2: 0 0 63710/185983
+number of strings checked 11 F, S2, mass at k=2: 40/15129 3872/5043 7853504/15144129
+paired trial, contracted and extended two-form constants verified
+
+combination of moment rows: 16793/166 16071/11039 0 -2145/1411 0 -1188/581
+5 4 30 positive coefficients, minimum 3493/240
+8 6 63 positive coefficients, minimum 4991694205/130066794
+ratios 247/207 85/69 negative control rejected
