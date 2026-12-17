@@ -51,3 +51,19 @@ squared norm, occupation variance, purity 19952/129605 6949/92575 26941/18515
 weighted slacks 7542 10087
 weighted slacks 5923 7982
 both paired cuts, shifted eigenvalue control and single occupations checked
+
+cut 4 12 trace 495
+cut 8 16 trace 12870
+five positive-coefficient tests passed; false 9/50 variant rejected
+F, variance, two-particle purity, S: 1040/168507 69194/2527605 246226/56169 461396/505521
+F, variance, two-particle purity, S: 5 0 56/5 130/3
+190 columns plus the sum of pairs; transfer checks passed
+
+terminal boxes 262 max bisections 17
+
+interpolation replay {'proved': 166, 'outside': 260}
+
+squared product, S and third-order slack 60139/286896 8134223/1434480 175661/2582064
+squared product, S and third-order slack 14/3 133/5 0
+all three cuts and both transfers on 191 directions passed
+row counts [(6, 13440), (10, 20160), (15, 5040), (21, 120)] columns 184756 top connected
