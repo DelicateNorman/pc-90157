@@ -111,3 +111,12 @@ tangent margin 99377/74360 ; extending the tangent test to 3 fails
 444: F, variance, S, remainder 980/99 0 2632/33 0
 444: F, variance, S, remainder 4/3 0 56/3 896/165
 paired spectrum and disjoint example passed; altered eigenvalue rejected
+
+largest eigenvalue 0.161362865, minimum slack 0.0728314239, wrong factor -1.179641
+four prescribed first orbitals: conditional avoidance factors 17/23 and sum 11
+largest eigenvalue 2.500000000, minimum slack 0.0416666667, wrong factor -1.833333
+paired trial and all first-slot occupation counts passed
+
+84/11 8330/759 33320/26059 80/63 6025/792
+case 1 positive coefficients 82 gap 313697029/40788000000 slope 32886097/648900000
+case 2 positive coefficients 82 gap 18905713/20394000000 slope 34522757/259560000

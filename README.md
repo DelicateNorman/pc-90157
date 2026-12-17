@@ -31,6 +31,10 @@ Compare the ratios for $(3,4,4)$ and $(2,4,5)$. In either order we prove the lar
 
 [Three eight-forms](balanced24.pdf) uses the balanced reduction and the moment identities from the [22-orbital version](https://github.com/DelicateNorman/pc-90157/tree/9945ebe1e380984680071d9d77803fde9769011d). At a nonpaired maximum the two-particle eigenvalues would be below $21/8$, allowing a single tangent inequality. This covers eight of sixteen particles at trace $12870$. The five other cases with sum twelve and at most one entry two, all entries at least two, are still open in this submission.
 
+## Further upper bound in 24 orbitals
+
+[One-orbital projection PDF](upper24.pdf) · [source](upper24.md) · [rational certificate](verify336.py). The maximum squared volume for $(3,3,6)$ lies in $[84/11,103/12)$. This improves on the dimension bound $24276/2783$ available from the [preceding version](https://github.com/DelicateNorman/pc-90157/tree/d4b98eb6ba60b36cafee8bd5e1474fb8c47ac698). It applies to six of twelve or six of eighteen particles in 24 orbitals. The upper endpoint is **not** the conjectured sharp value. The projection estimate (2) keeps one orbital fixed. Equation (3) gives an occupation constraint for two-particle eigenvectors of any unit even form.
+
 ## Reading order
 
 Read the papers in table order. The twelve-orbital proof covers the sign exception in the four-form estimate. The sixteen-orbital proof uses the four-form result and supplies the determinant identity used later. The balanced proof uses two bounds on a purity. The mixed proof uses the balanced result, a matrix trace inequality and an exact two-variable polynomial check. For example its cuts retaining four of ten, four of twelve and six of fourteen have traces 210, 495 and 3003 respectively.
@@ -49,6 +53,11 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the additional $(3,3,6)$ upper bound, the first command checks the dimension factors, occupation floor, all 164 positive coefficients and both contradiction margins using only rational arithmetic and the standard library. The second is an optional numerical check on complex inputs (NumPy 2.5.5).
+
+    python3 -B verify336.py
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -B check336.py
 
 For the balanced 24-orbital proof, the tangent comparison can be checked directly on paper. These additional checks use only the standard library:
 
