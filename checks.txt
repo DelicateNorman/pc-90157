@@ -1,0 +1,5 @@
+complex test: squared creation and removal norms 1240942 312082
+one-body correction 1785976 wrong signs and missing conjugation rejected
+paired phase test: 495 extremal entries, 144 one-body entries, trace 70 and squared value 12/5
+
+495 by 495: row counts (degree 6,3,1) = (15,240,240); positive square on top block
