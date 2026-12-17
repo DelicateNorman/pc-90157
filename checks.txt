@@ -130,3 +130,12 @@ combination of moment rows: 16793/166 16071/11039 0 -2145/1411 0 -1188/581
 5 4 30 positive coefficients, minimum 3493/240
 8 6 63 positive coefficients, minimum 4991694205/130066794
 ratios 247/207 85/69 negative control rejected
+
+four pair tilts; both projections and sign control passed
+odd-dimensional example saturates overlap budget; cubic normalization correct
+
+balanced cutoff 8281/880 bracket 11369/1970980 margin 634917/6230840
+odd bound 980441/111780 F345 bound 980441/93150 F255 below 37/5
+84/11 980441/93150 1960882/1574235 80/63 1979/264
+case 1 positive coefficients 74 gap 26992223/2230800000 slope 1558399/106470000
+case 2 positive coefficients 74 gap 54194851/4461600000 slope 2238077/21294000

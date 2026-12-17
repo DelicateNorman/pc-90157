@@ -21,6 +21,18 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples through 22 orbitals in the table. The general conjecture remains open here.
 
+## Quantitative stability and improved 24-orbital bounds
+
+[New proof](stability24.pdf) · [source](stability24.md) · [exact arithmetic](verify345.py) · [projection checks](check345.py). Let $c$ be the modulus of the cubic on a unit eight-form divided by the paired maximum, and $P$ its squared overlap with the nearest paired fourth power. If $c\ge39/40$, then $P>24/25$ and $1-P\le(20/13)(1-c)$.
+
+| Half-degrees | Paired trial | New bound on squared maximum | Previous bound |
+|---|---|---|---|
+| $(3,4,5)$ | $98/11$ | $\le 980441/93150$ | $\le8330/759$ |
+| $(2,5,5)$ | $147/22$ | $<37/5$ | $<7.5931$ |
+| $(3,3,6)$ | $84/11$ | $<169/20$ | $<103/12$ |
+
+The three upper bounds use stability, a bilinear estimate in 22 orbitals and an average in 23 orbitals. The latter two also use the comparison and contraction methods of the [preceding version](https://github.com/DelicateNorman/pc-90157/tree/0ca40583a5038e70958732d1e9d54398d4bd14df). All three sharp values remain open here.
+
 ## How the 22-orbital cases fit together
 
 [New paper PDF](sharp22.pdf) · [source](sharp22.md). Divide each maximum by its paired trial value. The [previous paper](compare22.pdf) ([source](compare22.md), [checks](compare22.py), [pin](https://github.com/DelicateNorman/pc-90157/tree/f456c0af0bbc6805dd5ff22d18dd0575b62912a8)) implies the ratio for $(3,3,5)$ never exceeds that for $(3,4,4)$. It also provides two preliminary dimension bounds used in the new argument.
@@ -31,11 +43,11 @@ Compare the ratios for $(3,4,4)$ and $(2,4,5)$. In either order we prove the lar
 
 [Three eight-forms](balanced24.pdf) uses the balanced reduction and the moment identities from the [22-orbital version](https://github.com/DelicateNorman/pc-90157/tree/9945ebe1e380984680071d9d77803fde9769011d). At a nonpaired maximum the two-particle eigenvalues would be below $21/8$, allowing a single tangent inequality. This covers eight of sixteen particles at trace $12870$. The five other cases with sum twelve and at most one entry two, all entries at least two, are still open in this submission.
 
-## Further upper bound in 24 orbitals
+## Earlier bound for two six-forms in 24 orbitals
 
 [One-orbital projection PDF](upper24.pdf) · [source](upper24.md) · [rational certificate](verify336.py). The maximum squared volume for $(3,3,6)$ lies in $[84/11,103/12)$. This improves on the dimension bound $24276/2783$ available from the [preceding version](https://github.com/DelicateNorman/pc-90157/tree/d4b98eb6ba60b36cafee8bd5e1474fb8c47ac698). It applies to six of twelve or six of eighteen particles in 24 orbitals. The upper endpoint is **not** the conjectured sharp value. The projection estimate (2) keeps one orbital fixed. Equation (3) gives an occupation constraint for two-particle eigenvectors of any unit even form.
 
-## Two ten-forms in 24 orbitals
+## Earlier comparison for two ten-forms in 24 orbitals
 
 [Comparison PDF](ten24.pdf) · [source](ten24.md) · [rational certificate](verify255.py) · [determinant examples](check255.py). For $R=F_{255}/(147/22)$ and $Q=F_{345}/(98/11)$ the comparison is
 
@@ -63,6 +75,11 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the new stability theorem and three upper bounds, the first program checks all constants, including the two revised scalar certificates (148 positive coefficients). The second checks the tilted-pair decomposition, the odd-dimensional overlap budget and the cubic normalization on exact examples. Both use only the standard library.
+
+    python3 -B verify345.py
+    python3 -B check345.py
 
 For the 24-orbital comparison involving $(2,5,5)$, both commands use the standard library. The first checks the triangular system, the lift coefficients, both polynomial signs (93 coefficients) and the numerical upper bound. The second checks the contractions against direct transfers between two copies, and uses a polynomial spectral projector on a small example.
 
