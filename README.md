@@ -21,6 +21,16 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples through 22 orbitals in the table. The general conjecture remains open here.
 
+## Occupations of four-forms and eight-fermion states
+
+[Quantitative theorem](occupation.pdf) · [source](occupation.md) · [symbolic checks](occupation.py) · [complex determinant examples](checkocc.py). For $m\ge12$ let $F_m=6(m-2)(m-3)/(m(m-1))$ and $\kappa=(3m-14)/(2(m-1))$. With one-body matrices at particle-number trace, every complex unit four-form satisfies
+
+$$
+F_m-\|X^2\|^2\ge\kappa\|\rho_X-(2/m)I\|_{\rm HS}^2.
+$$
+
+Equality holds precisely at paired powers. A determinant forces the best coefficient to be at most $3(m-3)/(2(m-1))$, so the limiting coefficient $3/2$ is optimal. The note also treats two distinct inputs. If the four-particle reduction of a unit eight-fermion state has largest eigenvalue $\lambda$ at trace $70$, the sum of squared deviations of its one-body occupations from $4/m$ is at most $(4/\kappa+4/\lambda)(F_m-\lambda)$. This last estimate concerns occupations, not state distance.
+
 ## Reducing 24 orbitals to two cuts
 
 [Comparisons and improved bounds](mixedcuts24.pdf) · [source](mixedcuts24.md) · [subdivision](bands24.py) · [independent replay](replay24.py) · [determinant checks](checkmixed24.py). Write $E_{abc}$ for the maximum squared volume divided by the paired trial, minus one. With the [ten-form comparison](ten24.pdf), the two new inequalities yield
@@ -92,6 +102,11 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+The occupation bound has an analytic proof. The first script checks the signed moment substitution and endpoint polynomials in SymPy 1.14.0. The second script uses the standard library to check the complex variation in two directions, paired and determinant endpoints, and an eight-fermion example with two disjoint blocks.
+
+    python3 -B occupation.py
+    python3 -B checkocc.py
 
 For the 24-orbital reduction, the first command checks the bivariate signs in 4 and 14 bands with SymPy 1.14.0. The second independently reconstructs coefficients from integer evaluations. The third checks the caps, cubic tests, complex moments and both transfer identities. The last two need only the standard library. As a negative control, replacing the final divisor 12 in the definition of K by 24 in either certificate should give an undecided box on the first band of either case.
 
