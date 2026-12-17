@@ -1,4 +1,4 @@
-# Yang pairing through eighteen orbitals and for two four-forms in general
+# Yang pairing through eighteen orbitals, two six-forms in twenty orbitals, and two four-forms in general
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -10,10 +10,13 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(2,3,3)$ | 16 | $25/7$ | [Sixteen orbitals PDF](six.pdf) · [source](six.md) |
 | $(3,3,3)$ | 18 | $100/21$ | [Balanced PDF](balanced.pdf) · [source](balanced.md) |
 | $(2,3,4)$ | 18 | $25/6$ | [Mixed PDF](mixed.pdf) · [source](mixed.md) · [certificate](certificate.py) · [second verification](interpolation.py) |
+| $(3,3,4)$ | 20 | $35/6$ | [Twenty orbitals PDF](twenty.pdf) · [source](twenty.md) · [scalar certificate](scalar.py) |
 
-Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through eighteen orbitals**. Indeed the only sorted triples with sum at most nine, minimum at least two and second element at least three are the last three rows. The general conjecture remains open here.
+Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through eighteen orbitals**. Indeed the only sorted triples with sum at most nine, minimum at least two and second element at least three are $(2,3,3)$, $(2,3,4)$ and $(3,3,3)$. In twenty orbitals this submission does not address $(2,3,5)$ or $(2,4,4)$. The general conjecture remains open here.
 
 Read the papers in table order. The twelve-orbital proof covers the sign exception in the four-form estimate. The sixteen-orbital proof uses the four-form result and supplies the determinant identity used later. The balanced proof uses two bounds on a purity. The mixed proof uses the balanced result, a matrix trace inequality and an exact two-variable polynomial check. For example its cuts retaining four of ten, four of twelve and six of fourteen have traces 210, 495 and 3003 respectively.
+
+The twenty-orbital paper builds on the balanced proof and the paired-level decomposition. A nearest-overlap exclusion and two simultaneous weighted removal estimates bound a residual sum over all 190 eigenvectors. It treats six of twelve and six of fourteen fermions at traces 924 and 3003. All the preceding papers are retained from the [eighteen-orbital version](https://github.com/DelicateNorman/pc-90157/tree/401c13ea5a8e85de5c7e21ca47eac34f09631554).
 
 [Work log](log.md) · [Outputs](checks.txt) · [Selected research operations and tool excerpts](trace/actions.jsonl)
 
@@ -25,6 +28,11 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the twenty-orbital scalar lemma, the article gives a direct low-degree polynomial check and the first command here verifies its coefficients by rational interpolation. The second checks occupation, contraction and determinant identities on exact examples:
+
+    python3 -B scalar.py
+    python3 -B twenty.py
 
 Additional consistency checks (not substitutes for the proofs):
 
