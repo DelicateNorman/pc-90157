@@ -1,4 +1,4 @@
-# Yang pairing through 22 orbitals and for two four-forms in general
+# Yang pairing through 22 orbitals, the balanced cut in 24, and two four-forms in general
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -17,14 +17,19 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(3,4,4)$ | 22 | $245/33$ | [Sharp result](sharp22.pdf) · [source](sharp22.md) · [scalar certificate](scalar22.py) |
 | $(2,4,5)$ | 22 | $63/11$ | [Sharp result](sharp22.pdf) · [certificate](boxes22.py) · [second verification](replay22.py) |
 | $(2,3,6)$ | 22 | $56/11$ | [Sharp result](sharp22.pdf) · [certificate](boxes22.py) · [second verification](replay22.py) |
+| $(4,4,4)$ | 24 | $980/99$ | [Balanced 24 PDF](balanced24.pdf) · [source](balanced24.md) · [checks](balanced24.py) |
 
-Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples in the table. The general conjecture remains open here.
+Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples through 22 orbitals in the table. The general conjecture remains open here.
 
 ## How the 22-orbital cases fit together
 
 [New paper PDF](sharp22.pdf) · [source](sharp22.md). Divide each maximum by its paired trial value. The [previous paper](compare22.pdf) ([source](compare22.md), [checks](compare22.py), [pin](https://github.com/DelicateNorman/pc-90157/tree/f456c0af0bbc6805dd5ff22d18dd0575b62912a8)) implies the ratio for $(3,3,5)$ never exceeds that for $(3,4,4)$. It also provides two preliminary dimension bounds used in the new argument.
 
 Compare the ratios for $(3,4,4)$ and $(2,4,5)$. In either order we prove the larger ratio is one. Both arguments then apply, including the equality statements. The comparison paper gives $(3,3,5)$, which in turn supplies the transfer needed for $(2,3,6)$. These steps and all four equality classifications are unconditional.
+
+## The balanced cut in 24 orbitals
+
+[Three eight-forms](balanced24.pdf) uses the balanced reduction and the moment identities from the [22-orbital version](https://github.com/DelicateNorman/pc-90157/tree/9945ebe1e380984680071d9d77803fde9769011d). At a nonpaired maximum the two-particle eigenvalues would be below $21/8$, allowing a single tangent inequality. This covers eight of sixteen particles at trace $12870$. The five other cases with sum twelve and at most one entry two, all entries at least two, are still open in this submission.
 
 ## Reading order
 
@@ -44,6 +49,10 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the balanced 24-orbital proof, the tangent comparison can be checked directly on paper. These additional checks use only the standard library:
+
+    python3 -B balanced24.py
 
 For the **sharp 22-orbital result**, use the following commands. The first checks 56 positive coefficients for (8), the mixed constants, gaps, and trace normalizations. The next two independently verify (14) with different subdivision orders, degrees and basis conversions. Only boxes22.py needs SymPy. The fourth checks exact determinant examples, including complex inputs and the paired equality blocks.
 

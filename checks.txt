@@ -105,3 +105,9 @@ mixed b 4 F, S, B, removal slack 63/11 3976/55 216/55 0
 mixed b 3 F, S, B, removal slack 56/11 144/5 27/11 0
 (2, 3, 6) all cuts, transfers on 232 directions; paired block 165 462 connected
 (3, 3, 5) all cuts, transfers on 232 directions; paired block 165 462 connected
+
+tangent margin 99377/74360 ; extending the tangent test to 3 fails
+
+444: F, variance, S, remainder 980/99 0 2632/33 0
+444: F, variance, S, remainder 4/3 0 56/3 896/165
+paired spectrum and disjoint example passed; altered eigenvalue rejected
