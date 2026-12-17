@@ -1,4 +1,4 @@
-# Yang pairing through twenty orbitals and for two four-forms in general
+# Yang pairing through 22 orbitals and for two four-forms in general
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -13,20 +13,18 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(3,3,4)$ | 20 | $35/6$ | [Twenty orbitals PDF](twenty.pdf) · [source](twenty.md) · [scalar certificate](scalar.py) |
 | $(2,4,4)$ | 20 | $5$ | [Two eight-forms PDF](equal8.pdf) · [source](equal8.md) · [checks](sum244.py) |
 | $(2,3,5)$ | 20 | $14/3$ | [Mixed twenty PDF](mixed20.pdf) · [source](mixed20.md) · [certificate](boxes235.py) · [second verification](replay235.py) |
+| $(3,3,5)$ | 22 | $224/33$ | [Comparison](compare22.pdf) and [sharp result](sharp22.pdf) |
+| $(3,4,4)$ | 22 | $245/33$ | [Sharp result](sharp22.pdf) · [source](sharp22.md) · [scalar certificate](scalar22.py) |
+| $(2,4,5)$ | 22 | $63/11$ | [Sharp result](sharp22.pdf) · [certificate](boxes22.py) · [second verification](replay22.py) |
+| $(2,3,6)$ | 22 | $56/11$ | [Sharp result](sharp22.pdf) · [certificate](boxes22.py) · [second verification](replay22.py) |
 
-Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through twenty orbitals**. Indeed, after sorting, every positive triple of sum at most ten either starts with one, starts with two twos, or is one of the six exceptional triples in the table. The general conjecture remains open here.
+Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples in the table. The general conjecture remains open here.
 
-## Additional bounds in 22 orbitals
+## How the 22-orbital cases fit together
 
-[Comparison paper PDF](compare22.pdf) · [source](compare22.md) · [exact checks](compare22.py). Write $F_{abc}$ for the same squared optimum. The new estimates are **upper bounds, not sharpness claims**:
+[New paper PDF](sharp22.pdf) · [source](sharp22.md). Divide each maximum by its paired trial value. The [previous paper](compare22.pdf) ([source](compare22.md), [checks](compare22.py), [pin](https://github.com/DelicateNorman/pc-90157/tree/f456c0af0bbc6805dd5ff22d18dd0575b62912a8)) implies the ratio for $(3,3,5)$ never exceeds that for $(3,4,4)$. It also provides two preliminary dimension bounds used in the new argument.
 
-$
- 224/33\le F_{335}<157/20,\quad
- 245/33\le F_{344}\le325/33,\quad
- F_{245}\le221/33,\quad F_{236}\le680/121 .
-$
-
-Moreover a strict violation for $(3,3,5)$ would force a larger **relative** violation for $(3,4,4)$. In particular a sharp proof for the latter suffices for both. The note uses the [preceding exact results](https://github.com/DelicateNorman/pc-90157/tree/efbcf0e9f71f2dffe5ccfd1e0ad55c4058d89407) as inputs to a dimension recurrence.
+Compare the ratios for $(3,4,4)$ and $(2,4,5)$. In either order we prove the larger ratio is one. Both arguments then apply, including the equality statements. The comparison paper gives $(3,3,5)$, which in turn supplies the transfer needed for $(2,3,6)$. These steps and all four equality classifications are unconditional.
 
 ## Reading order
 
@@ -34,7 +32,7 @@ Read the papers in table order. The twelve-orbital proof covers the sign excepti
 
 The first twenty-orbital paper builds on the balanced proof and the paired-level decomposition. A nearest-overlap exclusion and two simultaneous weighted removal estimates bound a residual sum over all 190 eigenvectors. It treats six of twelve and six of fourteen fermions at traces 924 and 3003. All the preceding papers are retained from the [eighteen-orbital version](https://github.com/DelicateNorman/pc-90157/tree/401c13ea5a8e85de5c7e21ca47eac34f09631554).
 
-The last two papers both use the $(3,3,4)$ theorem in the [preceding version](https://github.com/DelicateNorman/pc-90157/tree/b83539ac60621a0cf5f5fd65fa4b1ace204cb447). In $(2,4,4)$ the same sum over contractions is computed in two different bases. In $(2,3,5)$ the degrees differ, and a bound on the weighted sum of complementary occupations gives the required estimate.
+The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preceding version](https://github.com/DelicateNorman/pc-90157/tree/b83539ac60621a0cf5f5fd65fa4b1ace204cb447). In $(2,4,4)$ the same sum over contractions is computed in two different bases. In $(2,3,5)$ the degrees differ, and a bound on the weighted sum of complementary occupations gives the required estimate.
 
 [Work log](log.md) · [Outputs](checks.txt) · [Selected research operations and tool excerpts](trace/actions.jsonl)
 
@@ -46,6 +44,15 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the **sharp 22-orbital result**, use the following commands. The first checks 56 positive coefficients for (8), the mixed constants, gaps, and trace normalizations. The next two independently verify (14) with different subdivision orders, degrees and basis conversions. Only boxes22.py needs SymPy. The fourth checks exact determinant examples, including complex inputs and the paired equality blocks.
+
+    python3 -B scalar22.py
+    python3 -B boxes22.py
+    python3 -B replay22.py
+    python3 -B check22.py
+
+For $(2,4,5)$ and $(2,3,6)$, boxes22.py checks 364 and 97 boxes. The standard-library replay proves 271 and 60 boxes and excludes 318 and 97 more respectively. Only the rational inequalities, not numerical searches or sample forms, are used for the proof.
 
 For the comparison in 22 orbitals, run the first command for exact rational checks of the dimension factors, four scalar certificates and summation margins. The second is an optional numerical check of the two-stage basis choice in small dimensions (NumPy 2.5.5).
 

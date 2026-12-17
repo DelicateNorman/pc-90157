@@ -77,3 +77,31 @@ mode 1 row 2 gap 39943539/3454000000 slope 18757623/149150000 86 positive coeffi
 8 orbitals: product sum and averages passed; skipping second change errs by 0.0100449
 10 orbitals: product sum and averages passed; skipping second change errs by 0.00455556
 12 orbitals: product sum and averages passed; skipping second change errs by 0.00474928
+
+245 split 151/567 terminal boxes 364 max bisections 17
+236 split 37/70 terminal boxes 97 max bisections 11
+
+245 interpolation replay {'proved': 271, 'outside': 318}
+236 interpolation replay {'proved': 60, 'outside': 97}
+
+344 12 polynomial tests, 56 positive coefficients; gap 86183/660000
+b 4 S coefficients 18 -11 5 -4 10 q, cut, gap 85/63 151/567 9283/138600
+b 3 S coefficients 12 -7 3 -2 3 q, cut, gap 13/14 37/70 3431/3080
+(2, 3, 6) 56/11 cuts (retained, total, trace) [(4, 10, 210), (4, 16, 1820), (6, 18, 18564)]
+(2, 4, 5) 63/11 cuts (retained, total, trace) [(4, 12, 495), (4, 14, 1001), (8, 18, 43758)]
+(3, 3, 5) 224/33 cuts (retained, total, trace) [(6, 12, 924), (6, 16, 8008)]
+(3, 4, 4) 245/33 cuts (retained, total, trace) [(6, 14, 3003), (8, 16, 12870)]
+
+344: F, variance, S, remainder 1244/124609 1704800/12336291 1378666/1121481 17188094/35513565
+mixed b 4 F, S, B, removal slack 95525/597996 11947543/1793988 235027/1793988 2379241/896994
+
+mixed b 3 F, S, B, removal slack 575669/1790481 3620651/596827 428944/1790481 116392/77847
+sparse complex checks including second variation passed
+344: F, variance, S, remainder 245/33 0 2030/33 0
+(3, 4, 4) all cuts, transfers on 232 directions; paired block 330 330 connected
+mixed b 4 F, S, B, removal slack 63/11 3976/55 216/55 0
+
+(2, 4, 5) all cuts, transfers on 232 directions; paired block 330 462 connected
+mixed b 3 F, S, B, removal slack 56/11 144/5 27/11 0
+(2, 3, 6) all cuts, transfers on 232 directions; paired block 165 462 connected
+(3, 3, 5) all cuts, transfers on 232 directions; paired block 165 462 connected
