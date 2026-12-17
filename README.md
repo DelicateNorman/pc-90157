@@ -1,4 +1,4 @@
-# Yang pairing through 22 orbitals, one remaining inequality in 24, and general results
+# Yang pairing through 24 orbitals, and general results
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -18,14 +18,25 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(2,4,5)$ | 22 | $63/11$ | [Sharp result](sharp22.pdf) · [certificate](boxes22.py) · [second verification](replay22.py) |
 | $(2,3,6)$ | 22 | $56/11$ | [Sharp result](sharp22.pdf) · [certificate](boxes22.py) · [second verification](replay22.py) |
 | $(4,4,4)$ | 24 | $980/99$ | [Balanced 24 PDF](balanced24.pdf) · [source](balanced24.md) · [checks](balanced24.py) |
+| $(3,4,5)$ | 24 | $98/11$ | [Sharp 24 PDF](sharp24.pdf) · [source](sharp24.md) · [certificate](sharp24.txt) |
+| $(3,3,6)$ | 24 | $84/11$ | [Sharp 24](sharp24.pdf) and [comparison](reduction24.pdf) |
+| $(2,3,7)$ | 24 | $60/11$ | [Sharp 24](sharp24.pdf) and [mixed comparisons](mixedcuts24.pdf) |
+| $(2,4,6)$ | 24 | $70/11$ | [Sharp 24](sharp24.pdf) and [mixed comparisons](mixedcuts24.pdf) |
+| $(2,5,5)$ | 24 | $147/22$ | [Sharp 24](sharp24.pdf) and [ten-form comparison](ten24.pdf) |
 
-Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples through 22 orbitals in the table. The general conjecture remains open here.
+Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 24 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
 
-## Only one inequality remains in 24 orbitals
+## How the 24-orbital proof works
 
-[Comparison proof](reduction24.pdf) · [source](reduction24.md) · [exact certificate](verifyreduction.py) · [determinant tests](checkreduction.py). Write $F_{abc}$ for the maximum squared volume. If $F_{345}\le (6/5)F_{336}$, we prove $F_{336}=84/11$ with paired equality. Thus a strict violation at $(3,3,6)$ would force a ratio to the paired prediction more than $36/35$ as large at $(3,4,5)$. Together with the [mixed comparisons](mixedcuts24.pdf), this means **only $(3,4,5)$ can have the largest positive relative violation**. A proof of $F_{345}=98/11$ would settle all 24-orbital inequalities. The sharp values of those five cuts are still open here.
+The [reduction](reduction24.pdf) and [mixed comparisons](mixedcuts24.pdf) show that the largest relative excess over the paired trial could only occur at $(3,4,5)$. The new [proof](sharp24.pdf) rules out a nonpaired maximizer even at the trial value.
 
-| Half-degrees | Paired trial | New upper bound | [Previous bound](https://github.com/DelicateNorman/pc-90157/tree/ebe97fda20f2dcfc37e4c77b7c15ccb93f8bfefb) |
+A simultaneous overlap estimate gives three bounds on two-form creation. Apply them to Gram matrices of contractions of the individual factors and their product. Together with the reductions, this yields twelve positive semidefinite matrices. An integer certificate would then give a nonnegative quantity, yet its constant term and all 38 coefficients on nonnegative weights are strictly negative. This also gives equality cases in the four comparison problems.
+
+## Earlier reduction to one inequality
+
+[Comparison proof](reduction24.pdf) · [source](reduction24.md) · [exact certificate](verifyreduction.py) · [determinant tests](checkreduction.py). The earlier bounds were:
+
+| Half-degrees | Paired trial | Bound in that paper | [Previous bound](https://github.com/DelicateNorman/pc-90157/tree/ebe97fda20f2dcfc37e4c77b7c15ccb93f8bfefb) |
 |---|---|---|---|
 | $(3,3,6)$ | $84/11$ | $<63/8$ | $<8.3$ |
 | $(2,3,7)$ | $60/11$ | $<5.5345$ | $<5.675$ |
@@ -75,7 +86,7 @@ E_{246}\le\frac{90E_{336}+105E_{345}}{322},\qquad
 E_{255}\le\frac{20}{33}E_{345}.
 $$
 
-Any largest positive relative violation in 24 orbitals must occur at $(3,3,6)$ or $(3,4,5)$. Sharp values for those two would imply sharpness with paired equality in the three cases on the left. All five sharp values remain open here. The nonlinear forms of the new comparisons and the [previous stability bounds](https://github.com/DelicateNorman/pc-90157/tree/7ea9fc8f6f6b8f717838f7893859bd5ae58ed61b) give
+Any largest positive relative violation in 24 orbitals must occur at $(3,3,6)$ or $(3,4,5)$. Sharp values for those two would imply sharpness with paired equality in the three cases on the left. The nonlinear forms of the new comparisons and the [previous stability bounds](https://github.com/DelicateNorman/pc-90157/tree/7ea9fc8f6f6b8f717838f7893859bd5ae58ed61b) give
 
 | Half-degrees | Paired trial | Bound in that paper | Projection bound |
 |---|---|---|---|
@@ -92,7 +103,7 @@ Any largest positive relative violation in 24 orbitals must occur at $(3,3,6)$ o
 | $(2,5,5)$ | $147/22$ | $<37/5$ | $<7.5931$ |
 | $(3,3,6)$ | $84/11$ | $<169/20$ | $<103/12$ |
 
-The three upper bounds use stability, a bilinear estimate in 22 orbitals and an average in 23 orbitals. The latter two also use the comparison and contraction methods of the [preceding version](https://github.com/DelicateNorman/pc-90157/tree/0ca40583a5038e70958732d1e9d54398d4bd14df). All three sharp values remain open here.
+The three upper bounds use stability, a bilinear estimate in 22 orbitals and an average in 23 orbitals. The latter two also use the comparison and contraction methods of the [preceding version](https://github.com/DelicateNorman/pc-90157/tree/0ca40583a5038e70958732d1e9d54398d4bd14df).
 
 ## How the 22-orbital cases fit together
 
@@ -102,7 +113,7 @@ Compare the ratios for $(3,4,4)$ and $(2,4,5)$. In either order we prove the lar
 
 ## The balanced cut in 24 orbitals
 
-[Three eight-forms](balanced24.pdf) uses the balanced reduction and the moment identities from the [22-orbital version](https://github.com/DelicateNorman/pc-90157/tree/9945ebe1e380984680071d9d77803fde9769011d). At a nonpaired maximum the two-particle eigenvalues would be below $21/8$, allowing a single tangent inequality. This covers eight of sixteen particles at trace $12870$. The five other cases with sum twelve and at most one entry two, all entries at least two, are still open in this submission.
+[Three eight-forms](balanced24.pdf) uses the balanced reduction and the moment identities from the [22-orbital version](https://github.com/DelicateNorman/pc-90157/tree/9945ebe1e380984680071d9d77803fde9769011d). At a nonpaired maximum the two-particle eigenvalues would be below $21/8$, allowing a single tangent inequality. This covers eight of sixteen particles at trace $12870$.
 
 ## Earlier bound for two six-forms in 24 orbitals
 
@@ -116,7 +127,7 @@ $$
 Q\ge R(21R-1)/(8R+12).
 $$
 
-Equality requires $R=Q=1$, and in that case all maximizing $(2,5,5)$ triples are paired. A sharp proof for $(3,4,5)$ would therefore settle $(2,5,5)$ too. Unconditionally $147/22\le F_{255}<7.5931$. The previous projection bound was $12103/1518$. Neither triple is claimed sharp unconditionally. The proof combines a projection on two copies of a ten-form with contractions of its reductions. See also the [preceding pin](https://github.com/DelicateNorman/pc-90157/tree/c1294a08174526abd5658ea7388e0aceb3b7fcac).
+Equality requires $R=Q=1$, and in that case all maximizing $(2,5,5)$ triples are paired. The sharp result for $(3,4,5)$ now settles $(2,5,5)$ too. Unconditionally $147/22\le F_{255}<7.5931$. The previous projection bound was $12103/1518$. Neither triple is claimed sharp unconditionally. The proof combines a projection on two copies of a ten-form with contractions of its reductions. See also the [preceding pin](https://github.com/DelicateNorman/pc-90157/tree/c1294a08174526abd5658ea7388e0aceb3b7fcac).
 
 ## Reading order
 
@@ -130,7 +141,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the finite step (10)–(11) in the mixed paper use either of these exact implementations:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **sharp 24-orbital result**:
+
+    python3 -B verifysharp24.py
+    python3 -B replaysharp24.py
+    python3 -B checksharp24.py
+
+The first checks the integer certificate [sharp24.txt](sharp24.txt) with exact fractions and the standard library. The second (SymPy 1.14.0) reconstructs all coefficients by triangular inversion, checks the level and overlap constants and tests eight corrupted certificates. The third (standard library) checks the complex cross term and the conjugations by determinant expansion. No numerical solver is required.
+
+For the finite step (10)–(11) in the mixed paper use either of these exact implementations:
 
     python3 -B certificate.py
     python3 -B interpolation.py

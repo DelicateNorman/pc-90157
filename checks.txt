@@ -255,3 +255,33 @@ m, square, odd components 12 3/2 [Fraction(0, 1), Fraction(27, 11), Fraction(225
 m, square, odd components 12 84/11 [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
 all restriction signs and wrong-conjugation control passed
 m, square, odd components 12 480/77 [Fraction(243, 1078), Fraction(79488, 94325), Fraction(5589, 17765)]
+
+6 6 4 -969162989/525126294
+6 8 7 -1189270042/780825045
+6 10 7 -4001475/2288132
+8 8 5 -1751703125/1740124386
+8 10 9 -131344117/104110006
+10 10 6 -5338741063/4060290234
+constant -119360464845353/2450448 overall maximum -1751703125/1740124386
+
+half-degree 3 strict gaps 119/3600 19/720
+half-degree 4 strict gaps 68503/1530000 407/7500
+half-degree 5 strict gaps 27961/331875 57/1250
+level and overlap controls verified
+39 exact coordinates agree; maximum -1751703125/1740124386
+eight bad certificates rejected
+
+6 8 1 (-23122, 0) -23122
+6 8 2 (30228, 0) 30228
+6 8 4 (3706, 0) 3706
+6 10 1 (-11849, 0) -11849
+6 10 2 (32514, 0) 32514
+6 10 4 (11906, 0) 11906
+8 10 1 (-4461, 0) -4461
+8 10 2 (8070, 0) 8070
+8 10 4 (14671, 0) 14671
+paired maps in twelve orbitals, r = 1 entries 60
+paired maps in twelve orbitals, r = 2 entries 270
+paired maps in twelve orbitals, r = 4 entries 1260
+
+15 certificate rows match PDF on 6 pages
