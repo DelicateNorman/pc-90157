@@ -186,3 +186,32 @@ rejected large=4*c+2*x
 
 4/9 302/27 386/81 1/3
 1/2 34 9/2 0
+
+phase test positive coefficients [Fraction(6713, 524288), Fraction(104177, 3276800), Fraction(967917, 8192000), Fraction(1574069, 8192000), Fraction(1633669, 16384000)]
+cubic lower threshold 1825201/198000 tangent margin 832750172389543/607239967125000000
+three spectral intervals passed; upper bound 31028417/3036000
+case 1 positive coefficients 74 gap 1557001/547800000 slope 10789/7470000
+case 2 positive coefficients 74 gap 91011/33200000 slope 1160569/11620000
+ten-form and mixed comparison gaps [Fraction(258000883, 28875396000), Fraction(23, 182910), Fraction(132548837, 36429368800)]
+
+overlap (w - 1)*(15*w - 23)/48
+p0,C,L 973/132 80/63 31028417/25198800
+1 gaps [0.00284228002920774, 0.001444310575635877, 0.13073807228915663] [1557001/547800000, 10789/7470000, 542563/4150000]
+5749/64650 0.08892498066511988
+2 gaps [0.0027412951807228914, 0.09987685025817555, 0.029688072289156625] [91011/33200000, 1160569/11620000, 246411/8300000]
+1557/16790 0.09273377010125075
+
+rejected Q(70,100)*w
+rejected 2510,1000
+rejected 710,10000
+cubic lower threshold 1825201/198000 tangent margin 832750172389543/607239967125000000
+rejected 908,936
+rejected 202450
+rejected 202490
+rejected 56749,10000
+
+normalized moments (third squared, fourth) 0 11/4
+normalized moments (third squared, fourth) 1/2 3/2
+normalized moments (third squared, fourth) 0 33/16
+normalized moments (third squared, fourth) 163850172299/124527876745750 41796254247/15709332250
+conjugate pairing and Hermitian direction passed; unprojected direction rejected

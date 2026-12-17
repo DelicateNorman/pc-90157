@@ -21,6 +21,20 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples through 22 orbitals in the table. The general conjecture remains open here.
 
+## Phase test and five tighter bounds in 24 orbitals
+
+[Proof](phases.pdf) · [source](phases.md) · [exact arithmetic](verifyphases.py) · [independent examples](checkphases.py). For a unit eight-form, a cubic modulus at least $193/200$ of the paired maximum forces squared overlap greater than $47/50$ with some paired fourth power. The proof varies the phases of the twelve pairs. An estimate on a bilinear form in 22 orbitals gives a stronger bound through dimension 23.
+
+| Half-degrees | Paired trial | Upper bound in this version | [Preceding version](https://github.com/DelicateNorman/pc-90157/tree/a93f827796d53f920ff53637f0bab7b42788b69b) |
+|---|---|---|---|
+| $(3,4,5)$ | $98/11$ | $\le31028417/3036000$ | $\le980441/93150$ |
+| $(3,3,6)$ | $84/11$ | $<8.3$ | $<8.45$ |
+| $(2,5,5)$ | $147/22$ | $<7.27$ | $<7.4$ |
+| $(2,3,7)$ | $60/11$ | $<5.675$ | $<5.7241$ |
+| $(2,4,6)$ | $70/11$ | $<6.817$ | $<6.9186$ |
+
+These are bounds on the **squared** maxima, not sharp values.
+
 ## Occupations of four-forms and eight-fermion states
 
 [Quantitative theorem](occupation.pdf) · [source](occupation.md) · [symbolic checks](occupation.py) · [complex determinant examples](checkocc.py). For $m\ge12$ let $F_m=6(m-2)(m-3)/(m(m-1))$ and $\kappa=(3m-14)/(2(m-1))$. With one-body matrices at particle-number trace, every complex unit four-form satisfies
@@ -43,16 +57,16 @@ $$
 
 Any largest positive relative violation in 24 orbitals must occur at $(3,3,6)$ or $(3,4,5)$. Sharp values for those two would imply sharpness with paired equality in the three cases on the left. All five sharp values remain open here. The nonlinear forms of the new comparisons and the [previous stability bounds](https://github.com/DelicateNorman/pc-90157/tree/7ea9fc8f6f6b8f717838f7893859bd5ae58ed61b) give
 
-| Half-degrees | Paired trial | New bound on squared maximum | Projection bound |
+| Half-degrees | Paired trial | Bound in that paper | Projection bound |
 |---|---|---|---|
 | $(2,3,7)$ | $60/11$ | $<5.7241$ | $\le 19380/3289$ |
 | $(2,4,6)$ | $70/11$ | $<6.9186$ | $\le 19950/2783$ |
 
-## Quantitative stability and improved 24-orbital bounds
+## Earlier stability and bounds in 24 orbitals
 
-[New proof](stability24.pdf) · [source](stability24.md) · [exact arithmetic](verify345.py) · [projection checks](check345.py). Let $c$ be the modulus of the cubic on a unit eight-form divided by the paired maximum, and $P$ its squared overlap with the nearest paired fourth power. If $c\ge39/40$, then $P>24/25$ and $1-P\le(20/13)(1-c)$.
+[Stability proof](stability24.pdf) · [source](stability24.md) · [exact arithmetic](verify345.py) · [projection checks](check345.py). Let $c$ be the modulus of the cubic on a unit eight-form divided by the paired maximum, and $P$ its squared overlap with the nearest paired fourth power. If $c\ge39/40$, then $P>24/25$ and $1-P\le(20/13)(1-c)$.
 
-| Half-degrees | Paired trial | New bound on squared maximum | Previous bound |
+| Half-degrees | Paired trial | Bound in that paper | Previous bound |
 |---|---|---|---|
 | $(3,4,5)$ | $98/11$ | $\le 980441/93150$ | $\le8330/759$ |
 | $(2,5,5)$ | $147/22$ | $<37/5$ | $<7.5931$ |
@@ -102,6 +116,11 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the phase test, the first script checks the moment, sine, tangent and spectral inequalities, the 148 coefficients of the six-form argument and the three numerical consequences. The second checks the sample moments by exact enumeration and the two-form identities by complex determinant arithmetic. Both use the standard library.
+
+    python3 -B verifyphases.py
+    python3 -B checkphases.py
 
 The occupation bound has an analytic proof. The first script checks the signed moment substitution and endpoint polynomials in SymPy 1.14.0. The second script uses the standard library to check the complex variation in two directions, paired and determinant endpoints, and an eight-fermion example with two disjoint blocks.
 
