@@ -1,18 +1,27 @@
-# Sharp four-body reduction for eight fermions in twelve orbitals
+# Sharp four-particle reduction of eight fermions in all even dimensions
 
-Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157), by Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-In the notation of the question, $(m,n,k)=(6,4,2)$. The exact maximum eigenvalue is $12/5$ with trace 70, or $6/175$ at trace one. We also classify all pure-state maximizers up to unitary basis change and phase. The comparison is over all complex states. Other parameters remain open here.
+For every $m\ge5$ and arbitrary complex unit four-forms $X,Y$ on $2m$ orbitals, the sharp bound is
 
-[Proof PDF](proof.pdf) · [Source and references](proof.md) · [Work log](log.md) · [Check outputs](checks.txt) · [Research operations](trace/actions.jsonl)
+$$
+ \|X\wedge Y\|^2\le \frac{6(m-2)(m-3)}{m(m-1)}.
+$$
 
-The central observation is that at a diagonal maximizing four-form, multiplying by an adapted two-form gives a six-form. Complementary pairing in that middle degree and a creation/removal identity give both the sharp bound and the equality condition. The last classification step treats nondiagonal triples as well.
+Equality requires normalized squares of the same equal-weight pairing form, up to phases. The right side is the exact maximum of the largest eigenvalue of the four-particle density matrix of eight fermions at trace 70 (divide by 70 at trace one). We also classify its maximizing pure states. This covers $(n,k)=(4,2)$ and permutations of the three half-degrees $(2,2,m-4)$; the general conjecture is not proved here.
 
-No official checker. The proof is analytic. Optional diagnostics in CPython 3.12.3, standard library only, assertions enabled:
+* [Main paper PDF](extension.pdf) · [Source](extension.md). For $m\ge7$ we use a test against the square of a two-form at a maximum, then bound a third moment using the first three moments starting at order zero. The known endpoint $m=5$ is included with a direct proof.
+* [Twelve orbitals PDF](proof.pdf) · [Source](proof.md). For $m=6$ the exact answer is $12/5$ with trace 70, or $6/175$ with trace one. The argument uses complementary pairing in the middle degree. This paper is unchanged from the [initial submission](https://github.com/DelicateNorman/pc-90157/tree/be149724e1907e8b998eed0d8aa2fff5e2ee00cc).
+
+[Work log](log.md) · [Check outputs](checks.txt) · [Selected research operations and tool excerpts](trace/actions.jsonl)
+
+There is no official checker. The proofs are analytic. Optional diagnostics, run in this directory with assertions enabled (CPython 3.12.3, standard library except for SymPy 1.14.0 in the last command):
 
     python3 -B integer.py
     python3 -B blocks.py
+    python3 -B split.py
+    python3 -B algebra.py
 
-The first uses Gaussian integer pairs and the second builds the full flattening by a separate sorting convention. They do not take the place of an upper-bound proof for arbitrary inputs.
+The first two check the twelve-orbital identities and independently reconstruct the reduction. The third tests the full polarized split identity on 8 and 14 orbitals, a nonuniform square test, and the paired reduction on 10, 12, 14, 16, 20 and 32 orbitals. It uses Gaussian integer operations from integer.py. The last checks symbolic identities in the bound and endpoint. These scripts do not certify general optimality.
 
 Text and data CC BY 4.0; code Apache-2.0. Assisted by OpenAI Codex (gpt-6.3-astra xhigh).
