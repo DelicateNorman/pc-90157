@@ -21,6 +21,23 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples through 22 orbitals in the table. The general conjecture remains open here.
 
+## Reducing 24 orbitals to two cuts
+
+[Comparisons and improved bounds](mixedcuts24.pdf) · [source](mixedcuts24.md) · [subdivision](bands24.py) · [independent replay](replay24.py) · [determinant checks](checkmixed24.py). Write $E_{abc}$ for the maximum squared volume divided by the paired trial, minus one. With the [ten-form comparison](ten24.pdf), the two new inequalities yield
+
+$$
+E_{237}\le\frac{105}{223}E_{336},\qquad
+E_{246}\le\frac{90E_{336}+105E_{345}}{322},\qquad
+E_{255}\le\frac{20}{33}E_{345}.
+$$
+
+Any largest positive relative violation in 24 orbitals must occur at $(3,3,6)$ or $(3,4,5)$. Sharp values for those two would imply sharpness with paired equality in the three cases on the left. All five sharp values remain open here. The nonlinear forms of the new comparisons and the [previous stability bounds](https://github.com/DelicateNorman/pc-90157/tree/7ea9fc8f6f6b8f717838f7893859bd5ae58ed61b) give
+
+| Half-degrees | Paired trial | New bound on squared maximum | Projection bound |
+|---|---|---|---|
+| $(2,3,7)$ | $60/11$ | $<5.7241$ | $\le 19380/3289$ |
+| $(2,4,6)$ | $70/11$ | $<6.9186$ | $\le 19950/2783$ |
+
 ## Quantitative stability and improved 24-orbital bounds
 
 [New proof](stability24.pdf) · [source](stability24.md) · [exact arithmetic](verify345.py) · [projection checks](check345.py). Let $c$ be the modulus of the cubic on a unit eight-form divided by the paired maximum, and $P$ its squared overlap with the nearest paired fourth power. If $c\ge39/40$, then $P>24/25$ and $1-P\le(20/13)(1-c)$.
@@ -76,7 +93,13 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
 
-For the new stability theorem and three upper bounds, the first program checks all constants, including the two revised scalar certificates (148 positive coefficients). The second checks the tilted-pair decomposition, the odd-dimensional overlap budget and the cubic normalization on exact examples. Both use only the standard library.
+For the 24-orbital reduction, the first command checks the bivariate signs in 4 and 14 bands with SymPy 1.14.0. The second independently reconstructs coefficients from integer evaluations. The third checks the caps, cubic tests, complex moments and both transfer identities. The last two need only the standard library. As a negative control, replacing the final divisor 12 in the definition of K by 24 in either certificate should give an undecided box on the first band of either case.
+
+    python3 -B bands24.py
+    python3 -B replay24.py
+    python3 -B checkmixed24.py
+
+For the stability theorem and three upper bounds, the first program checks all constants, including the two revised scalar certificates (148 positive coefficients). The second checks the tilted-pair decomposition, the odd-dimensional overlap budget and the cubic normalization on exact examples. Both use only the standard library.
 
     python3 -B verify345.py
     python3 -B check345.py

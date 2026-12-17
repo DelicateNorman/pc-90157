@@ -139,3 +139,29 @@ odd bound 980441/111780 F345 bound 980441/93150 F255 below 37/5
 84/11 980441/93150 1960882/1574235 80/63 1979/264
 case 1 positive coefficients 74 gap 26992223/2230800000 slope 1558399/106470000
 case 2 positive coefficients 74 gap 54194851/4461600000 slope 2238077/21294000
+
+b 3 terminal boxes by band [117, 115, 110, 39]
+4 bands, 381 boxes, maximum depth 11
+b 4 terminal boxes by band [246, 307, 358, 472, 660, 353, 418, 334, 269, 245, 207, 202, 191, 112]
+14 bands, 4374 boxes, maximum depth 20
+
+b 3 by band [210, 203, 194, 65]
+Counter({'outside': 514, 'proved': 158})
+
+b 4 by band [366, 456, 539, 719, 989, 537, 630, 515, 420, 376, 346, 335, 317, 170]
+Counter({'outside': 3817, 'proved': 2898})
+
+bands24.py 3 halved K rejected: undecided box
+replay24.py 3 halved K rejected: undecided box
+bands24.py 4 halved K rejected: undecided box
+replay24.py 4 halved K rejected: undecided box
+
+b 3 cap 19380/3289 comparison test margin 1954439/11472382500
+mixed b 3 F, S, B, removal slack 1282487/3058939 20662136/3058939 72603/235303 3538076/3058939
+
+mixed b 3 F, S, B, removal slack 60/11 675/22 5/2 0
+b 3 all three paired cuts and both transfers passed
+b 4 cap 19950/2783 comparison test margin 1197823993/5623297830000
+mixed b 4 F, S, B, removal slack 474046/2238093 17766446/2238093 293132/2238093 1805996/746031
+mixed b 4 F, S, B, removal slack 70/11 80 45/11 0
+b 4 all three paired cuts and both transfers passed
