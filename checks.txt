@@ -34,3 +34,11 @@ paired F,p,q 100/21 13/2 131/21 sum 305/14 contraction slack 0
 paired eigenvalue polynomial and 154 direction tests passed; altered eigenvalue rejected
 nonfactor phases F,p,q 60/49 2453/882 1031/441 sum 6575/882 contraction slack 120/343
 three disjoint determinants F,p,q 4/3 5 20/3 sum 10 contraction slack 15/7
+
+terminal boxes 237 max bisections 18
+
+interpolation replay {'proved': 165, 'outside': 117}
+H, e, F, gap 13153/8112 1879/2028 2095829/507000 5557/169000 4.133785009861933
+
+paired transfers passed; row counts [(3, 5376), (6, 10080), (10, 3024), (15, 84)] columns 43758 top connected
+noncommuting trace tests passed including zero occupations; diagonal substitution error 0.870663

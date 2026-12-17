@@ -1,38 +1,43 @@
-# Yang pairing for two four-forms and for three six-forms, including all cuts through sixteen orbitals
+# Yang pairing through eighteen orbitals and for two four-forms in general
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-Together with the known two-particle theorem these results cover **all the cases of the problem through sixteen orbitals**. Indeed if all three half-degrees are at least two and their sum is at most eight, then up to permutation either two of them are two, or they are $(2,3,3)$.
+Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the sharp **squared** norm of the top exterior product in the orthonormal determinant convention. The same value is the sharp largest eigenvalue in the question's binomial trace convention. For trace one divide by the trace of the selected cut. Arbitrary complex competitors are allowed. Equality cases are included.
 
-* [Eighteen orbitals PDF](balanced.pdf) · [Source](balanced.md). For half-degrees $(3,3,3)$ the sharp squared product norm of two six-forms is $100/21$, giving the six-of-twelve eigenvalue at trace 924. Two estimates on the purity of the two-particle reduction of a six-form meet at $13/2$. This does not cover $(2,3,4)$.
-* [Sixteen orbitals PDF](six.pdf) · [Source](six.md). In sixteen orbitals the sharp squared product norm for degrees $(4,6)$ and $(6,6)$ is $25/7$. The proof uses a phase-averaged variation and the four-form result below. These cuts have reduction traces 210 and 924 respectively. The equality cases are included.
+| Half-degrees (in any order) | Orbitals | Sharp value | Proof |
+|---|---|---|---|
+| $(2,2,m-4)$ | $2m$, $m\ge5$ | $6(m-2)(m-3)/(m(m-1))$ | [General PDF](extension.pdf) · [source](extension.md); at $m=6$ see [twelve orbitals PDF](proof.pdf) · [source](proof.md) |
+| $(2,3,3)$ | 16 | $25/7$ | [Sixteen orbitals PDF](six.pdf) · [source](six.md) |
+| $(3,3,3)$ | 18 | $100/21$ | [Balanced PDF](balanced.pdf) · [source](balanced.md) |
+| $(2,3,4)$ | 18 | $25/6$ | [Mixed PDF](mixed.pdf) · [source](mixed.md) · [certificate](certificate.py) · [second verification](interpolation.py) |
 
-For every $m\ge5$ and arbitrary complex unit four-forms $X,Y$ on $2m$ orbitals, the sharp bound is
+Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through eighteen orbitals**. Indeed the only sorted triples with sum at most nine, minimum at least two and second element at least three are the last three rows. The general conjecture remains open here.
 
-$$
- \|X\wedge Y\|^2\le \frac{6(m-2)(m-3)}{m(m-1)}.
-$$
+Read the papers in table order. The twelve-orbital proof covers the sign exception in the four-form estimate. The sixteen-orbital proof uses the four-form result and supplies the determinant identity used later. The balanced proof uses two bounds on a purity. The mixed proof uses the balanced result, a matrix trace inequality and an exact two-variable polynomial check. For example its cuts retaining four of ten, four of twelve and six of fourteen have traces 210, 495 and 3003 respectively.
 
-Equality requires normalized squares of the same equal-weight pairing form, up to phases. The right side is the exact maximum of the largest eigenvalue of the four-particle density matrix of eight fermions at trace 70 (divide by 70 at trace one). We also classify its maximizing pure states. This covers $(n,k)=(4,2)$ and permutations of the three half-degrees $(2,2,m-4)$; the general conjecture is not proved here.
+[Work log](log.md) · [Outputs](checks.txt) · [Selected research operations and tool excerpts](trace/actions.jsonl)
 
-* [Main paper PDF](extension.pdf) · [Source](extension.md). For $m\ge7$ we use a test against the square of a two-form at a maximum, then bound a third moment using the first three moments starting at order zero. The known endpoint $m=5$ is included with a direct proof.
-* [Twelve orbitals PDF](proof.pdf) · [Source](proof.md). For $m=6$ the exact answer is $12/5$ with trace 70, or $6/175$ with trace one. The argument uses complementary pairing in the middle degree. This paper is unchanged from the [initial submission](https://github.com/DelicateNorman/pc-90157/tree/be149724e1907e8b998eed0d8aa2fff5e2ee00cc).
+## Verification
 
-[Work log](log.md) · [Check outputs](checks.txt) · [Selected research operations and tool excerpts](trace/actions.jsonl)
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the finite step (10)–(11) in the mixed paper use either of these exact implementations:
 
-There is no official checker. The proofs are analytic. Optional diagnostics, run in this directory with assertions enabled (CPython 3.12.3, standard library except for SymPy 1.14.0 in the last command):
+    python3 -B certificate.py
+    python3 -B interpolation.py
+
+The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+Additional consistency checks (not substitutes for the proofs):
 
     python3 -B integer.py
     python3 -B blocks.py
     python3 -B split.py
+    python3 -B algebra.py
     python3 -B six.py
     python3 -B balanced.py
-    python3 -B algebra.py
+    OPENBLAS_NUM_THREADS=1 python3 -B mixed.py
 
-The first two check the twelve-orbital identities and independently reconstruct the reduction. The third tests the full polarized split identity on 8 and 14 orbitals, a nonuniform square test, and the paired reduction on 10, 12, 14, 16, 20 and 32 orbitals. It uses Gaussian integer operations from integer.py. The last checks symbolic identities in the bound and endpoint. These scripts do not certify general optimality.
+The first two check the twelve-orbital identities and reconstruct the physical reduction. The third uses exact complex arithmetic for the polarized split formula and paired reductions on six sizes. The fourth checks the symbolic gap and the endpoint with SymPy. The fifth and sixth check the six-form estimates and extremal examples. The last reconstructs the mixed transfer and incidence counts, then uses NumPy 2.5.5 to test the matrix bounds on a noncommuting sample with a singular occupation operator.
 
-The fourth script, six.py, checks the mixed reductions, the phase average by interpolation, the transferred columns and the entire six-subset graph. The first three scripts and algebra.py are unchanged from the [two-four-form version](https://github.com/DelicateNorman/pc-90157/tree/f71ea66ff5994587cbe6e4849073a4f0ed043b35).
-
-The fifth script, balanced.py, checks the summed identities on three inputs with uniform one-orbital occupations and verifies the equality spectrum on the phased paired input. The [sixteen-orbital version](https://github.com/DelicateNorman/pc-90157/tree/c096154bc9f8488129c6a3498a6ce2220d44076c) has the same companion papers and their checks.
+Earlier pins: [twelve orbitals](https://github.com/DelicateNorman/pc-90157/tree/be149724e1907e8b998eed0d8aa2fff5e2ee00cc) · [two four-forms](https://github.com/DelicateNorman/pc-90157/tree/f71ea66ff5994587cbe6e4849073a4f0ed043b35) · [sixteen orbitals](https://github.com/DelicateNorman/pc-90157/tree/c096154bc9f8488129c6a3498a6ce2220d44076c) · [balanced eighteen](https://github.com/DelicateNorman/pc-90157/tree/1bc1c306053d612b187fc7ffce79eeca3c8f9ddc). Earlier scope statements describe those papers individually.
 
 Text and data CC BY 4.0; code Apache-2.0. Assisted by OpenAI Codex (gpt-6.3-astra xhigh).
