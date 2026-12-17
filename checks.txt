@@ -67,3 +67,13 @@ squared product, S and third-order slack 60139/286896 8134223/1434480 175661/258
 squared product, S and third-order slack 14/3 133/5 0
 all three cuts and both transfers on 191 directions passed
 row counts [(6, 13440), (10, 20160), (15, 5040), (21, 120)] columns 184756 top connected
+
+dimension bounds: 800/99 325/33 221/33 680/121
+mode 0 row 1 gap 5463/550000 slope 239/380000 86 positive coefficients
+mode 0 row 2 gap 643/100000 slope 1179/1900000 86 positive coefficients
+mode 1 row 1 gap 2187137/69080000 slope 591617/29830000 86 positive coefficients
+mode 1 row 2 gap 39943539/3454000000 slope 18757623/149150000 86 positive coefficients
+
+8 orbitals: product sum and averages passed; skipping second change errs by 0.0100449
+10 orbitals: product sum and averages passed; skipping second change errs by 0.00455556
+12 orbitals: product sum and averages passed; skipping second change errs by 0.00474928

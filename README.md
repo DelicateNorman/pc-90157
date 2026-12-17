@@ -16,6 +16,20 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through twenty orbitals**. Indeed, after sorting, every positive triple of sum at most ten either starts with one, starts with two twos, or is one of the six exceptional triples in the table. The general conjecture remains open here.
 
+## Additional bounds in 22 orbitals
+
+[Comparison paper PDF](compare22.pdf) · [source](compare22.md) · [exact checks](compare22.py). Write $F_{abc}$ for the same squared optimum. The new estimates are **upper bounds, not sharpness claims**:
+
+$
+ 224/33\le F_{335}<157/20,\quad
+ 245/33\le F_{344}\le325/33,\quad
+ F_{245}\le221/33,\quad F_{236}\le680/121 .
+$
+
+Moreover a strict violation for $(3,3,5)$ would force a larger **relative** violation for $(3,4,4)$. In particular a sharp proof for the latter suffices for both. The note uses the [preceding exact results](https://github.com/DelicateNorman/pc-90157/tree/efbcf0e9f71f2dffe5ccfd1e0ad55c4058d89407) as inputs to a dimension recurrence.
+
+## Reading order
+
 Read the papers in table order. The twelve-orbital proof covers the sign exception in the four-form estimate. The sixteen-orbital proof uses the four-form result and supplies the determinant identity used later. The balanced proof uses two bounds on a purity. The mixed proof uses the balanced result, a matrix trace inequality and an exact two-variable polynomial check. For example its cuts retaining four of ten, four of twelve and six of fourteen have traces 210, 495 and 3003 respectively.
 
 The first twenty-orbital paper builds on the balanced proof and the paired-level decomposition. A nearest-overlap exclusion and two simultaneous weighted removal estimates bound a residual sum over all 190 eigenvectors. It treats six of twelve and six of fourteen fermions at traces 924 and 3003. All the preceding papers are retained from the [eighteen-orbital version](https://github.com/DelicateNorman/pc-90157/tree/401c13ea5a8e85de5c7e21ca47eac34f09631554).
@@ -32,6 +46,11 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the comparison in 22 orbitals, run the first command for exact rational checks of the dimension factors, four scalar certificates and summation margins. The second is an optional numerical check of the two-stage basis choice in small dimensions (NumPy 2.5.5).
+
+    python3 -B compare22.py
+    OPENBLAS_NUM_THREADS=1 python3 -B projection.py
 
 For the twenty-orbital scalar lemma, the article gives a direct low-degree polynomial check and the first command here verifies its coefficients by rational interpolation. The second checks occupation, contraction and determinant identities on exact examples:
 
