@@ -29,3 +29,8 @@ complex phase interpolation and mixed checks passed; wrong factors, signs and ad
 mixed traces [1568, 2352, 6888, 4032, 3528] squared product 5600
 paired F = 25/7 120 transfer columns plus the sum of pairs; longitudinal phase equality
 8008 row degrees [(1, 1792), (3, 4480), (6, 1680), (10, 56)] square connected but not positive everywhere
+
+paired F,p,q 100/21 13/2 131/21 sum 305/14 contraction slack 0
+paired eigenvalue polynomial and 154 direction tests passed; altered eigenvalue rejected
+nonfactor phases F,p,q 60/49 2453/882 1031/441 sum 6575/882 contraction slack 120/343
+three disjoint determinants F,p,q 4/3 5 20/3 sum 10 contraction slack 15/7
