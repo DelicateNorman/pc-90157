@@ -1,6 +1,10 @@
-# Sharp four-particle reduction of eight fermions in all even dimensions
+# Yang pairing for two four-forms, and the remaining case through sixteen orbitals
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+Together with the known two-particle theorem these results cover **all the cases of the problem through sixteen orbitals**. Indeed if all three half-degrees are at least two and their sum is at most eight, then up to permutation either two of them are two, or they are $(2,3,3)$.
+
+* [Six-form paper PDF](six.pdf) · [Source](six.md). In sixteen orbitals the sharp squared product norm for degrees $(4,6)$ and $(6,6)$ is $25/7$. The proof uses a phase-averaged variation and the four-form result below. These cuts have reduction traces 210 and 924 respectively. The equality cases are included.
 
 For every $m\ge5$ and arbitrary complex unit four-forms $X,Y$ on $2m$ orbitals, the sharp bound is
 
@@ -20,8 +24,11 @@ There is no official checker. The proofs are analytic. Optional diagnostics, run
     python3 -B integer.py
     python3 -B blocks.py
     python3 -B split.py
+    python3 -B six.py
     python3 -B algebra.py
 
 The first two check the twelve-orbital identities and independently reconstruct the reduction. The third tests the full polarized split identity on 8 and 14 orbitals, a nonuniform square test, and the paired reduction on 10, 12, 14, 16, 20 and 32 orbitals. It uses Gaussian integer operations from integer.py. The last checks symbolic identities in the bound and endpoint. These scripts do not certify general optimality.
+
+The fourth script, six.py, checks the mixed reductions, the phase average by interpolation, the transferred columns and the entire six-subset graph. The first three scripts and algebra.py are unchanged from the [two-four-form version](https://github.com/DelicateNorman/pc-90157/tree/f71ea66ff5994587cbe6e4849073a4f0ed043b35).
 
 Text and data CC BY 4.0; code Apache-2.0. Assisted by OpenAI Codex (gpt-6.3-astra xhigh).

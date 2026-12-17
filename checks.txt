@@ -23,3 +23,9 @@ m = 5..10: (F, coefficient of t in upper bound)
 9 7/2 -1/4
 10 56/15 -1/3
 m=5: both Cauchy deficits and combined bound for b=0,1,2 passed
+
+mixed traces [862500, 1286573, 641172, 120629, 7122] squared product 103592
+complex phase interpolation and mixed checks passed; wrong factors, signs and adjoint rejected
+mixed traces [1568, 2352, 6888, 4032, 3528] squared product 5600
+paired F = 25/7 120 transfer columns plus the sum of pairs; longitudinal phase equality
+8008 row degrees [(1, 1792), (3, 4480), (6, 1680), (10, 56)] square connected but not positive everywhere
