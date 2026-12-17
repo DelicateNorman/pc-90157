@@ -1,4 +1,4 @@
-# Yang pairing through 22 orbitals, the balanced cut in 24, and two four-forms in general
+# Yang pairing through 22 orbitals, one remaining inequality in 24, and general results
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -21,11 +21,31 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 Together with [Yang's known two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **all cuts through 22 orbitals**. Indeed, after sorting, every positive triple of sum at most eleven either starts with one, starts with two twos, or is one of the ten exceptional triples through 22 orbitals in the table. The general conjecture remains open here.
 
-## Phase test and five tighter bounds in 24 orbitals
+## Only one inequality remains in 24 orbitals
+
+[Comparison proof](reduction24.pdf) · [source](reduction24.md) · [exact certificate](verifyreduction.py) · [determinant tests](checkreduction.py). Write $F_{abc}$ for the maximum squared volume. If $F_{345}\le (6/5)F_{336}$, we prove $F_{336}=84/11$ with paired equality. Thus a strict violation at $(3,3,6)$ would force a ratio to the paired prediction more than $36/35$ as large at $(3,4,5)$. Together with the [mixed comparisons](mixedcuts24.pdf), this means **only $(3,4,5)$ can have the largest positive relative violation**. A proof of $F_{345}=98/11$ would settle all 24-orbital inequalities. The sharp values of those five cuts are still open here.
+
+| Half-degrees | Paired trial | New upper bound | [Previous bound](https://github.com/DelicateNorman/pc-90157/tree/ebe97fda20f2dcfc37e4c77b7c15ccb93f8bfefb) |
+|---|---|---|---|
+| $(3,3,6)$ | $84/11$ | $<63/8$ | $<8.3$ |
+| $(2,3,7)$ | $60/11$ | $<5.5345$ | $<5.675$ |
+| $(2,4,6)$ | $70/11$ | $<6.72$ | $<6.817$ |
+
+## Uniform occupations for six-forms
+
+[Constrained theorem](uniform6.pdf) · [source](uniform6.md) · [checks](uniform6.py). In $2m$ orbitals for $m\ge12$, if a unit six-form $X$ has one-body matrix $(3/m)I$, then
+
+$$
+\|X^2\|^2\le\frac{20(m-3)(m-4)(m-5)}{m(m-1)(m-2)}.
+$$
+
+Only paired powers give equality. This concerns the diagonal product with a uniform one-body matrix; it does not assume uniformity for unrestricted optimizers.
+
+## Earlier phase test and bounds in 24 orbitals
 
 [Proof](phases.pdf) · [source](phases.md) · [exact arithmetic](verifyphases.py) · [independent examples](checkphases.py). For a unit eight-form, a cubic modulus at least $193/200$ of the paired maximum forces squared overlap greater than $47/50$ with some paired fourth power. The proof varies the phases of the twelve pairs. An estimate on a bilinear form in 22 orbitals gives a stronger bound through dimension 23.
 
-| Half-degrees | Paired trial | Upper bound in this version | [Preceding version](https://github.com/DelicateNorman/pc-90157/tree/a93f827796d53f920ff53637f0bab7b42788b69b) |
+| Half-degrees | Paired trial | Upper bound in the phase paper | [Preceding version](https://github.com/DelicateNorman/pc-90157/tree/a93f827796d53f920ff53637f0bab7b42788b69b) |
 |---|---|---|---|
 | $(3,4,5)$ | $98/11$ | $\le31028417/3036000$ | $\le980441/93150$ |
 | $(3,3,6)$ | $84/11$ | $<8.3$ | $<8.45$ |
@@ -45,7 +65,7 @@ $$
 
 Equality holds precisely at paired powers. A determinant forces the best coefficient to be at most $3(m-3)/(2(m-1))$, so the limiting coefficient $3/2$ is optimal. The note also treats two distinct inputs. If the four-particle reduction of a unit eight-fermion state has largest eigenvalue $\lambda$ at trace $70$, the sum of squared deviations of its one-body occupations from $4/m$ is at most $(4/\kappa+4/\lambda)(F_m-\lambda)$. This last estimate concerns occupations, not state distance.
 
-## Reducing 24 orbitals to two cuts
+## Earlier reduction to two cuts
 
 [Comparisons and improved bounds](mixedcuts24.pdf) · [source](mixedcuts24.md) · [subdivision](bands24.py) · [independent replay](replay24.py) · [determinant checks](checkmixed24.py). Write $E_{abc}$ for the maximum squared volume divided by the paired trial, minus one. With the [ten-form comparison](ten24.pdf), the two new inequalities yield
 
@@ -116,6 +136,14 @@ No official checker. Use CPython 3.12.3 with assertions enabled, working in this
     python3 -B interpolation.py
 
 The first uses SymPy 1.14.0 for the initial polynomial basis change, then integer bisection. It checks 237 terminal boxes with at most 18 bisections on a path. The second uses only the Python standard library. It computes the signs afresh with rational interpolation at a different degree, reversing the order of the cuts. It proves 165 boxes and excludes 117 others. Neither accepts on the basis of sample values alone.
+
+For the reduction to one inequality and the constrained theorem use the standard library:
+
+    python3 -B verifyreduction.py
+    python3 -B checkreduction.py
+    python3 -B uniform6.py
+
+The first command solves the mixed trace certificate over the rationals, checks the six residuals and the 39, 34, 69 and 73 positive interval coefficients, then verifies the numerical consequences. The second checks the transfer formulas on sparse complex inputs and the paired mixed trace. The third checks the general six-form identity and the contraction used for equality.
 
 For the phase test, the first script checks the moment, sine, tangent and spectral inequalities, the 148 coefficients of the six-form argument and the three numerical consequences. The second checks the sample moments by exact enumeration and the two-form identities by complex determinant arithmetic. Both use the standard library.
 

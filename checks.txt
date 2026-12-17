@@ -215,3 +215,43 @@ normalized moments (third squared, fourth) 1/2 3/2
 normalized moments (third squared, fourth) 0 33/16
 normalized moments (third squared, fourth) 163850172299/124527876745750 41796254247/15709332250
 conjugate pairing and Hermitian direction passed; unprojected direction rejected
+
+mixed: 12 pivots, 6 positive residuals -6683860102515/650480145807976 31271737117257/10284271079968
+dual 22014183690532095/1300960291615952 -214715876307405/14783639677454 -284777663244135/118269117419632 -7199885244655/12212571907462 -706102231489/195401150519392 -174986583930/321383471249 31271737117257/10284271079968 12942662755/321383471249 930879803259/21854076044932 18402071541/10927038022466 11961152785/10284271079968 9452715777/1285533884996
+H, case 84/11 1 positive coefficients 39 gap 2178129/61600000 slope 817/661500
+H, case 84/11 2 positive coefficients 34 gap 2907293/123200000 slope 337021/2646000
+H, case 63/8 1 positive coefficients 69 gap 99469151/1108800000 slope 10061/39690000
+H, case 63/8 2 positive coefficients 73 gap 1036193/693000000 slope 1703399/15876000
+mixed threshold 11069/2000 176593/905277000
+mixed threshold 168/25 71239/646668000
+
+degrees 6 6 nonzero weights 4 odd mass 0
+degrees 6 12 nonzero weights 7 odd mass 105905/452704
+degrees 12 12 nonzero weights 7 odd mass 0
+
+paired p and mixed overlap 75/11 255/22
+
+rejected Q(18,10)
+rejected x*d*d+2*y*d
+rejected range(i)
+rejected Q(280,1000)
+rejected 196065
+rejected 205700
+rejected 110688,20000
+
+0 20*(m - 5)*(m - 4)*(m - 3)/(m*(m - 2)*(m - 1))
+1 (m - 5)*(m - 4)*(4*m**2 - 16*m - 25)/((m + 1)*(2*m - 5)*(2*m - 3))
+2 0
+3 -2*(m - 5)*(m - 2)/((m + 1)*(2*m - 7))
+4 0
+5 -(m - 4)*(m - 3)/(m + 1)
+4*m*(4*m**4 - 72*m**3 + 371*m**2 - 858*m + 765)
+16*m**5 + 672*m**4 + 10700*m**3 + 77640*m**2 + 230004*m + 116208
+
+m, square, odd components 12 34029/96100 [Fraction(11759, 192200), Fraction(28890581, 55497750), Fraction(967060867, 744967200)]
+m, square, odd components 13 24747/68644 [Fraction(26853, 223093), Fraction(1986712, 4341733), Fraction(5832017029, 4519177740)]
+m, square, odd components 18 234472/408321 [Fraction(8245, 45369), Fraction(69606193, 152712054), Fraction(110721480923, 102782562120)]
+m, square, odd components 12 3/2 [Fraction(0, 1), Fraction(27, 11), Fraction(225, 272)]
+m, square, odd components 12 84/11 [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+all restriction signs and wrong-conjugation control passed
+m, square, odd components 12 480/77 [Fraction(243, 1078), Fraction(79488, 94325), Fraction(5589, 17765)]
