@@ -2,11 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 7,200 orbitals onward
+## 32 fermions from 3,200 orbitals onward
+
+[Proof](window32.pdf) · [source](window32.md) · [data 4–6](window32a.json.gz) · [data 7–8](window32b.json.gz) · [polynomial check](verifywindow32.py) · [transfer replay](replaywindow32.py) · [controls](checkwindow32.py) · [finite step test](checkfinite32.py)
+
+For 32 fermions the sharp Yang bound and all equality cases hold at every even cut in **every even dimension from 3,200 on**. The proof applies to complex unit states with no pairing assumption. It covers $1600\le m\le3600$, overlapping the [preceding result](front32.pdf) at the right endpoint and adding 2,000 dimensions. The combined all-cut result at 32 particles covers $17\le m\le27$, $56\le m\le69$ and $m\ge1600$. The gaps are $28\le m\le55$ and $70\le m\le1599$.
+
+The [weighted moment calculation](windowmoment32.py) retains the finite pair count on degrees 31 and 32 and centers the one-body matrix in the first step. The [second calculation](replaywindowmoment32.py) uses Young's inequality on a different subdivision. The polynomial calculation checks 495 identities symbolically, 149,590 coefficient matrices and an additional 200,475 coordinates in transfer variables. Both the finite proof and the independent check apply at the earlier failed sample $m=2262$.
+
+Run in this directory with assertions enabled, Python 3.10+, python-flint and preferably gmpy2. Keep the earlier files for imports and the data compressed.
+
+~~~sh
+python3 -B verifywindow32.py
+python3 -B replaywindow32.py
+python3 -B checkwindow32.py
+python3 -B checkfinite32.py
+~~~
+
+## Earlier threshold of 7,200 orbitals
 
 [Proof](front32.pdf) · [source](front32.md) · [data](front32.json.gz) · [polynomial check](verifyfront32.py) · [transfer replay](replayfront32.py) · [controls](checkfront32.py) · [occupation check](checkmodes32.py)
 
-For 32 fermions in **every even dimension from 7,200 on**, the sharp Yang bound holds for all complex unit states at every even cut. Equality holds precisely for the normalized pairing powers up to a phase and a unitary change of orbitals. The new range adds 36,400 half-dimensions $3600\le m<40000$ to [the previous proof](thirtytwo.pdf). The combined all-cut result now covers $17\le m\le27$, $56\le m\le69$ and $m\ge3600$. This leaves $28\le m\le55$ and $70\le m\le3599$ at this particle count.
+For 32 fermions in **every even dimension from 7,200 on**, the sharp Yang bound holds for all complex unit states at every even cut. Equality holds precisely for the normalized pairing powers up to a phase and a unitary change of orbitals. The new range adds 36,400 half-dimensions $3600\le m<40000$ to [the previous proof](thirtytwo.pdf). The latest proof above extends this range.
 
 The [moment calculation](frontmoment32.py) separates the leading eigenmode and uses an occupation bound on that specific mode. The [second calculation](replaymoment32.py) uses a finer purity grid. The polynomial argument checks 495 identities symbolically and 145,674 coefficient matrices for positive definiteness, with 220,275 additional transfer coordinates checked independently.
 
