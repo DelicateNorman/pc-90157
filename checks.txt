@@ -1764,3 +1764,16 @@ minimum margins, floors times 10^6: [1531, 28432]
 python3 -B checkinner30.py
 paired entries, determinant checks, cap differences, corruptions 4930 168 66 106
 real and imaginary tangents and all common primitive factors checked
+
+30 fermions, m=33,34
+python3 -B verifypurity30.py
+records 12 multipliers, signs, cancellations, null, tangent, sector tests [9902, 4550, 1308, 77, 600, 5112]
+minimum margins, floors times 10^6: [144, 16968]
+python3 -B replaypurity30.py
+12 transfer records; multipliers, signs, coordinates, null and tangent leaves [9902, 4550, 1308, 77, 600]
+minimum margins, floors times 10^6: [144, 16968]
+python3 -B checkpurity30.py
+gap and missing-interval rejections 72
+Cauchy boundary and complement checks 96
+paired rows, determinant checks, cap differences, total corruptions 9896 336 132 192
+tangent signs and all common levels checked
