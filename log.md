@@ -487,3 +487,11 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 14:43–14:48. Completed the 185 consecutive dimensions and prepared the two expansions for a larger threshold. Retained the exact factor one in the permutation. Computed candidate spacings by the odd product.
 * 14:48–14:50. Used auxiliary solutions at 2000 and 3000 to adjust scales. Found ten points with a common excess threshold of 200/100000, including 6000. Verified the eleven interval bounds and compared 10,980 individual projection steps.
 * 14:50–14:53. Reconstructed all identities in raw traces and in transfer coordinates, tested the comparison coefficients and paired spectra, checked altered inputs, and reviewed the constants, earlier lemmas, latest form and three-page proof.
+
+## 18 December 2026 UTC · joint bound for 28 fermions
+
+* 14:55–14:58. Tested exact comparisons and rescaling for the eight-particle cut. The attempted extension did not give the sharp result. Investigated a small excess and joint comparison at four cuts.
+* 14:58–15:01. Included the reverse moves by choosing the worst cut at the given orbital number. Used the stronger auxiliary bounds at degree 26. Checked candidate spacings; changed 435 to 440 to cover the interval ending at 499.
+* 15:01–15:04. Completed all four records at each dimension using nearby multiplier scales. Reconstructed the rows and signs separately in traces and transfer weights.
+* 15:04–15:07. Tested the moves on disjoint determinants, paired examples, modified inputs and omissions. Compared each product with individual projection steps and the limiting formula.
+* 15:07–15:09. Checked the exact sorted triples, the 26-fermion input, trace convention, literature, form and the three-page proof.

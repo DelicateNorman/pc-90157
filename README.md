@@ -2,6 +2,14 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## A joint bound for 28 fermions within two per cent of pairing
+
+[Three-page proof](jointbound28.pdf) · [source](jointbound28.md) · [data](jointbound28.jsonl.gz) · [trace verifier](verifyjointbound28.py) · [independent replay](replayjointbound28.py) · [controls](checkjointbound28.py) · [dimension comparison](projectjointbound28.py)
+
+For every $m>14$ and $1\le r\le13$, the largest eigenvalue at trace $\binom{28}{2r}$ for a complex unit 28-fermion state on $2m$ orbitals is strictly below $51/50$ times the pairing value $\binom{14}r\binom{m-14+r}r/\binom mr$. This improves the uniform factor $47/40$ below. The maximum equals the pairing value for $m\le315$; the new comparison does not settle exact optimality in general beyond 630 orbitals.
+
+The proof selects the largest ratio at the four cuts $r=4,5,6,7$ together. At fourteen half-dimensions it proves the stronger factor $201/200$. The 26-particle auxiliary estimates below allow comparisons between cuts. Orbital deletion then bounds all the gaps and the infinite tail.
+
 ## Every even cut of 26 fermions through 1000 orbitals
 
 [Three-page proof](extend26.pdf) · [source](extend26.md) · [data](extend26.jsonl.gz) · [trace verifier](verifyextend26.py) · [independent replay](replayextend26.py) · [controls](checkextend26.py) · [dimension comparison](projectextend26.py)
@@ -14,7 +22,7 @@ Only the 12/14 split needs the new calculation. It extends the sharp 630-orbital
 
 [Four-page proof](range630.pdf) · [source](range630.md)
 
-For $n=13,14$, $n<m\le315$ and $1\le r<n$, the largest possible eigenvalue at trace $\binom{2n}{2r}$ of the $2r$-particle reduction on arbitrary complex unit $2n$-fermion states in $2m$ orbitals is $\binom nr\binom{m-n+r}r/\binom mr$. The only maximizers are the normalized pairing powers up to phase and unitary change of basis. For 28 fermions in **any** allowed even dimension every even cut has ratio to this expression strictly below $47/40$. Exact optimality for larger dimensions remains open in general.
+For $n=13,14$, $n<m\le315$ and $1\le r<n$, the largest possible eigenvalue at trace $\binom{2n}{2r}$ of the $2r$-particle reduction on arbitrary complex unit $2n$-fermion states in $2m$ orbitals is $\binom nr\binom{m-n+r}r/\binom mr$. The only maximizers are the normalized pairing powers up to phase and unitary change of basis. For 28 fermions in **any** allowed even dimension every even cut has ratio to this expression strictly below $47/40$, now improved to $51/50$ above. Exact optimality for larger dimensions remains open in general.
 
 * First extend twelve out of 26: [data](range26.jsonl.gz) · [trace verifier](verifyrange26.py) · [transfer replay](replayrange26.py).
 * Next extend twelve and then fourteen out of 28: [12/16 data](range28-6.jsonl.gz) · [14/14 data](range28-7.jsonl.gz) · [trace verifier](verifyrange28.py) · [transfer replay](replayrange28.py).
@@ -525,6 +533,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For the **joint 28-fermion comparison**, keep jointbound28.jsonl.gz compressed:
+
+```sh
+python3 -B verifyjointbound28.py
+python3 -B replayjointbound28.py
+python3 -B checkjointbound28.py
+python3 -B projectjointbound28.py
+```
+
+Use Python 3.10 or later with assertions enabled in this directory. Keep verifytwelve28.py, replaytwelve28.py, verifyextend26.py and verifyrange26.py for imports. The standard library suffices; gmpy2 is optional. The 56 records contain 39,256 multipliers. The controls include disjoint determinants and omissions of every individual cut.
 
 For **26 fermions through 1000 orbitals and the global comparison**, keep extend26.jsonl.gz compressed:
 
