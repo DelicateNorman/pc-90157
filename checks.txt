@@ -1645,3 +1645,12 @@ roots 987
 finite 92988
 passed 244816 leaves, depth 22
 24 full-inverse errors and 372 reversed signs detected
+
+26 fermions through 3000 orbitals; global ratio below 2001/2000
+1034 raw identities, multipliers, signs, cancellations [773432, 343288, 103400] cap counts [204, 0, 3000, 3000]
+1034 identities in transfer coordinates: [773432, 343288, 103400]
+225 Johnson comparisons; 195 omitted cross factors rejected
+28952 comparisons; 11000 decimal checks; minimum 1.00102555259379680268005815546077883584542032879238093312505693203991990457576196E-9
+20478 rejections; 5236 paired entries
+34 bridges; 247000 orbital steps; largest square at 36533 125000
+peak of pointwise envelope 58507 1.0004820224172308 limit 1.0004361075406472

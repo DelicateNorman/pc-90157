@@ -2,6 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Twenty-six fermions: exact through 3000 orbitals, uniform error below 0.05%
+
+[Proof](walk26.pdf) · [source](walk26.md) · [certificates](walk26.jsonl.gz) · [raw check](verifywalk26.py) · [transfer check](replaywalk26.py) · [controls](checkwalk26.py) · [dimension bounds](projectwalk26.py)
+
+For arbitrary complex unit states of 26 fermions in $2m$ orbitals, $m>13$, at any even cut $2r$, $1\le r\le12$, the maximum top eigenvalue at trace $\binom{26}{2r}$ lies between
+
+$$
+ f_{m,r}=\binom{13}r\binom{m-13+r}r\bigg/\binom mr
+ \quad\text{and}\quad (2001/2000)f_{m,r}
+$$
+
+with strict upper inequality. For $m\le1500$ it is exactly $f_{m,r}$, attained only by pairing powers up to unitary change of basis and phase. Above that range the only unsettled split here is 12/14. This replaces the former through-1000 and 1% bounds.
+
+The new matrices project orders 8 through 12 on the two short slots. The 1000 consecutive records and 34 auxiliary records are checked twice. Between auxiliary points use inclusion from one direction and deletion from the other. Run these in the repository root with Python 3.10 or later, assertions on, keeping the data compressed. Optional gmpy2 speeds the exact arithmetic. The checkers do not run a numerical optimizer.
+
+~~~sh
+python3 -B verifywalk26.py
+python3 -B replaywalk26.py
+python3 -B checkwalk26.py
+python3 -B projectwalk26.py
+~~~
+
 ## Every cut order: exact at threshold two
 
 [Five-page proof](stencil.pdf) · [source](stencil.md) · [matrix verification](verifystencil.cpp) · [independent path verification](replaystencil.cpp) · [exact controls](auditstencil.py)
@@ -53,7 +75,7 @@ For every $m>14$ and $1\le r\le13$, the largest eigenvalue at trace $\binom{28}{
 
 The proof selects the largest ratio at the four cuts $r=4,5,6,7$ together. At fourteen half-dimensions it proves the stronger factor $201/200$. The 26-particle auxiliary estimates below allow comparisons between cuts. Orbital deletion then bounds all the gaps and the infinite tail.
 
-## Every even cut of 26 fermions through 1000 orbitals
+## Earlier result for 26 fermions through 1000 orbitals
 
 [Three-page proof](extend26.pdf) · [source](extend26.md) · [data](extend26.jsonl.gz) · [trace verifier](verifyextend26.py) · [independent replay](replayextend26.py) · [controls](checkextend26.py) · [dimension comparison](projectextend26.py)
 
