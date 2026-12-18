@@ -1498,3 +1498,24 @@ unrounded spectral minimum 1.919831926767246
 4389 transfer coordinates
 word inequalities and reordered one-body contractions at 8, 9, 23 and 24 particles
 5 paired tests; 25 explicit spectra; 132 rejections
+
+Ten out of 26: polynomial and finite checks
+high threshold 785633/13860 166620767/547109640 1357294901/1094219280 218747/942480
+least final lower bound, multiplicity (Fraction(10669, 5000), 2)
+mixed determinant 1 13 13
+mixed determinant 2 15 40
+cleared 58
+8 199 69 7744 84 54 125
+unrounded minimum 2.134438751831209
+200 transfer nodes; 16800 coefficients; 8694 forward difference blocks
+435 one-mode tests; common contraction checked
+8 1 26 nonzero rank differences
+8 2 31 nonzero rank differences
+24 explicit spectra; 2 rank polynomials; 18 moves; 44 rejections
+372 cases; 216576 multipliers; 74064 positive minors; 31508 coordinates; caps [0, 2, 1114, 1116] edges {45: 5, 44: 17, 43: 350}
+372 identities in transfer coordinates: [216576, 74064, 31508]
+threshold 45 from 28
+threshold 44 from 33
+threshold 43 from 50
+1116 moves; 4092 decimal tests; minimum 1.00260180255777159297570966460659938288659197447644857627195187544627495E-9
+7688 rejections; paired 13..15; complex commutator at 24 and 26 particles

@@ -2,6 +2,14 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Ten out of 26 fermions in every even dimension
+
+[Five-page proof](ten26.pdf) · [source](ten26.md) · [finite data](steps58.jsonl.gz) · [finite verifier](verifysteps58.py) · [replay](replaysteps58.py) · [controls](checksteps58.py) · [polynomials](tail58.json.gz) · [symbolic verifier](verifytail58.py) · [polynomial replay](replaytail58.py) · [further checks](checktail58.py)
+
+For arbitrary complex unit 26-fermion states on $2m$ orbitals, $m>13$, at any cut $2r$ with $1\le r\le12$, $r\notin\{6,7\}$, the sharp maximum at trace $\binom{26}{2r}$ is $\binom{13}r\binom{m-13+r}r/\binom mr$. Only the normalized pairing powers attain this, up to phase and unitary change of basis. The new case is the split into ten and sixteen; the split into twelve and fourteen is not settled here.
+
+The proof uses 372 finite certificates, then one polynomial identity from 800 orbitals on. For the unbounded interval the new spectral estimate contracts both an individual mode and the entire high-eigenvalue subspace. This avoids any dependence on the twelve-particle cut.
+
 ## Every even cut of 24 fermions in every even dimension
 
 [Four-page proof](exact66.pdf) · [source](exact66.md) · [polynomials](exact66.json.gz) · [symbolic verifier](verifyexact66.py) · [transfer replay](replayexact66.py) · [controls](checkexact66.py)
@@ -462,6 +470,19 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **ten out of 26**, keep steps58.jsonl.gz and tail58.json.gz compressed:
+
+```sh
+python3 -B verifysteps58.py
+python3 -B replaysteps58.py
+python3 -B checksteps58.py
+python3 -B verifytail58.py
+python3 -B replaytail58.py
+python3 -B checktail58.py
+```
+
+Python 3.12, python-flint 0.9.0, SymPy 1.14.0, NumPy and optional gmpy2. The finite checks give 216,576 multipliers, 74,064 signs and 31,508 zero coefficients. For the unbounded range expect 199 polynomials, 7,744 coefficient matrices and 84 cancellations, plus 16,800 replay checks.
 
 For **the middle cut of 24 in the unbounded interval**, use the following scripts alongside the middle66 scripts, leaving both sets of data compressed:
 
