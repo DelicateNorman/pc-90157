@@ -2,6 +2,14 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Eight out of 28 fermions through 710 orbitals
+
+[Five-page proof](eight28.pdf) · [source](eight28.md) · [certificates](band410.jsonl.gz) · [trace verifier](verifyband410.py) · [transfer replay](replayband410.py) · [controls](checkband410.py) · [scalar identities](pivot410.py) · [independent determinants](replaypivot410.py)
+
+For arbitrary complex unit 28-fermion states on $2m$ orbitals with $14<m\le355$, at trace 3108105 the maximum at the eight-particle cut is $1001\binom{m-10}4/\binom m4$. The only maximizers are the normalized pairing powers up to phase and unitary change of basis. For larger $m$ the maximum is strictly below $207/199$ times the same expression. Exact optimality above 710 orbitals is not settled here. The cut retaining twenty particles is the transpose.
+
+The proof uses 161 integer certificates, 144 points with a single mixed trace list and a change of one projection in the unbounded range. Theorem 2 gives 175 more triples with the exact value, without a uniqueness claim for those triples.
+
 ## Every even cut of 26 fermions through 352 orbitals
 
 [Four-page proof](cuts67.pdf) · [source](cuts67.md) · [certificates](cuts67.jsonl.gz) · [trace verifier](verifycuts67.py) · [transfer replay](replaycuts67.py) · [controls](checkcuts67.py)
@@ -478,6 +486,18 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **eight out of 28**, leave band410.jsonl.gz compressed and retain the earlier wide8.json:
+
+```sh
+python3 -B verifyband410.py
+python3 -B replayband410.py
+python3 -B checkband410.py
+python3 -B pivot410.py
+python3 -B replaypivot410.py
+```
+
+Python 3.12 with assertions enabled, SymPy 1.14 for pivot410.py and optional gmpy2 for replayband410.py. The two finite verifiers check 99,506 multipliers, 34,553 signs and 14,216 zero coefficients. The scalar programs check 319 identities and two proofs for the infinite interval.
 
 For **twelve out of 26**, leave cuts67.jsonl.gz compressed:
 
