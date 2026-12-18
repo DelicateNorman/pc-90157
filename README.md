@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, a reduction in 28, and general results
+# Yang pairing through 26 orbitals, seven sharp cases in 28, and general results
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -30,10 +30,27 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(3,4,6)$ | 26 | $1470/143$ | [Sharp 26](sharp26.pdf) |
 | $(3,5,5)$ | 26 | $1568/143$ | [Sharp 26](sharp26.pdf) |
 | $(4,4,5)$ | 26 | $1764/143$ | [Sharp 26](sharp26.pdf) |
+| $(2,3,9)$ | 28 | $550/91$ | [Seven sharp cases](upper28.pdf) · [source](upper28.md) |
+| $(2,4,8)$ | 28 | $675/91$ | [Seven sharp cases](upper28.pdf) |
+| $(2,5,7)$ | 28 | $108/13$ | [Seven sharp cases](upper28.pdf) |
+| $(2,6,6)$ | 28 | $112/13$ | [Seven sharp cases](upper28.pdf) |
+| $(3,3,8)$ | 28 | $825/91$ | [Seven sharp cases](upper28.pdf) |
+| $(3,4,7)$ | 28 | $150/13$ | [Seven sharp cases](upper28.pdf) |
+| $(4,4,6)$ | 28 | $2100/143$ | [Seven sharp cases](upper28.pdf) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
 
-## Reduction to two inequalities in 28 orbitals
+## Seven sharp cases and two upper bounds in 28 orbitals
+
+[Proof](upper28.pdf) · [source](upper28.md) · [integer certificates](upper28.json). The seven 28-orbital entries in the table are now **unconditional**, including their equality cases. In particular, all 28-orbital triples with a four-form slot are settled. Writing $R$ for each maximum divided by its paired trial,
+
+$$
+1\le R_{356}<511/500,\qquad 1\le R_{455}<107/100 .
+$$
+
+The trials are $168/13$ and $2268/143$, respectively. These are the only two triples left open here in 28 orbitals. The proof first bounds the largest ratio using the earlier reduction. Each later test uses only the bounds from completed stages for transfers to other triples. A stronger overlap exclusion for the repeated ten-form, and three spectral tests for the last triple, help close the comparisons.
+
+## Earlier reduction to two inequalities in 28 orbitals
 
 [Proof](reduction28.pdf) · [source](reduction28.md) · [integer certificates](reduction28.json). Divide each maximum by the corresponding paired trial value. The largest ratio over all positive triples of sum fourteen equals the larger of the ratios for $(3,5,6)$ and $(4,5,5)$. If the largest ratio exceeds one, only these two triples can attain it. Thus proving the squared maxima are at most $168/13$ and $2268/143$ respectively would settle all 28-orbital inequalities. We have not proved these two bounds.
 
@@ -144,7 +161,7 @@ $$
 Q\ge R(21R-1)/(8R+12).
 $$
 
-Equality requires $R=Q=1$, and in that case all maximizing $(2,5,5)$ triples are paired. The sharp result for $(3,4,5)$ now settles $(2,5,5)$ too. Unconditionally $147/22\le F_{255}<7.5931$. The previous projection bound was $12103/1518$. Neither triple is claimed sharp unconditionally. The proof combines a projection on two copies of a ten-form with contractions of its reductions. See also the [preceding pin](https://github.com/DelicateNorman/pc-90157/tree/c1294a08174526abd5658ea7388e0aceb3b7fcac).
+Equality requires $R=Q=1$, and in that case all maximizing $(2,5,5)$ triples are paired. The sharp result for $(3,4,5)$ now settles $(2,5,5)$ too. The earlier comparison by itself gave $147/22\le F_{255}<7.5931$. The previous projection bound was $12103/1518$. The earlier comparison alone did not establish sharpness. The proof combines a projection on two copies of a ten-form with contractions of its reductions. See also the [preceding pin](https://github.com/DelicateNorman/pc-90157/tree/c1294a08174526abd5658ea7388e0aceb3b7fcac).
 
 ## Reading order
 
@@ -158,7 +175,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **28-orbital reduction**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **seven sharp cases and two bounds in 28 orbitals**:
+
+    python3 -B verifyupper28.py
+    python3 -B replayupper28.py
+    python3 -B checkupper28.py
+
+The first checks sixteen integer lists and twelve scalar rows with exact fractions and interval subdivision. The second (SymPy 1.14.0) independently reconstructs 517 coefficients, checks the scalar rows by real root isolation and tests altered certificates. The third checks complex contractions, the trial spectra and the repeated-slot exclusion. The first and third require only the standard library. No numerical optimizer is needed.
+
+For the **earlier 28-orbital reduction**:
 
     python3 -B verify28.py
     python3 -B replay28.py

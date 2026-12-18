@@ -368,3 +368,56 @@ level spectra, tangency and creation controls verified
 rejected ten raised constant terms
 
 PDF matches 7 level and creation rows, 10 spectral rows, 11 counts and separation floors
+
+A0 20 14 [] 925913554719
+B0 42 28 [] 12341447735240
+C0 42 26 [] 857428248738
+D0 34 20 [] 1475839015199
+E0 38 24 [] 6873189906191
+F0 15 12 [] 23736287200863
+G1 18 11 [(28, 14)] 23083937609435
+G2 18 11 [(28, 15)] 10873200887595
+H1 21 15 [(22, 13)] 5819023684242
+H2 21 13 [(23, 14)] 3293552820682
+I0 30 18 [(37, 16)] 1220216146635
+J1 40 25 [(24, 13)] 2252097685776
+J2 40 24 [(26, 15)] 9263191340220
+K0 42 26 [(22, 7)] 1349386368146
+L1 40 25 [(24, 9), (24, 9), (35, 9)] 36549000341
+L2 40 25 [(31, 11)] 2804129922819
+
+all 517 coordinates agree; final ratios {'455': Fraction(107, 100), '356': Fraction(511, 500), '239': Fraction(1, 1), '248': Fraction(1, 1), '257': Fraction(1, 1), '266': Fraction(1, 1), '338': Fraction(1, 1), '347': Fraction(1, 1), '446': Fraction(1, 1)}
+G1_16 root cells 18
+G2_16 root cells 15
+H1_12 root cells 17
+H2_12 root cells 16
+I0_18 root cells 15
+J1_14 root cells 16
+J2_14 root cells 15
+K0_6 root cells 18
+L1_6 root cells 17
+L1_8 root cells 19
+L1_14 root cells 19
+L2_14 root cells 19
+sixteen altered certificates rejected
+
+level spectra, tangency and creation controls verified
+rejected twelve raised constant terms
+Poly(887/6480*w**2 - 2531/19440*w + 7597/243000, w, domain='QQ') -1575911/9447840000
+
+cross 6 10 6 442
+cross 6 12 6 442
+cross 10 10 8 268448
+cross 10 12 8 442
+cross 10 14 8 1366
+trial 3 5 6 168/13
+trial 4 5 5 2268/143
+trial 2 3 9 550/91
+trial 2 4 8 675/91
+trial 2 5 7 108/13
+trial 2 6 6 112/13
+trial 3 3 8 825/91
+trial 4 4 6 2100/143
+trial 3 4 7 150/13
+
+All twelve stages, two overlap rows, spectral parameters, twelve scalar rows and sixteen margins match the PDF.
