@@ -1,4 +1,4 @@
-# Yang pairing through 28 orbitals and balanced cuts through 72
+# Yang pairing through 28 orbitals, eight more sharp cuts in 30, and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -39,6 +39,14 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(3,5,6)$ | 28 | $168/13$ | [Joint cubic traces](joint28.pdf) · [source](joint28.md) · [certificate](joint28.json) |
 | $(4,4,6)$ | 28 | $2100/143$ | [Seven sharp cases](upper28.pdf) |
 | $(4,5,5)$ | 28 | $2268/143$ | [One-orbital descent](descent.pdf) |
+| $(2,3,10)$ | 30 | $44/7$ | [Weighted comparison](weight30.pdf) |
+| $(2,4,9)$ | 30 | $55/7$ | [Weighted comparison](weight30.pdf) |
+| $(2,5,8)$ | 30 | $9$ | [Weighted comparison](weight30.pdf) |
+| $(2,6,7)$ | 30 | $48/5$ | [Weighted comparison](weight30.pdf) |
+| $(3,3,9)$ | 30 | $880/91$ | [Weighted comparison](weight30.pdf) |
+| $(3,4,8)$ | 30 | $165/13$ | [Weighted comparison](weight30.pdf) |
+| $(3,6,6)$ | 30 | $1008/65$ | [Weighted comparison](weight30.pdf) |
+| $(4,4,7)$ | 30 | $220/13$ | [Weighted comparison](weight30.pdf) |
 | $(5,5,5)$ | 30 | $3024/143$ | [Balanced results](balanced36.pdf) · [source](balanced36.md) |
 | $(5,6,6)$ | 34 | $7623/221$ | [One-orbital descent](descent.pdf) |
 | $(6,6,6)$ | 36 | $10164/221$ | [Balanced results](balanced36.pdf) |
@@ -56,6 +64,16 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 28 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Eight sharp cuts and a reduction to one inequality in 30 orbitals
+
+[Proof](weight30.pdf) · [source](weight30.md) · [required integer certificates](weight30.json). We obtain eight further exact maxima and their equality cases, including all remaining cuts with a four-form slot. For the two cases without sharpness write $R_{357}=F_{357}/(192/13)$ and $R_{456}=F_{456}/(252/13)$ with $F$ the maximum squared volume. We prove
+
+$$
+1\le R_{357}<1003/1000,\qquad R_{357}\le R_{456}<53/50.
+$$
+
+A tie requires both ratios to be one. Thus $F_{456}\le252/13$ would settle every inequality in this dimension. The weighted comparison does not assume sharpness at either of the two open cuts.
 
 ## All cuts in 28 orbitals
 
@@ -222,7 +240,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **last 28-orbital cut**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **30-orbital comparison**:
+
+```sh
+python3 -B verifyweight30.py
+python3 -B replayweight30.py
+python3 -B checkweight30.py
+```
+
+The first (standard library) checks overlap and norm constants, rational pivots, 11 integer certificates, 310 exact cubic cancellations and 11 strictly negative bounds. The second (SymPy 1.14.0) uses polynomial division and complementary strings to reconstruct all 374 weight columns modulo block normalization. The third (standard library) checks ordered complex traces, norming with spectators, paired counts and 1,145 deliberate errors. The search used Clarabel 0.11.1. Only the exact sign calculations are needed for the proof.
+
+For the **last 28-orbital cut**:
 
 ```sh
 python3 -B verifyjoint28.py

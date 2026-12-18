@@ -770,3 +770,43 @@ Paired trial: 168/13 traces: [8008, 18564, 646646]
 Rejected: 83 sign or diagonal failures, 35 cubic failures and a false final bound.
 
 Four pages: traces, both orders, dimensions and exact sign checked. -10553282892932978596166322/928625
+
+Five-page PDF: eight sharp values and 21 distinct trace entries, both remaining trials, ten cap rows and eleven sign rows matched.
+Terms, zero cubic coefficients, block weights: 873 310 374
+
+C3-5-7 terms 106 cubic zeros 35 columns 43 negative ceiling -221540318826959542680
+W2-3-10 terms 81 cubic zeros 35 columns 30 negative ceiling -539961653318858543709
+W2-4-9 terms 81 cubic zeros 35 columns 34 negative ceiling -500807785132219817612
+W2-5-8 terms 81 cubic zeros 35 columns 38 negative ceiling -133953943147494946118425
+W2-6-7 terms 81 cubic zeros 35 columns 41 negative ceiling -5742446673793439228792
+W3-3-9 terms 43 cubic zeros 10 columns 18 negative ceiling -5337061650040914451
+W3-4-8 terms 91 cubic zeros 35 columns 40 negative ceiling -223051044586450198523372
+W3-5-7 terms 91 cubic zeros 35 columns 43 negative ceiling -5596073761331017522048
+W3-6-6 terms 49 cubic zeros 10 columns 18 negative ceiling -313782024752540890765
+W4-4-7 terms 53 cubic zeros 10 columns 22 negative ceiling -454868577646940648980
+W4-5-6 terms 116 cubic zeros 35 columns 47 negative ceiling -23424241097920472409857
+Combined counts: 873 310 374
+
+W2-5-8 9 [1001, 4845, 5311735]
+W2-6-7 48/5 [1820, 3060, 9657700]
+W3-3-9 880/91 [924, 134596]
+W3-4-8 165/13 [3003, 74613, 735471]
+W3-5-7 192/13 [8008, 38760, 1961256]
+W3-6-6 1008/65 [18564, 2704156]
+W4-4-7 220/13 [12870, 319770]
+W4-5-6 252/13 [43758, 125970, 646646]
+C3-5-7 192/13 [8008, 38760, 1961256]
+Nonreal norming in all orders for ten degree patterns.
+Rejected signs or pivots, cubic failures, false final bounds: [824, 310, 11]
+
+W2-3-10 81 35 30 -81034745121827695947246899/150075
+W2-4-9 81 35 34 -15031745670743577825643921/30015
+W2-5-8 81 35 38 -1697598321508203452158805159/12673
+W2-6-7 81 35 41 -325568014170719037076363054/56695
+W3-3-9 43 10 18 -61673883589001548199978108/11555775
+W3-4-8 91 35 40 -446325140217486847245269234/2001
+W3-5-7 91 35 43 -223394984748646152929298829103/39919950
+W3-6-6 49 10 18 -67601513194712162047402368/215441
+W4-4-7 53 10 22 -22931377849419282443524820077/50413194
+W4-5-6 116 35 47 -3280252252145104922693877638097/140036650
+C3-5-7 106 35 43 -75172966829728410564517463362/339319575
