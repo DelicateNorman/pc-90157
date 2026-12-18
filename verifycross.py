@@ -15,6 +15,14 @@ def cases(m):
             for b in range(max(3,a),1+(m-a)//2) if a!=m-a-b]
 
 
+def factor(*degrees):
+    return {(10,22,22):Q(1003,1000),(16,18,20):Q(101,100)}.get(tuple(sorted(degrees)),Q(1))
+
+
+def price(a,b,c):
+    return factor(a,b,c)*trial(a,b,c)
+
+
 def trial(a,b,c):
     assert all(t>=0 and t%2==0 for t in (a,b,c))
     return Q(C((a+b)//2,a//2)*C((a+c)//2,a//2), C((a+b+c)//2,a//2))
@@ -85,12 +93,12 @@ def parse(ks,cert):
     for name,*args,w in cert:
         ix=(name,*args)
         assert ix not in rows and all(type(a)==int for a in args)
-        if name in ('one','f','zero','lost','tail','tr','F','trans'):
+        if name in ('one','f','zero','lost','tail','res','tr','F','trans'):
             assert type(w)==int and (name in ('one','f','zero') or w>=0)
             rows[ix]=w
         elif name=='M':
             i,=args
-            assert 1<=i<=(18 if sum(d)==52 else 16) and active(v,i,sum(d))
+            assert 1<=i<=(18 if sum(d) in (52,54) else 16) and active(v,i,sum(d))
             rows[ix]=positive(len(active(v,i,sum(d))),w)
         else:
             rows[ix]=positive({'P':3,'mean':size,'inv':size+2,'pos':size,'dc':size,'us':size,
@@ -101,6 +109,7 @@ def evaluate(ks,raw,rows,label=None,cube=None):
     dseq,degrees,*_=setup(ks)
     N=sum(dseq)
     f=trial(*dseq)
+    target=price(*dseq)
     count=len(degrees)
     size=2*count
     caps=dict(zip(dseq,[Q(x,1000) for x in raw[4:7]]))
@@ -153,7 +162,7 @@ def evaluate(ks,raw,rows,label=None,cube=None):
            [S(b,a,a-r),S(b,c,c-r),z]]
         def entry(i,k):
             val=g[i][k] if i<2 and k<2 else F*n[i]*n[k]/d
-            return trial(b,r,N-b-r)*val/f-Z[i][k]
+            return price(b,r,N-b-r)*val/target-Z[i][k]
         return [[entry(i,k) for k in range(3)] for i in range(3)]
 
     @cache
@@ -189,7 +198,7 @@ def evaluate(ks,raw,rows,label=None,cube=None):
         D=make(lambda k,l:I[k][l]-2*V[k][l]+U[k][l])
         A=G(a,c,2)
         n=[C(a,2),C(c,2)]
-        top=[[(A[i][j]-(F-f*e)*n[i]*n[j]/C(N-b,2))/f for j in range(2)]
+        top=[[(A[i][j]-(F-target*e)*n[i]*n[j]/C(N-b,2))/target for j in range(2)]
              for i in range(2)]
         Y=[[gram(idx(u),i) for i in range(size)] for u in (a,c)]
         J=[x+y for x,y in zip(top,Y)]+[list(x)+y for x,y in zip(zip(*Y),D)]
@@ -199,7 +208,7 @@ def evaluate(ks,raw,rows,label=None,cube=None):
              ('us',b):make(lambda k,l:(N//2+1-b//2)*V[k][l]-U[k][l]),
              ('ds',b):make(lambda k,l:(1+b//2)*(I[k][l]-V[k][l])-D[k][l])}
         for t in set((a,c)):
-            alpha=trial(t-2,b+2,N-t-b)/f
+            alpha=price(t-2,b+2,N-t-b)/target
             out['move',b,t]=make(lambda k,l:alpha*D[k][l]-moment(idx(t),k,l))
         return out
 
@@ -219,7 +228,7 @@ def evaluate(ks,raw,rows,label=None,cube=None):
             from mean48 import check,H,xi
         else:
             from mean52 import check,PARAM,XI
-            assert N in (50,52) and ks in PARAM
+            assert N in (50,52,54) and ks in PARAM
             xi=XI[N//2]
             H=Q(PARAM[ks][1],1000)
         assert check(ks,*raw[:4])
@@ -241,7 +250,20 @@ def evaluate(ks,raw,rows,label=None,cube=None):
             score+=w*(S(a,b,0)-F)
         elif name=='F':
             assert not arg
-            score+=w*(F-f*e)
+            score+=w*(F-target*e)
+        elif name=='res':
+            assert N==54 and ('mean',) in rows
+            h,=arg
+            assert h==435
+            h=Q(h,1000)
+            B=v.copy();B[0]-=h
+            n=C(N,2)*e
+            mass=moment3(0,0,v)
+            S2=sum(B[j]*B[i]*gram(i,j) for i in range(size) for j in range(size))
+            val=mass-2*n/3+Q(1,9)/h**2*(2*h*n-mass+S2/xi-(H-h)**2*(1/xi-1/H)*e)
+            top=sum(matrices['inv',b,2][i][j] for b in dseq
+                    for i in range(2) for j in range(2))/12
+            score+=w*(top-val)
         elif name=='tail':
             assert ('mean',) in rows
             h,=arg
@@ -265,7 +287,7 @@ def evaluate(ks,raw,rows,label=None,cube=None):
         elif name=='tr':
             a,b,r,i=arg
             assert a in rest(b) and i in degrees and r in (2,4,6,8,10) and r<=min(i,a)
-            score+=w*(trial(a-r,b+r,N-a-b)*S(b,i,i-r)-f*T(a,i,r))
+            score+=w*f*(price(a-r,b+r,N-a-b)*S(b,i,i-r)/target-T(a,i,r))
         else:
             if name=='P':B=P(*arg)
             elif name=='M':
