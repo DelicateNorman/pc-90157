@@ -2,6 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut of 30 fermions in 104 to 1000 orbitals
+
+[Proof](window30.pdf) · [source](window30.md) · [integer polynomials](window30.json.gz) · [symbolic verification](verifywindow30.py) · [transfer replay](replaywindow30.py) · [controls](checkwindow30.py)
+
+Take an arbitrary complex unit state of 30 fermions in $2m$ orbitals, $1\le r<15$. For $52\le m\le500$, at trace $\binom{30}{2r}$ the maximum top eigenvalue is exactly
+
+$$
+ \binom{15}r\binom{m-15+r}r\bigg/\binom mr .
+$$
+
+The only maximizing states are normalized pairing powers up to phase and unitary change of basis. Use the [previous proof](thirty.pdf) through $m=120$. The four new polynomial identities cover $m=121,\ldots,500$ and use the 28-fermion theorem below. For 30 particles there is also an earlier exact interval $16\le m\le27$, with the ratio to pairing strictly below 1.03 in every allowed dimension. The remaining gaps for the assertion at **all** cuts of 30 are $28\le m\le51$ and $m>500$.
+
+Run from the repository root with Python 3.10 or later, python-flint and preferably gmpy2. Keep the data compressed.
+
+~~~sh
+python3 -B verifywindow30.py
+python3 -B replaywindow30.py
+python3 -B checkwindow30.py
+~~~
+
+Expect 998 polynomial multipliers, 381 identically zero coordinates, 106,881 positive coefficient matrices, 144,780 exact transfer checks over 380 half-dimensions, and 136 rejected corruptions. See the paper for the ordering and the comparison between successive cuts.
+
 ## All even cuts of 28 fermions in every allowed even dimension
 
 [Proof](complete28.pdf) · [source](complete28.md) · [integer polynomials](complete28.json.gz) · [symbolic verification](verifycomplete28.py) · [transfer replay](replaycomplete28.py) · [controls](checkcomplete28.py)
@@ -101,7 +123,7 @@ $$
 
 The value condition may use any permutation of $(r,k,l)$. If it holds in both orders of $k,l$, only normalized pairing powers maximize, up to phases and unitary basis change. In particular $k,l\ge c_r+r$ suffice for both results. The previous [Theorem 2](ridge.pdf) used $1/6$ on the right. The proof is analytic. The unrestricted problem remains open.
 
-## Every even cut of 30 fermions: exact in 104 to 240 orbitals and a uniform bound
+## Earlier result for 30 fermions: exact in 104 to 240 orbitals and a uniform bound
 
 [Four-page proof](thirty.pdf) · [source](thirty.md) · [data](thirty.jsonl.gz) · [trace verifier](verifythirty.py) · [independent replay](replaythirty.py) · [controls](checkthirty.py) · [dimension comparison](projectthirty.py)
 

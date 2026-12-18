@@ -1697,3 +1697,26 @@ unnormalized cube 15984 traces 74592 15984
 360 paired entries; ordinary caps False
 36 corruptions rejected
 360 paired entries; ordinary caps True
+
+30 fermions, m=121..500 (new closed interval)
+python3 -B verifywindow30.py
+4 (233, 99, 90, 47, 20128)
+5 (245, 109, 95, 47, 21917)
+6 (253, 115, 97, 47, 28861)
+7 (267, 122, 99, 47, 35975)
+polynomials, blocks, cancellations, scalar checks, positive coefficients [998, 445, 381, 188, 106881]
+python3 -B replaywindow30.py
+4 coefficient matrices 20128 zero coordinates 34200
+5 coefficient matrices 21917 zero coordinates 36100
+6 coefficient matrices 28861 zero coordinates 36860
+7 coefficient matrices 35975 zero coordinates 37620
+all 380 dimensions: sign matrices and transfer checks 106881 144780
+python3 -B checkwindow30.py
+4 trial 2330
+cap [64, 1392] rejections 34
+5 trial 2450
+cap [64, 1392] rejections 34
+6 trial 2530
+cap [64, 1392] rejections 34
+7 trial 2670
+cap [64, 1392] rejections 34
