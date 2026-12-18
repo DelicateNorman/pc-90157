@@ -1627,3 +1627,21 @@ Path bounds: terminal, exterior, present, omitted, odd subset
 1000000000 symmetric e 2.4 t 3.1389405299731306 ratio 0.5586110418364728
 1000000000000000000000000 symmetric e 2.4 t 3.1415926535091776 ratio 0.453311716794044
 100000000000000000000000000000000000000000000000000000000000000000000000000000000 symmetric e 2.4 t 3.141592653589793 ratio 0.4532935513304603
+
+Threshold two at all orders
+10 cells 3956 depth 11 least 151507014
+20 cells 17104 depth 11 least 51109018
+30 cells 39577 depth 11 least 17424684
+40 cells 71239 depth 11 least 13646301
+43 cells 82513 depth 11 least 13646301
+-22 cells 127997 depth 22 least 10876668
+-20 cells 142502 depth 22 least 3643800
+-10 cells 184417 depth 22 least 2829718
+0 cells 190513 depth 22 least 2829718
+10 cells 190900 depth 22 least 2829718
+20 cells 196421 depth 22 least 2829718
+roots 987
+100 cells 198089 depth 22 least 2829718
+finite 92988
+passed 244816 leaves, depth 22
+24 full-inverse errors and 372 reversed signs detected

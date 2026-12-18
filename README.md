@@ -2,6 +2,18 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every cut order: exact at threshold two
+
+[Five-page proof](stencil.pdf) · [source](stencil.md) · [matrix verification](verifystencil.cpp) · [independent path verification](replaystencil.cpp) · [exact controls](auditstencil.py)
+
+Take $k=m-n$, $l=n-r$ and $c_r=\max_{1\le j\le 2r}j^2(2r+1-j)$. The maximum largest eigenvalue on retaining $2r$ of $2n$ fermions on $2m$ orbitals, at trace $\binom{2n}{2r}$, is $\binom nr\binom{m-n+r}r/\binom mr$ if
+
+$$
+l>r,\qquad c_r\left(\frac{1}{2k}+\frac{1}{2(l-r)}\right)\le2.
+$$
+
+This holds for arbitrary complex unit inputs. For the value one can use any permutation of $(r,k,l)$. In both orders of $k,l$ the criterion also gives the full paired equality classification. In particular $k,l\ge c_r/2+r$ suffice. The proof uses integer enclosures and removes the former restriction $r\ge700000$ for threshold two. The stronger asymptotic criterion below still applies. The unrestricted conjecture remains open.
+
 ## An exact range approaching the convolution threshold at growing cut order
 
 [Four-page proof](convolution.pdf) · [source](convolution.md) · [rational and path checks](checkconvolution.py) · [independent matrix calculation](replayconvolution.py) · [examples](ballconvolution.py)
@@ -564,6 +576,18 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For the **threshold-two theorem in every order**:
+
+```sh
+g++ -std=c++20 -O3 verifystencil.cpp -o verifystencil
+./verifystencil
+g++ -std=c++20 -O3 replaystencil.cpp -o replaystencil
+./replaystencil
+python3 -B auditstencil.py
+```
+
+Use GNU g++ (tested with 13.3.0) with signed 128-bit integer support and assertions enabled. The first two computations each verify the full box inequality; no data files are required. Floating-point weights are suggestions only. The programs round them to integers and check bounds with outward error allowances. The respective counts were 198,089 and 244,816 leaves at depth at most 22. Coverage does not depend on identical subdivision choices. The supplementary exact vertex tests use Python 3.10 or later and python-flint 0.9.0.
 
 For the **convolution theorem**:
 
