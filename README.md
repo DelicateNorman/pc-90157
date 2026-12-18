@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 60
+# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 66
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -43,8 +43,13 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(8,8,8)$ | 48 | $1673100/7429$ | [Two leading eigenvalues](balanced48.pdf) |
 | $(9,9,9)$ | 54 | $661232/1311$ | [Balanced 54](balanced54.pdf) · [source](balanced54.md) |
 | $(10,10,10)$ | 60 | $238704752/210105$ | [Balanced 60](balanced60.pdf) · [source](balanced60.md) |
+| $(11,11,11)$ | 66 | $265830292/103385$ | [Balanced 66](balanced66.pdf) · [source](balanced66.md) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Balanced cuts through 66 orbitals
+
+[Proof](balanced66.pdf) · [source](balanced66.md). For 22 of 44 fermions in 66 orbitals at trace $2104098963720$, the sharp top eigenvalue is $265830292/103385$, attained only by normalized 22nd powers of the equal pairing form up to a unitary and phase. A mixed trace estimate for forms of degrees 22 and 23 bounds the cost of contracting twice. Together with the fourth projection this excludes a nonpaired maximum on twelve closed intervals.
 
 ## Balanced cuts through 60 orbitals
 
@@ -197,7 +202,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced case in 60 orbitals**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced case in 66 orbitals**:
+
+    python3 -B verifybalanced66.py
+    python3 -B replaybalanced66.py
+    python3 -B checkbalanced66.py
+
+The first checks the mixed inequality on 23 string components, eight removal recursions, eight scalar tests and 88 rational identities. It rejects 968 altered coefficients. The second requires SymPy 1.14.0, recovers all coefficients via the alternating projector, and checks the full quartics by real root isolation. The third tests the transfers, primitive double contraction and paired trial on exact data. The first and third use only the standard library and the included modules.
+
+For the **balanced case in 60 orbitals**:
 
     python3 -B verifybalanced60.py
     python3 -B replaybalanced60.py

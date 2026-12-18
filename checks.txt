@@ -563,3 +563,47 @@ Result and trace, all five recursions, six square tests, eight intervals, nine c
 Z4, unnormalized 3375
 Z4, unnormalized 27/5
 nonconstant weights: variance, split, projected error and signs verified
+
+trial 265830292/103385 trace 2104098963720
+mixed equality indices [8, 10, 15, 20, 22]
+directions 2 9420 8424 7659 6942 6227 5492 4727 4574
+directions 2 9450 8455 7691 6976 6264 5533 4774 4579
+directions 2 9500 8494 7720 6998 6279 5543 4779 4590
+directions 2 9550 8526 7735 6996 6262 5512 4736 4605
+directions 2 9620 8591 7796 7056 6322 5576 4805 4618
+directions 2 9680 8651 7857 7120 6392 5653 4891 4628
+directions 2 9750 8684 7852 7078 6313 5538 4741 4654
+directions 3 11550 9938 8860 7963 7152 6384 5634 4792
+square 6350 2045 476 15 897 9
+square 6650 2426 504 13 974 11
+square 6850 2676 523 12 1009 15
+square 7000 2881 538 11 1022 8
+square 7090 3002 547 10 1026 16
+square 7150 3084 553 9 1026 17
+square 7190 3146 557 9 1037 249
+square 7205 3164 558 9 1037 248
+88 systems; minimum coefficient x 10^9 39702
+0 constant floors x 1000 6452 11317 28342 92241
+1 constant floors x 1000 1575 9049 14792 47571 5104 31485 53858 106160
+2 constant floors x 1000 3049 8165 26777 8011 33647 108481
+3 constant floors x 1000 4298 23462 28321 8251 22148 86983
+4 constant floors x 1000 4994 23919 14692 17577 10642 38551
+5 constant floors x 1000 1732 28509 18569 50568 12819 9734 14342 71608
+6 constant floors x 1000 2103 21868 18172 36473 73871 8841 4142 7091 39689 91822
+7 constant floors x 1000 887 22200 16908 18694 3979 2736 5237 16704
+8 constant floors x 1000 2228 14936 14943 27263 4054 1278 5880 25956
+9 constant floors x 1000 2896 10074 13574 26739 4054 723 7089 25376
+10 constant floors x 1000 2619 6781 12698 21110 3027 3234 10136 20308
+11 constant floors x 1000 3240 5390 11973 21534 3608 2050 9559 20782
+968 altered coefficients rejected
+
+interpolation, convexity, monotone square loss checked
+mixed coefficients recovered Matrix([[8214558/8663, -126807/8663, -1522/8663, -283/17326, -78351/17326]])
+eight direct product recursions agree
+88 independent systems agree, 968/968 coefficients; eight quartic checks
+
+11 paired F, S 265830292/103385 289593621317/1860930 spectrum 23/3 5/48
+degrees 4 5 mixed trace 39794 all transfers; divided contraction and nonprimitive control passed
+degrees 6 7 mixed trace 67013 all transfers; divided contraction and nonprimitive control passed
+
+Result, trace, mixed trace coefficients, eight recursions, eight square checks, twelve intervals, 22 column lists and 88 code assignments match the PDF. Both coefficient minima verified. No circular or out-of-band columns.
