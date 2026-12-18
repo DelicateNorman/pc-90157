@@ -1277,3 +1277,23 @@ order-six controls 7 192212 581615 1910
 order-six controls 35 285699 901510 2765
 
 Five-page proof; trace 43,758; 61 tail polynomials and 292 lists of 92 integer multipliers; all endpoints present.
+
+Newton coefficients 11976
+
+3403 nodes 23821 weight equations
+altered numerator/denominator controls 12
+
+degrees 15 9 terms 63 42
+degrees 12 9 terms 48 42
+degrees 14 9 terms 52 42
+degrees 12 10 terms 54 49
+degrees 13 9 terms 42 42
+degrees 12 11 terms 58 56
+All seven coordinates and all twelve quadrants pass.
+
+10 complementary and projected-trace controls
+
+27 weighted-norm controls
+27 exact dual solves with paired constant and strict ratios
+
+Five pages; 295 residual pairs and the 340-orbital threshold checked.

@@ -1,6 +1,16 @@
-# Yang pairing for four-particle reductions and all even cuts through eighteen fermions in every even dimension, and all even cuts through 54 orbitals
+# Yang pairing: an exact regime at arbitrary even order and all even cuts through eighteen fermions
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Arbitrary even order with enough remaining particles and holes
+
+[Proof](wide.pdf) · [source](wide.md) · [six-particle fractions](wide.json) · [symbolic calculation](verifywide.py) · [replay](replaywide.py) · [direct controls](checkwide.py).
+
+For any positive half-degrees $(r,k,l)$ of sum $m$, let $c_r=\max_{1\le h\le 2r} h^2(2r+1-h)$. If $l>r$ and $c_r(1/(2k)+1/(2(l-r)))\le 1/64$, the sharp bound is $\binom{r+k}r\binom{r+l}r/\binom mr$. This is an exact theorem at finite dimension, valid at arbitrary cut order. The proof uses positive multipliers on odd transfer projections and a continuation argument. It requires no coefficient table or computation.
+
+For six particles the separate two-variable certificate gives twelve explicit quadrants. Combined with previous cases this covers every six-particle cut from 340 orbitals onward and leaves at most 295 unordered pairs $(k,l)$ in that problem. These two theorems prove the sharp value and attainment by pairing, without a uniqueness assertion. The unrestricted conjecture remains open here.
+
+## Earlier results with equality classifications
 
 Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the sharp **squared** norm of the top exterior product in the orthonormal determinant convention. The same value is the sharp largest eigenvalue in the question's binomial trace convention. For trace one divide by the trace of the selected cut. Arbitrary complex competitors are allowed. Equality cases are included.
 
@@ -330,6 +340,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **the arbitrary-order argument and the six-particle quadrants**:
+
+```sh
+python3 -B verifywide.py
+python3 -B replaywide.py
+python3 -B checkwide.py
+```
+
+The first command uses SymPy 1.14.0 to derive and check the rational functions in (8) of wide.pdf. The other two use the standard library and included files. Expect 3,403 nodes, 11,976 Newton coefficients, twelve altered fractions rejected, ten direct exterior examples, 27 norm checks and 27 exact dual solves. The finite tests of Theorem 1 are supplementary.
 
 For **all even cuts of eighteen fermions**:
 
