@@ -1319,3 +1319,19 @@ check64.py
 remaining (m,k): [(29, 11), (29, 12), (29, 13), (30, 11), (30, 12), (30, 13), (31, 11), (31, 12), (31, 13), (31, 14), (32, 11), (32, 12), (32, 13), (32, 14), (33, 11), (33, 12), (33, 13), (33, 14), (33, 15), (34, 11), (34, 12), (34, 13), (34, 14), (34, 15), (35, 11), (35, 12), (35, 13), (35, 14), (35, 15), (35, 16), (36, 11), (36, 12), (36, 13), (36, 14), (36, 15), (36, 16), (37, 12), (37, 13), (37, 14), (37, 15), (37, 16), (37, 17), (38, 12), (38, 13), (38, 14)]
 
 704 strict decimal tests; minimum 1.0000000000000000000000000000000000000000000000000000000000000000000000E-9 ; 788 rejections
+
+64 cases; 44540 multipliers; 18684 positive minors; 5598 coordinates; caps [0, 50, 156, 178]
+
+64 identities in transfer coordinates: [44540, 18684, 5598]
+
+mode 7 2 eigenvalue 90/67
+mode 9 2 eigenvalue 1568/1013
+mode 12 2 eigenvalue 2420/1421
+ordered words 6 3 2 wrong crossed signs rejected 2
+ordered words 7 3 3 wrong crossed signs rejected 2
+ordered words 7 4 4 wrong crossed signs rejected 3
+
+295 cases partitioned; 12700 excess counts; 704 decimal tests; minimum 1.0000000000000000000000000000000000000000000000000000000000000000000000E-9 ; 862 rejections
+
+4 pages. Margins OK.
+64 pairs agree with the manuscript table

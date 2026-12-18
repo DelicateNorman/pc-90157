@@ -1,8 +1,20 @@
-# Yang pairing: a uniform six-particle bound and an exact regime at arbitrary order
+# Yang pairing: exact six-particle reductions in every even dimension
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Six particles: a uniform bound and 45 remaining pairs
+## Six-particle reductions in every even dimension
+
+[Proof](spectrum.pdf) · [source](spectrum.md) · [certificates](spectrum.jsonl.gz) · [rational verification](verifyspectrum.py) · [independent replay](replayspectrum.py) · [controls](checkspectrum.py).
+
+For every $3<n<m$, the maximum over **all** complex unit states of the largest eigenvalue of the six-particle reduction at trace $\binom{2n}6$ is
+$$
+ \frac{\binom n3\binom{m-n+3}3}{\binom m3}.
+$$
+Together with earlier results this settles the exact value when $\min(t,n-t,m-n)\le3$ for a cut at $2t$ of $2n$ particles. There is no new general uniqueness claim. The full even-cut question remains open.
+
+The proof first uses the [six-particle quadrants](wide.pdf) and the [231-case comparison](six231.pdf) and their cited earlier cases. It then treats **all 64** remaining pairs by an estimate on the total excess of two-particle eigenvalues over a threshold. Two scalar inequalities use the existing cubic coordinates. The intermediate weighted result below is not required.
+
+## Earlier weighted comparison (superseded for the six-particle bound)
 
 [Weighted proof](six64.pdf) · [source](six64.md) · [data](six64.jsonl.gz) · [rational verification](verify64.py) · [independent replay](replay64.py) · [controls](check64.py).
 
@@ -352,6 +364,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **the six-particle theorem in every even dimension** (Python 3.10+, standard library, leave the data compressed):
+
+```sh
+python3 -B verifyspectrum.py
+python3 -B replayspectrum.py
+python3 -B checkspectrum.py
+```
+
+Expect 64 records, 44,540 integer multipliers, 18,684 strict signs and 5,598 zero coefficients. The independent replay uses forward products and checks all 12,700 possible excess counts of at least two within the trace bound. The controls test complex eigenvectors and Gaussian moments, the partition into 231 and 64 cases, 704 high-precision inequalities and 862 rejections. For the preceding reduction use the 231-case and quadrant checks below.
 
 For **the weighted bound on all 64 gaps** (Python 3.10+, standard library):
 
