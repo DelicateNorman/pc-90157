@@ -9,13 +9,19 @@ from pathlib import Path
 from verifymiddle66 import K, P, R, m, C, Row, one, positive
 
 
-def system(r,ordinary=False,*,edge=K(27,10),price=300):
+def system(r,ordinary=False,*,edge=K(27,10),price=300,strong=False):
     k=16-r
     N=2*m
     j=(r,k,m-16)
     limits=[K((q+1)*(m-q),m) for q in j]
     ulim=[K(q*(m-q+1),m) for q in j]
-    if not ordinary:limits[2]-=K(330,m**2)
+    if strong and not ordinary:
+        assert r==8
+        for t in (0,1):
+            limits[t]-=K(150,m**2)
+            ulim[t]-=K(130,m**2)
+        limits[2]-=K(600,m**2)
+    elif not ordinary:limits[2]-=K(330,m**2)
     b=[2*t for t in j]
 
     @cache

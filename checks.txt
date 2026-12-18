@@ -2011,3 +2011,40 @@ count rejections 2
 paired entries, corruptions including counts 15860 251
 python3 -B checksplitstates.py
 threshold equalities, perturbations, ordinary cap controls, subsets 7 14 10 13
+
+32 fermions in every even dimension from 440 onward
+python3 -B verifypoint32.py
+conditional excess (247, 2, 683619439)
+4 plain scalar tests 49
+4 plain [131, 31571, 13362, 12052]
+5 plain scalar tests 49
+5 plain [131, 33405, 14934, 12707]
+6 plain scalar tests 49
+6 plain [131, 34453, 15720, 13100]
+7 plain scalar tests 49
+7 plain [131, 35501, 16506, 13362]
+8 high scalar tests 81
+8 high [131, 36418, 17161, 13624]
+8 low scalar tests 81
+8 low [131, 36418, 17161, 13624]
+records, multipliers, positive blocks, zero coordinates [786, 207766, 94844, 78469]
+python3 -B replaypoint32.py
+independent moment test (247, 2, 3025809193640)
+4 plain 13362 12052
+5 plain 14934 12707
+6 plain 15720 13100
+7 plain 16506 13362
+8 high 17161 13624
+8 low 17161 13624
+records, positive matrices, transfer checks 786 94844 78469
+python3 -B checkpoints32.py
+record and count rejections 26
+4 plain trial 2410 cap [524, 12838] rejections 41
+5 plain trial 2550 cap [524, 12838] rejections 41
+6 plain trial 2630 cap [524, 12838] rejections 41
+7 plain trial 2710 cap [524, 12838] rejections 41
+8 high trial 2780 cap [1310, 12838] rejections 48
+8 low trial 2780 cap [1310, 12838] rejections 45
+paired entries, corruptions including counts 15860 283
+python3 -B checkpointstates32.py
+threshold equalities, perturbations, ordinary cap controls, subsets 3 6 10 13
