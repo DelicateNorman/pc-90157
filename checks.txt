@@ -505,3 +505,61 @@ complex norming input 75 primitive norm squared (scaled) 192000 order zero 96000
 sphere moments at three orders 2 directions
 sphere moments at three orders 3 directions
 sphere moments at three orders 4 directions
+
+trial 238704752/210105 trace 137846528820
+directions 2 8650 7637 6847 6099 5346 4567 3753 3726
+directions 2 8790 7757 6950 6190 5430 4649 3837 3747
+directions 2 8950 7878 7034 6241 5453 4649 3817 3776
+directions 3 10590 8919 7767 6780 5865 4980 4103 3878
+directions 4 13600 11873 11046 10592 10327 10139 9957 4007
+square 5850 1927 473 16 998 86
+square 6050 2170 493 14 1101 107
+square 6200 2352 509 13 1174 119
+square 6320 2500 521 12 1229 101
+square 6415 2619 531 11 1271 108
+square 6490 2712 539 10 1304 125
+0 40 14
+1 43 93
+2 7584 8851
+3 13661 4252
+4 63372 671
+5 661 4252
+6 68437 282
+7 12066 1889
+8 53534 10193
+9 780 2805
+10 31582 514
+11 6610 1949
+12 16012 199
+13 949 1949
+14 24646 2152
+15 3189 1554
+16 10032 13405
+17 995 1554
+18 19091 13851
+19 2070 1320
+20 6194 10976
+21 547 1320
+22 16328 10982
+23 1091 1170
+24 5466 4286
+25 748 1574
+26 15324 4314
+27 1046 1407
+28 4938 630
+29 827 1407
+30 14212 684
+31 905 1288
+32 1547 2994
+330 altered coefficients rejected
+
+interpolation, convexity, monotone square loss checked
+five direct product recursions agree
+33 independent systems agree, 330/330 coefficients; six quartic checks
+
+Result and trace, all five recursions, six square tests, eight intervals, nine column lists and 33 constant floors match. No circular or out-of-band columns.
+
+10 paired F, S 238704752/210105 796063216/14007 spectrum 7 3/29
+Z4, unnormalized 3375
+Z4, unnormalized 27/5
+nonconstant weights: variance, split, projected error and signs verified

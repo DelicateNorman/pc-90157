@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 54
+# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 60
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -42,8 +42,13 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(7,7,7)$ | 42 | $163592/1615$ | [Two leading eigenvalues](balanced48.pdf) · [source](balanced48.md) |
 | $(8,8,8)$ | 48 | $1673100/7429$ | [Two leading eigenvalues](balanced48.pdf) |
 | $(9,9,9)$ | 54 | $661232/1311$ | [Balanced 54](balanced54.pdf) · [source](balanced54.md) |
+| $(10,10,10)$ | 60 | $238704752/210105$ | [Balanced 60](balanced60.pdf) · [source](balanced60.md) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Balanced cuts through 60 orbitals
+
+[Proof](balanced60.pdf) · [source](balanced60.md). For twenty of forty fermions in 60 orbitals, the sharp top eigenvalue at trace $137846528820$ is $238704752/210105$. The only maximizing states are the normalized twentieth powers of the equal pairing form up to a unitary and phase. The proof tests the square of a leading two-particle eigenvector against a fourth-order projection and uses the third-order estimate from the preceding paper. It treats arbitrary complex competitors in this balanced case.
 
 ## Balanced cuts through 54 orbitals
 
@@ -192,7 +197,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced case in 54 orbitals**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced case in 60 orbitals**:
+
+    python3 -B verifybalanced60.py
+    python3 -B replaybalanced60.py
+    python3 -B checkbalanced60.py
+
+The first checks 33 rational identities, five recursions and six scalar inequalities, and rejects 330 perturbations. The second reconstructs the coefficients in different coordinates and uses SymPy 1.14.0 for independent root checks of the full quartics. The third tests the fourth projection, unequal pair weights, complex signs and trial purities. Only the second requires a third-party library.
+
+For the **balanced case in 54 orbitals**:
 
     python3 -B verifybalanced54.py
     python3 -B replaybalanced54.py
