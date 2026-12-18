@@ -2,6 +2,18 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Arbitrary cut order: an exact bound from the midpoint identity
+
+[Three-page proof](midpoint.pdf) · [source](midpoint.md) · [rational checks](checkmidpoint.py) · [independent string calculation](stringmidpoint.py)
+
+Take $2n$ fermions in $2m$ orbitals, retain $2r$ particles, and set $k=m-n$, $l=n-r$, $c_r=\max_{1\le h\le2r} h^2(2r+1-h)$. For $l>r$ we obtain the exact maximum $\binom nr\binom{m-n+r}r/\binom mr$ at trace $\binom{2n}{2r}$ whenever
+
+$$
+c_r\left(\frac{1}{2k}+\frac{1}{2(l-r)}\right)\le 1.
+$$
+
+The value condition may use any permutation of $(r,k,l)$. If it holds in both orders of $k,l$, only normalized pairing powers maximize, up to phases and unitary basis change. In particular $k,l\ge c_r+r$ suffice for both results. The previous [Theorem 2](ridge.pdf) used $1/6$ on the right. The proof is analytic. The unrestricted problem remains open.
+
 ## Every even cut of 30 fermions: exact in 104 to 240 orbitals and a uniform bound
 
 [Four-page proof](thirty.pdf) · [source](thirty.md) · [data](thirty.jsonl.gz) · [trace verifier](verifythirty.py) · [independent replay](replaythirty.py) · [controls](checkthirty.py) · [dimension comparison](projectthirty.py)
@@ -541,6 +553,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For the **midpoint theorem**, the following checks are supplemental:
+
+```sh
+python3 -B checkmidpoint.py
+python3 -B stringmidpoint.py
+```
+
+Use Python 3.10 or later with assertions enabled. The first script uses the standard library. It solves both scaled and unscaled equations, reconstructs the identity using positive transfer columns, checks intermediate parameters and rejects modified coefficients and a reversed terminal sign. The second uses python-flint 0.9.0 to solve independently for the value in the two string bases. Its outside case fails a sign test only; it is not a counterexample.
 
 For **thirty fermions**, keep thirty.jsonl.gz compressed:
 

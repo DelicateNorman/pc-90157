@@ -1611,3 +1611,8 @@ Complex commutator and reversed-order negative test at degree 30
 6 11702 steps; 30 bounds; max and first dimension (Fraction(1419694687641627441214053, 1379378202887909989382500), 155)
 7 11702 steps; 30 bounds; max and first dimension (Fraction(130289640568935075162537285969, 126501395608647337216279692500), 155)
 overall maximum from 120 onward 1.0299462700949742
+
+Midpoint identity for arbitrary order
+48 systems; 36 on boundary; 192 deformation checks; 232 rejections
+60 string systems; 1380 positive coefficients
+Outside the claim, (4,36,36) fails the strict sign test.

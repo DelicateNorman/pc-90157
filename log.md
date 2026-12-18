@@ -503,3 +503,12 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 15:23–15:27. Checked the different thresholds for 28 through 51, including changes of sorted order after a move. Used the prior auxiliary points at 26 and 28 particles to bound comparisons in larger dimensions.
 * 15:27–15:31. Added the remaining points through 6000. Checked all gaps and the limit by telescoping and single-orbital steps. Reviewed statements, references, status and the current form.
 * From 15:31. Checked the complete 488-record set, including both transition dimensions and the changed comparison factors. Compared the factorial formula with both transposed cuts. Reviewed the four-page proof and dependencies.
+
+## 18 December 2026 UTC · midpoint identity
+
+* 15:39–15:52. Tested stronger spectral estimates and third-order removal constraints at thirty particles, including a product-rule check and a comparison of lifted residuals. No sharp certificate from these attempts. No use of these estimates below.
+* 15:52–15:56. Checked extra mixed projections and a self-product restriction for the 12/14 cut. The resulting finite and limiting diagnostics did not prove the unbounded case.
+* 15:56–15:59. Returned to the two transfer families of wide.md and ridge.md. Inspected numerical signs as the balanced dimension grows. Used a bidiagonal exponential for the change of trace. Split it at its midpoint and separated the even and odd columns. The numerical probes do not determine the threshold in the proof.
+* 15:59–16:01. Derived bounds on the coefficients of the hyperbolic tangent by differentiation. Controlled consecutive nonnegative sums by the even equations and differences by the odd equations. Treated the last column separately. Used a normalized compact region to justify continuation to the closed endpoint.
+* 16:01–16:05. Checked the two scale factors, original and midpoint equations and basis changes over the rationals. Interrupted a slow factorial evaluation and cancelled factors before evaluating the same quotient. The final check used 48 systems, 36 on the boundary. Independently computed 60 systems directly in string weights, including 64-particle cuts. Checked a negative coefficient outside the claim.
+* 16:05–16:07. Reviewed the three-page proof including endpoints, references and the two orientations needed for equality. Cross-checked the original problem, latest intake form, public status and earlier submission.
