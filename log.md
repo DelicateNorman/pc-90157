@@ -471,3 +471,11 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 13:59–14:03. Projected the complementary form through order 28. A large numerical margin at m=28 was sensitive to using a redundant full-degree move; removed that move and separated the orders of the projection and removal tests. Reduced the matrices at equal inputs. Generated the 149 diagonal identities.
 * 14:03–14:06. Recomputed the second set of identities using transfer weights of both self pairs and the mixed pair. Evaluated paired trial spectra, checked exterior cubes including a zero cube, and tested modified data.
 * 14:06–14:10. Checked original trace convention, sources and current form. Wrote the two parts in dependency order. Reviewed the projection formulas, row counts, five-page paper and references.
+
+## 18 December 2026 UTC · every even cut of 26 and 28 through 630 orbitals
+
+* 14:12–14:17. Adapted the mixed projections and complementary self projections to 12/14 at degree 26. Checked complementary traces in both directions. Added the four legal one-pair moves and their higher trace comparisons.
+* 14:17–14:23. Adjusted scaling and tolerances for the missing m=249 and the larger dimensions. Packed 54 records without and 85 with the extra complement rows. Verified the 139 identities in raw and transfer coordinates.
+* 14:23–14:27. Applied the 12/16 system without using the equal split. Recovered m=286 at a different scaling count. Verified the identities. Corrected the supplementary case list for a known six-particle bound, then checked both intervals with altered inputs and paired trials.
+* 14:25–14:31. The earlier search for the diagonal records stopped succeeding at m=188. Explored higher orders and alternative overlap caps without using either. Varying the equilibration power gave a trial at 250. Rescaled rows using the magnitudes of those multipliers, using geometric means on matrix entries. Obtained the rest with the original rows.
+* 14:31–14:34. Verified all diagonal identities in two bases and finished the controls. Checked the extension by orbital deletion, including intermediate odd dimensions and polynomial identities for consecutive even steps. Reviewed the statement, dependencies, trace convention, literature, current form and paper.

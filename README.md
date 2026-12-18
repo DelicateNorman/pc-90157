@@ -2,6 +2,18 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut of 26 and 28 fermions through 630 orbitals
+
+[Four-page proof](range630.pdf) · [source](range630.md)
+
+For $n=13,14$, $n<m\le315$ and $1\le r<n$, the largest possible eigenvalue at trace $\binom{2n}{2r}$ of the $2r$-particle reduction on arbitrary complex unit $2n$-fermion states in $2m$ orbitals is $\binom nr\binom{m-n+r}r/\binom mr$. The only maximizers are the normalized pairing powers up to phase and unitary change of basis. For 28 fermions in **any** allowed even dimension every even cut has ratio to this expression strictly below $47/40$. Exact optimality for larger dimensions remains open in general.
+
+* First extend twelve out of 26: [data](range26.jsonl.gz) · [trace verifier](verifyrange26.py) · [transfer replay](replayrange26.py).
+* Next extend twelve and then fourteen out of 28: [12/16 data](range28-6.jsonl.gz) · [14/14 data](range28-7.jsonl.gz) · [trace verifier](verifyrange28.py) · [transfer replay](replayrange28.py).
+* [Checks on moves, pairing, high precision and corruptions](checkrange.py) · [dimension comparison](projectrange.py).
+
+This extends the earlier 352-orbital results below. The complement projections of the 28-particle argument also work at degree 26. There is no use of the 14/14 cut in establishing 12/16.
+
 ## Every even cut of 28 fermions through 352 orbitals
 
 [Five-page proof](all28.pdf) · [source](all28.md)
@@ -19,7 +31,7 @@ The first calculation keeps all mixed projections. The second uses a repeated in
 
 For arbitrary complex unit 28-fermion states in $2m$ orbitals, $14<m\le315$, the maximum at the ten-particle cut with trace 13123110 is $2002\binom{m-9}5/\binom m5$. The only maximizers are the normalized pairing powers up to phase and unitary change of basis. For larger $m$ the maximum is strictly below $21/20$ times the same expression. Exact optimality above 630 orbitals remains open here.
 
-The proof tests moving several pairs at once. It uses the preceding eight-particle comparison at three auxiliary dimensions. For 28 fermions from 354 through 630 orbitals this leaves only the splits into twelve and sixteen and into fourteen and fourteen.
+The proof tests moving several pairs at once. It uses the preceding eight-particle comparison at three auxiliary dimensions. Its sharp result at ten is used in the 630-orbital theorem above.
 
 ## Eight out of 28 fermions through 710 orbitals
 
@@ -33,7 +45,7 @@ The proof uses 161 integer certificates, 144 points with a single mixed trace li
 
 [Four-page proof](cuts67.pdf) · [source](cuts67.md) · [certificates](cuts67.jsonl.gz) · [trace verifier](verifycuts67.py) · [transfer replay](replaycuts67.py) · [controls](checkcuts67.py)
 
-For arbitrary complex unit 26-fermion states on $2m$ orbitals with $13<m\le176$, all even cuts have the conjectured sharp value, with only normalized pairing powers attaining it up to phase and unitary change of basis. The new case is the split into twelve and fourteen. For this split, at trace $9657700$, the maximum divided by $1716\binom{m-7}6/\binom m6$ is strictly below $16/15$ in **every** allowed even dimension. Whether the ratio equals one beyond 352 orbitals remains open here.
+For arbitrary complex unit 26-fermion states on $2m$ orbitals with $13<m\le176$, all even cuts have the conjectured sharp value, with only normalized pairing powers attaining it up to phase and unitary change of basis. The new case is the split into twelve and fourteen. For this split, at trace $9657700$, the maximum divided by $1716\binom{m-7}6/\binom m6$ is strictly below $16/15$ in **every** allowed even dimension. The result above extends equality through 630 orbitals.
 
 The proof uses exact positive combinations at 149 consecutive dimensions and four auxiliary ones. Projecting out one orbital at a time, including intermediate odd dimensions, gives the uniform comparison. It uses the ten-particle theorem below, both for one of the moves and for a removal bound in 56 orbitals.
 
@@ -505,6 +517,19 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **all even cuts of 26 and 28 through 630 orbitals**, keep range26.jsonl.gz, range28-6.jsonl.gz and range28-7.jsonl.gz compressed:
+
+```sh
+python3 -B verifyrange26.py
+python3 -B replayrange26.py
+python3 -B verifyrange28.py
+python3 -B replayrange28.py
+python3 -B checkrange.py
+python3 -B projectrange.py
+```
+
+Run from this directory with Python 3.10 or later and assertions enabled. The standard library suffices, with optional gmpy2 in the replays. Keep the six Python scripts from the 352-orbital result for 28 below in the same directory: the new verifiers reuse the two earlier row constructions. The extension checks 417 records with 237,383 multipliers, 108,113 strict signs and 32,843 zero coefficients.
 
 For **all even cuts of 28 through 352 orbitals**, keep both twelve28.jsonl.gz and diag28.jsonl.gz compressed:
 

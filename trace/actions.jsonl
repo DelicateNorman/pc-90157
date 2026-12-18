@@ -6588,3 +6588,95 @@
 {"step": 10441, "utc": "2026-12-18T14:09:40.688Z", "event": "result", "text": ["1 51 545 [] The Yang pairing bound at every ... (A i ) = I, i 1\n2 51 545 [] with s, u, a distinct in ... D 2 )] ≥ 0. (2) 2\n3 51 545 [] Projection and trace notation The proofs ... [A], symmetric by cyclicity and conjugation. 3\n4 51 545 [] The split into twelve and sixteen ... slot this suffices for the theorem. 4\n5 51 545 [] Positive combination and verification For each ... [J] Every even cut of twenty-two. 5"]}
 {"step": 10442, "utc": "2026-12-18T14:09:46.835Z", "event": "operation", "text": "Inspect the revised citations and coefficient formulas."}
 {"step": 10442, "utc": "2026-12-18T14:09:46.925Z", "event": "result", "text": []}
+{"step": 10457, "utc": "2026-12-18T14:12:15.038Z", "event": "operation", "text": "Explore higher dimensions in the 12/14 split of 26."}
+{"step": 10457, "utc": "2026-12-18T14:12:15.848Z", "event": "result", "text": []}
+{"step": 10461, "utc": "2026-12-18T14:13:01.564Z", "event": "operation", "text": "Add self transfer and square projection rows of the complementary form."}
+{"step": 10461, "utc": "2026-12-18T14:13:01.997Z", "event": "result", "text": []}
+{"step": 10465, "utc": "2026-12-18T14:13:38.854Z", "event": "operation", "text": "Save the pilot search at half-dimensions 230 and 250."}
+{"step": 10465, "utc": "2026-12-18T14:13:40.802Z", "event": "result", "text": []}
+{"step": 10473, "utc": "2026-12-18T14:14:47.109Z", "event": "operation", "text": "Check the problem, existing submission and site status."}
+{"step": 10473, "utc": "2026-12-18T14:14:48.664Z", "event": "result", "text": []}
+{"step": 10477, "utc": "2026-12-18T14:15:28.360Z", "event": "operation", "text": "Set up raw traces for degree 26."}
+{"step": 10477, "utc": "2026-12-18T14:15:28.413Z", "event": "result", "text": []}
+{"step": 10479, "utc": "2026-12-18T14:15:47.368Z", "event": "operation", "text": "Independently reconstruct the complementary traces from even self transfer weights."}
+{"step": 10479, "utc": "2026-12-18T14:15:48.194Z", "event": "result", "text": []}
+{"step": 10485, "utc": "2026-12-18T14:16:52.556Z", "event": "operation", "text": "Search consecutive dimensions through 250 with all four pair moves."}
+{"step": 10485, "utc": "2026-12-18T14:16:53.571Z", "event": "result", "text": []}
+{"step": 10494, "utc": "2026-12-18T14:18:23.660Z", "event": "operation", "text": "Vary numerical equilibration and solver tolerances."}
+{"step": 10494, "utc": "2026-12-18T14:18:26.841Z", "event": "result", "text": []}
+{"step": 10503, "utc": "2026-12-18T14:19:56.585Z", "event": "operation", "text": "Search the second block through 315."}
+{"step": 10503, "utc": "2026-12-18T14:19:57.202Z", "event": "result", "text": []}
+{"step": 10509, "utc": "2026-12-18T14:20:57.739Z", "event": "operation", "text": "Pack one certificate per half-dimension, including the separately recovered m=249."}
+{"step": 10509, "utc": "2026-12-18T14:21:02.753Z", "event": "result", "text": []}
+{"step": 10512, "utc": "2026-12-18T14:21:24.166Z", "event": "operation", "text": "Start both exact checks at degree 26."}
+{"step": 10512, "utc": "2026-12-18T14:21:24.599Z", "event": "result", "text": []}
+{"step": 10515, "utc": "2026-12-18T14:22:56.122Z", "event": "operation", "text": "Check the two complete sets of exact counts."}
+{"step": 10515, "utc": "2026-12-18T14:22:56.149Z", "event": "result", "text": ["139 records, multipliers, minors, cancellations [100051, 42922, 13383] cap counts [0, 0, 417, 417]\n \nreplayrange26\n139 identities in transfer coordinates: [100051, 42922, 13383]"]}
+{"step": 10516, "utc": "2026-12-18T14:22:58.275Z", "event": "operation", "text": "Disable the move from 1 to 0 at order two in the 12/16 search."}
+{"step": 10516, "utc": "2026-12-18T14:22:58.707Z", "event": "result", "text": []}
+{"step": 10521, "utc": "2026-12-18T14:23:21.705Z", "event": "operation", "text": "Search 177 through 315 for 12/16."}
+{"step": 10521, "utc": "2026-12-18T14:23:22.869Z", "event": "result", "text": []}
+{"step": 10526, "utc": "2026-12-18T14:24:00.581Z", "event": "operation", "text": "Adapt the raw and transfer verifiers for the extended 28-particle intervals."}
+{"step": 10526, "utc": "2026-12-18T14:24:00.861Z", "event": "result", "text": []}
+{"step": 10531, "utc": "2026-12-18T14:24:30.745Z", "event": "operation", "text": "Check the directed comparisons in dependency order.\nExcerpt:\n\"\"\"Supplementary independent checks for the three intervals at m=177,...,315.\"\"\"\nfrom decimal import localcontext\nfrom fractions import Fraction as R\nimport gzip\nfrom itertools import combinations\nimport json\nfrom math import comb as C, prod\nfrom pathlib import Path\n\nimport checktwelve28 as T\nimport checkdiag28 as D\nimport verifyrange26 as V\nimport replayrange26 as A\nimport verifyrange28 as B\nimport replayrange28 as E\n\n\n"}
+{"step": 10531, "utc": "2026-12-18T14:24:30.792Z", "event": "result", "text": []}
+{"step": 10536, "utc": "2026-12-18T14:25:07.073Z", "event": "operation", "text": "Compare the original statement, references, form and current status."}
+{"step": 10536, "utc": "2026-12-18T14:25:08.065Z", "event": "result", "text": []}
+{"step": 10537, "utc": "2026-12-18T14:25:10.400Z", "event": "operation", "text": "Identify a missing 12/16 record."}
+{"step": 10537, "utc": "2026-12-18T14:25:12.964Z", "event": "result", "text": ["180 6 45 94 682\n200 6 45 94 682\n220 6 45 94 682\n240 6 45 94 682\n260 6 45 94 682\n280 6 45 94 682\nmissing 286\n300 6 45 94 682\n315 6 45 94 682"]}
+{"step": 10538, "utc": "2026-12-18T14:25:16.390Z", "event": "operation", "text": "Recover the m=286 record with four scaling iterations."}
+{"step": 10538, "utc": "2026-12-18T14:25:17.919Z", "event": "result", "text": ["286 4 94 682"]}
+{"step": 10539, "utc": "2026-12-18T14:25:21.783Z", "event": "operation", "text": "Run the previous diagonal search with new endpoints."}
+{"step": 10539, "utc": "2026-12-18T14:25:22.763Z", "event": "result", "text": []}
+{"step": 10541, "utc": "2026-12-18T14:25:37.826Z", "event": "operation", "text": "Review the spectral estimate and cap lemmas."}
+{"step": 10541, "utc": "2026-12-18T14:25:37.884Z", "event": "result", "text": []}
+{"step": 10546, "utc": "2026-12-18T14:26:05.825Z", "event": "operation", "text": "Test the diagonal search with different scaling pass counts."}
+{"step": 10546, "utc": "2026-12-18T14:26:07.984Z", "event": "result", "text": ["4 349.97621 True \n200 4 -32.75641 False 3 151.81484 True \n230 4 -1061.37652 False 3 74.354 True \n250 4 -1164.94531 False 3 -1429.80921 False 6 -12884.62242 False 2 -69.33981 False 8 -119174.08654 False \n300 4 -1023.74011 False 3 -913.58691 False 6 -11493.76967 False 2 -2257.98239 False 8 -65386.58924 False \n315 4 -926.40486 False 3 -753.38871 False 6 -39041.66309 False 2 -2386.78034 False 8 -55157.08578 False"]}
+{"step": 10547, "utc": "2026-12-18T14:26:17.922Z", "event": "operation", "text": "Try higher orders diagnostically; not used."}
+{"step": 10547, "utc": "2026-12-18T14:26:18.412Z", "event": "result", "text": []}
+{"step": 10550, "utc": "2026-12-18T14:26:44.053Z", "event": "operation", "text": "Check 12/16 coverage."}
+{"step": 10550, "utc": "2026-12-18T14:26:44.958Z", "event": "result", "text": ["6 139 []\nCounter({(45, 94, 682): 139})\n7498311 3513156"]}
+{"step": 10551, "utc": "2026-12-18T14:26:51.234Z", "event": "operation", "text": "Run both 12/16 verifications and controls."}
+{"step": 10551, "utc": "2026-12-18T14:26:52.012Z", "event": "result", "text": []}
+{"step": 10556, "utc": "2026-12-18T14:27:36.728Z", "event": "operation", "text": "The supplementary move checklist missed the already proved case with smallest half-degree three."}
+{"step": 10556, "utc": "2026-12-18T14:27:38.152Z", "event": "result", "text": []}
+{"step": 10557, "utc": "2026-12-18T14:27:44.701Z", "event": "operation", "text": "Include that comparison in the checklist and run the controls again."}
+{"step": 10557, "utc": "2026-12-18T14:27:45.764Z", "event": "result", "text": []}
+{"step": 10570, "utc": "2026-12-18T14:29:29.962Z", "event": "operation", "text": "Test a different overlap cap; not used."}
+{"step": 10570, "utc": "2026-12-18T14:29:32.463Z", "event": "result", "text": []}
+{"step": 10572, "utc": "2026-12-18T14:29:43.416Z", "event": "operation", "text": "Vary row and column equilibration powers."}
+{"step": 10572, "utc": "2026-12-18T14:29:44.548Z", "event": "result", "text": []}
+{"step": 10576, "utc": "2026-12-18T14:30:26.643Z", "event": "operation", "text": "Precondition the diagonal search using a solution at m=250."}
+{"step": 10576, "utc": "2026-12-18T14:30:27.725Z", "event": "result", "text": []}
+{"step": 10577, "utc": "2026-12-18T14:30:30.430Z", "event": "operation", "text": "Check the effect at 315, 300 and 275."}
+{"step": 10577, "utc": "2026-12-18T14:30:30.453Z", "event": "result", "text": ["315 1 False -1.5870571696125782e-07\n315 0.3 True 7.973617606427543e-07\n300 1 False -1.9530125248489735e-07\n300 0.3 True 1.255815020555281e-06\n275 1 False -2.3567383770634854e-07\n275 0.3 True 2.3050564030871988e-06\n250 1 True 2.3700272355103708e-08"]}
+{"step": 10578, "utc": "2026-12-18T14:30:35.750Z", "event": "operation", "text": "Generate the diagonal certificates after m=187."}
+{"step": 10578, "utc": "2026-12-18T14:30:36.367Z", "event": "result", "text": []}
+{"step": 10581, "utc": "2026-12-18T14:30:59.208Z", "event": "operation", "text": "Compare individual projection steps with the product and count coefficients.\nExcerpt:\nfrom fractions import Fraction as R\nfrom math import comb as C,prod\nfor r,k in [(6,7),(6,8),(7,7)]:\n a=2*r;b=2*k\n H=prod(R(630-i,630-i-b) for i in range(1,a,2))\n print((r,k),C(2*(r+k),a),C(r+k,r),H,float(H),H<R(47,40))\n for m in range(315,352):\n    even=prod(R(630-i,630-i-b)*R(2*m-i-b,2*m-i) for i in range(0,a,2))\n    assert even==R(C(m-k,r)*C(315,r),C(m,r)*C(315-k,r))\n    Hm=prod(R(2*m-i,2*m-i-b) for i in range(1,a,2))\n    step=prod(R((n-a)*(n-b),n*(n-a-b)) for n in range(631,2*m+1))\n    assert step==even*H/Hm\nprint('sum',100051+94798+306*139,42922+39754+183*139,13383+13066+46*139)\nprint('mode0', (100051-34*85)/139, (42922-34*85)/1"}
+{"step": 10581, "utc": "2026-12-18T14:31:04.287Z", "event": "result", "text": ["(6, 7) 9657700 1716 3407181399675/2973479273479 1.14585678469807 True\n(6, 8) 30421755 3003 5678635666125/4859100276173 1.1686599047915638 True\n(7, 7) 40116600 3432 233581213733275/199223111323093 1.1724604248071462 True\nsum 237383 108113 32843\nmode0 699.0 288.0"]}
+{"step": 10582, "utc": "2026-12-18T14:31:07.402Z", "event": "operation", "text": "Check both blocks for the equal split."}
+{"step": 10582, "utc": "2026-12-18T14:31:07.925Z", "event": "result", "text": []}
+{"step": 10583, "utc": "2026-12-18T14:31:12.136Z", "event": "operation", "text": "Verify the diagonal certificates allowing for the two index set sizes."}
+{"step": 10583, "utc": "2026-12-18T14:31:13.098Z", "event": "result", "text": []}
+{"step": 10584, "utc": "2026-12-18T14:31:23.436Z", "event": "operation", "text": "State the target and trace conventions.\nExcerpt:\n---\ntitle: \"Every even cut of 26 and 28 fermions through 630 orbitals\"\nauthor: \"Xinglang Zhang and Zhiqing Cui\"\ndate: \"Physics Commons PC-90157\"\n---\n\n# Theorem\n\nTake $n=13$ or $14$, $n<m$ and $1\\le r<n$. For a unit form $\\Psi$ of degree $2n$ over $\\mathbb C^{2m}$ let $R_h(\\Psi)=A A^*$ with $A_{I,J}=\\langle e_I e_J,\\Psi\\rangle$, $|I|=h$, $|J|=2n-h$. Use the exterior product, orthonormal increasing determinants and the inner product linear in the second entry. Write\n$$\n B_{n,r}(m)=\\max_\\Psi\\lambda_{\\max}(R_{2r}(\\Psi)),\\qquad\n f_{n,r}(m)=\\binom nr\\binom{m-n+r}r\\bigg/\\binom mr .\n$$\nThe trace is $\\binom{2n}{2r}$, as in [Q].\n\n**For $m\\le3"}
+{"step": 10584, "utc": "2026-12-18T14:31:23.454Z", "event": "result", "text": []}
+{"step": 10587, "utc": "2026-12-18T14:31:51.173Z", "event": "operation", "text": "Write a polynomial check of the dimension projection.\nExcerpt:\n\"\"\"Two one-orbital steps at once, as identities of integer polynomials.\"\"\"\nfrom fractions import Fraction as R\nfrom math import comb as C, prod\n\n\ndef poly(roots):\n    # Product of (2m - c) for c in roots, ascending coefficient order.\n    out=[1]\n    for c in roots:\n        out=[2*x-c*y for x,y in zip([0]+out,out+[0],strict=True)]\n    return out\n\n\ndef compare(r):\n    k=14-r\n    a,b=2*r,2*k\n    # g(m)/g(m-1), where g=f/H up to a constant.  Odd and\n    # even roots correspond to H and f respectively.\n    p=list(range(b,a+b))\n    q=list(range(a))\n    inc=lambda s:[x+2 for x in s]\n    P=p+inc(q)\n    Q=q+inc(p)\n    U=[a,b,a+1,b+1]\n    V=["}
+{"step": 10587, "utc": "2026-12-18T14:31:56.274Z", "event": "result", "text": []}
+{"step": 10588, "utc": "2026-12-18T14:31:59.917Z", "event": "operation", "text": "Inspect both exact projection ratios."}
+{"step": 10588, "utc": "2026-12-18T14:32:00.024Z", "event": "result", "text": ["projectrange\n6 8 two-step identity, degree 28 H(315) 5678635666125/4859100276173\n7 7 two-step identity, degree 32 H(315) 233581213733275/199223111323093"]}
+{"step": 10589, "utc": "2026-12-18T14:32:10.952Z", "event": "operation", "text": "Set up volume optimization and the move inequalities.\nExcerpt:\n\n# Three finite calculations\n\nFor each row take $k=n-r,\\ l=m-n,\\ j=(r,k,l)$, $N=2m$ and $b_i=2j_i$ for $i=0,1,2$. Write $F$ for the maximum squared absolute volume coefficient of the product $A_0 A_1 A_2$ of unit forms of those degrees. Put\n$$\n f=f_j=\\frac{\\prod_i(m-j_i)!}{m!\\prod_i j_i!}= f_{n,r}(m).\n$$\nCounting pair splittings gives $f$ for the common pairing powers. For fixed $A_2$, optimizing in the other slots gives the squared largest singular value of the split at $2r$ of $Z=*A_2$, with $*$ signed conjugate complementation. Hence $B_{n,r}(m)=F\\ge f$, and any maximizing state gives a last slot. When $r=k$, the polarization ide"}
+{"step": 10589, "utc": "2026-12-18T14:32:10.986Z", "event": "result", "text": []}
+{"step": 10592, "utc": "2026-12-18T14:32:38.659Z", "event": "operation", "text": "Specify dependencies and spectral rows.\nExcerpt:\n* For $(6,7,l)$ use $0\\to1,0\\to2,1\\to0,1\\to2$, each for $d=1,2,3$. In the third move $d=1$ is a permutation. Between 0 and 1 the other outcomes have a half-degree at most three or the two smaller half-degrees $(4,9),(5,8)$. Use [R,F,S,T]. Moving to 2 leaves the two smaller entries summing to $10,11,12$, covered by [I,J,L].\n* For $(6,8,l)$ use the same list except **omit** $1\\to0$ at $d=1$; at $d=2$ that move is a permutation. The other outcomes between 0 and 1 use [R,F,S,E,H]. Moving to 2 leaves a sum of $11,12,13$, covered by [J,L,T] and the just-proved $(6,7,m-13)$.\n* For $(7,7,l)$ use $0\\to1,0\\to2$, each for $d=1,2,3$. Moving to "}
+{"step": 10592, "utc": "2026-12-18T14:32:40.625Z", "event": "result", "text": []}
+{"step": 10593, "utc": "2026-12-18T14:32:55.299Z", "event": "operation", "text": "Specify the complementary self projections and row order."}
+{"step": 10593, "utc": "2026-12-18T14:32:55.366Z", "event": "result", "text": []}
+{"step": 10594, "utc": "2026-12-18T14:33:03.676Z", "event": "operation", "text": "Reconcile the three sets of counts.\nExcerpt:\n## Contradiction\n\nMultiply the entries of $y'$ outside the zero-based index set $J$ by $D'$. Read the resulting integers in row order; for matrices read the lower triangle row by row and reflect. The first five multipliers (four for the diagonal case) are free. All remaining scalar multipliers and leading principal minors of matrix multipliers are strictly positive. The weighted sum, using trace products so off-diagonals count twice, vanishes identically in the indicated coordinates. Here are the exact verification counts over 139 records in each row:\n$$\n\\begin{array}{c|r|r|r}\n (r,k)&\\text{multipliers}&\\text{strict signs}&\\text{zero"}
+{"step": 10594, "utc": "2026-12-18T14:33:03.689Z", "event": "result", "text": []}
+{"step": 10595, "utc": "2026-12-18T14:33:09.257Z", "event": "operation", "text": "Derive the dimension comparison."}
+{"step": 10595, "utc": "2026-12-18T14:33:09.278Z", "event": "result", "text": []}
+{"step": 10597, "utc": "2026-12-18T14:33:25.151Z", "event": "operation", "text": "Build the four-page paper and inspect margins."}
+{"step": 10597, "utc": "2026-12-18T14:33:26.952Z", "event": "result", "text": []}
+{"step": 10598, "utc": "2026-12-18T14:33:33.041Z", "event": "operation", "text": "Check the rendered text, data and imported dependencies."}
+{"step": 10598, "utc": "2026-12-18T14:33:33.506Z", "event": "result", "text": []}
+{"step": 10599, "utc": "2026-12-18T14:33:38.498Z", "event": "operation", "text": "Check the exact ranges of the cited lemmas."}
+{"step": 10599, "utc": "2026-12-18T14:33:38.567Z", "event": "result", "text": []}

@@ -1552,3 +1552,21 @@ Every even cut of 28 through 352 orbitals: two finite calculations
 149 identities in transfer coordinates: [45594, 27267, 6854] last half-dimension 176
 paired entries 7168 decimal tests 1639 least 1.0000000000000000000000000000000E-9
 complex cubic tests 3; altered inputs rejected 3364
+
+Every even cut of 26 and 28 through 630 orbitals
+139 records, multipliers, minors, cancellations [100051, 42922, 13383] cap counts [0, 0, 417, 417]
+139 identities in transfer coordinates: [100051, 42922, 13383]
+6 139 records, multipliers, minors, cancellations [94798, 39754, 13066] cap counts [0, 0, 417, 417]
+6 139 identities in transfer coordinates: [94798, 39754, 13066]
+7 139 records, multipliers, minors, cancellations [42534, 25437, 6394] cap counts [0, 0, 417, 417]
+7 139 identities in transfer coordinates: [42534, 25437, 6394]
+Complex crossed removal tests, degrees 12 and 14, orders 4 and 6
+range26 moves 556 higher traces 3336 paired entries 5029
+decimal checks 1529 least 1.0178794979547725458892794720273868129592266226897894930121927614840724E-9 rejections 3192
+range28-6 moves 417 higher traces 3336 paired entries 4774
+decimal checks 1529 least 1.01590178533310348133357297218756235594715711552997665369140184740700735E-9 rejections 3178
+Complex crossed removal tests, degrees 12 and 14, orders 4 and 6
+range28-7 moves 278 higher traces 1112 paired entries 2142
+decimal checks 1529 least 1E-9 rejections 3178
+6 8 two-step identity, degree 28 H(315) 5678635666125/4859100276173
+7 7 two-step identity, degree 32 H(315) 233581213733275/199223111323093
