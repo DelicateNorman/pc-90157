@@ -421,3 +421,29 @@ trial 4 4 6 2100/143
 trial 3 4 7 150/13
 
 All twelve stages, two overlap rows, spectral parameters, twelve scalar rows and sixteen margins match the PDF.
+
+2 trial 12/5 trace 70 J-b 9/7 min 1/3
+3 trial 100/21 trace 924 J-b 31/22 min 13/22
+4 trial 980/99 trace 12870 J-b 23/15 min 121/169
+5 trial 3024/143 trace 184756 J-b 215/38 min 120505/914736
+6 trial 10164/221 trace 2704156 J-b 110/23 min 78036/600875
+20 altered constants rejected
+
+2 exact coefficients 1/3
+3 exact coefficients 13/22 5/2
+4 exact coefficients 395/442 121/169 84/13
+5 exact coefficients 10178/12213 120505/914736 3555/472 31255/708
+6 exact coefficients 881924/3485075 78036/600875 749008/1131735 67501/6137 116896/1805
+k=7: no feasible b for this certificate
+
+2 paired F, S 12/5 76/15 spectrum 5/3 1/15
+3 paired F, S 100/21 305/14 spectrum 7/3 1/12
+4 paired F, S 980/99 2632/33 spectrum 3 1/11
+5 paired F, S 3024/143 37940/143 spectrum 11/3 2/21
+5 sparse 3 F, S 4/3 30
+5 sparse 6 F, S 2/3 15
+6 paired F, S 10164/221 183348/221 spectrum 13/3 5/51
+6 sparse 3 F, S 4/3 44
+6 sparse 6 F, S 2/3 22
+
+Matched both theorem rows, five coefficient rows and strict gaps to the compiled PDF.

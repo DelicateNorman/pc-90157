@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, seven sharp cases in 28, and general results
+# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 36
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -37,8 +37,14 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(3,3,8)$ | 28 | $825/91$ | [Seven sharp cases](upper28.pdf) |
 | $(3,4,7)$ | 28 | $150/13$ | [Seven sharp cases](upper28.pdf) |
 | $(4,4,6)$ | 28 | $2100/143$ | [Seven sharp cases](upper28.pdf) |
+| $(5,5,5)$ | 30 | $3024/143$ | [Balanced results](balanced36.pdf) · [source](balanced36.md) |
+| $(6,6,6)$ | 36 | $10164/221$ | [Balanced results](balanced36.pdf) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Balanced cuts through 36 orbitals
+
+[Three-page proof](balanced36.pdf) · [source](balanced36.md). For half-degrees $(k,k,k)$, the new cases are ten retained particles out of twenty in 30 orbitals, and twelve out of twenty-four in 36 orbitals. The proof gives one argument for $2\le k\le6$, including equality. A quadratic touches the spectral expression at both eigenvalues of the paired trial. The difference of two estimates on its sum reduces to positive multiples of squared norms at odd orders. Only a five-row rational table is needed. These conclusions are independent of the two open cases in 28 orbitals.
 
 ## Seven sharp cases and two upper bounds in 28 orbitals
 
@@ -175,7 +181,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **seven sharp cases and two bounds in 28 orbitals**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced cases**:
+
+    python3 -B verifybalanced36.py
+    python3 -B replaybalanced36.py
+    python3 -B checkbalanced36.py
+
+The first verifies the identities on affine bases and rejects twenty changes to the constants. The second (SymPy 1.14.0) derives the fifteen coefficients from two-copy coordinates and the alternating projector. The third calculates the trial purities by counting and tests complex determinants. The first and third use only the standard library.
+
+For the **seven sharp cases and two bounds in 28 orbitals**:
 
     python3 -B verifyupper28.py
     python3 -B replayupper28.py
