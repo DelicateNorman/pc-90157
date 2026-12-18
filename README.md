@@ -1,6 +1,18 @@
-# Yang pairing: all six-particle cuts and eight-particle reductions through 100 orbitals
+# Yang pairing: equality at six and eight particles and bounds at arbitrary cut order
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Equality at six and eight particles and a larger range at every cut order
+
+[Proof](ridge.pdf) · [source](ridge.md) · [six end cases](ridge6.jsonl) · [integer check](verifyridge.py) · [symbolic replay](replayridge.py) · [operator and boundary checks](checkridge.py)
+
+At a cut of $2r$ particles out of $2n$ in $2m$ orbitals put $k=m-n$, $l=n-r$. With trace $\binom{2n}{2r}$ the paired value is $\binom nr\binom{m-n+r}r/\binom mr$. **Only paired powers up to phase and change of orthonormal basis attain it** throughout the following ranges, where it is the sharp maximum:
+
+* Six particles: every $3<n<m$.
+* Eight particles: $4<n<m$ with $m\le50$, $\min(k,l)\le5$, $k=l$, or any of the [23 quadrants](central8.md) in either order.
+* Any order: let $c_r=\max_{1\le h\le2r} h^2(2r+1-h)$. Require $l>r$ and $c_r(1/(2k)+1/(2(l-r)))\le1/6$ **in both orders** of $k,l$. In particular $k,l\ge6c_r+r$ suffice. The sharp **value** needs this test in only one order.
+
+The proof recovers two-particle equality from mixed traces. A complementary contraction propagates equality to adjacent half-degrees. A separate continuation argument increases the sufficient threshold from $1/64$ to $1/6$. These statements supersede the indicated value-only or smaller ranges in the earlier papers below. The general conjecture remains open here.
 
 ## Eight particles: through 100 orbitals, including equality
 
@@ -8,7 +20,7 @@ Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#common
 
 For $4<n<m\le50$, the exact eight-particle maximum at trace $\binom{2n}8$ is $\binom n4\binom{m-n+4}4/\binom m4$, with equality precisely at paired powers up to phase and an orthonormal change of basis. Both assertions also hold for $n-4=m-n\le36$. This adds 270 unequal pairs and gives the equality argument for the finite central segment. At each dimension, compare at a largest ratio within the set of cuts with minimum half-degree at most four. The strictly positive constant in the contradiction excludes nonpaired equality too.
 
-The earlier central-line and large-quadrant results below still apply outside this range, without a general uniqueness assertion there.
+The subsequent equality argument above covers the full central line and all the quadrants below.
 
 ## Eight particles: the central line and 23 quadrants
 
@@ -26,7 +38,7 @@ For every $3<n<m$, the maximum over **all** complex unit states of the largest e
 $$
  \frac{\binom n3\binom{m-n+3}3}{\binom m3}.
 $$
-Together with earlier results this settles the exact value when $\min(t,n-t,m-n)\le3$ for a cut at $2t$ of $2n$ particles. There is no new general uniqueness claim. The full even-cut question remains open.
+Together with earlier results this settles the exact value when $\min(t,n-t,m-n)\le3$ for a cut at $2t$ of $2n$ particles. See the later rigidity paper above for the six-particle equality classification. The full even-cut question remains open.
 
 The proof first uses the [six-particle quadrants](wide.pdf) and the [231-case comparison](six231.pdf) and their cited earlier cases. It then treats **all 64** remaining pairs by an estimate on the total excess of two-particle eigenvalues over a threshold. Two scalar inequalities use the existing cubic coordinates. The intermediate weighted result below is not required.
 
@@ -380,6 +392,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **equality and the larger uniform range**:
+
+```sh
+python3 -B verifyridge.py
+python3 -B replayridge.py
+python3 -B checkridge.py
+```
+
+Run next to the included modules and data. The second command uses SymPy 1.14; the first and third use the standard library. The integer calculation checks 1,200 and 7,225 determinant coefficients and 4,488 reverse signs. The symbolic calculation uses a different basis and checks 1,128, 6,975 and 4,288 nonzero shifted terms. Both check six additional cases (4,274 multipliers, 1,850 strict signs, 574 zero coefficients). Ancillary checks include 50 exact systems, 90 intermediate systems, complex examples and 66 rejections. The uniform theorem is analytic. The finite results also use the earlier proofs and checks below.
 
 For **eight particles through 100 orbitals**, leave the data compressed:
 

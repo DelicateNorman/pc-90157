@@ -1368,3 +1368,21 @@ direct self weights and eighth-order removals 99
 270 cases; 201392 multipliers; 88262 positive minors; 25765 coordinates; caps [0, 114, 730, 776]
 270 identities in transfer coordinates: [201392, 88262, 25765]
 270 pairs; 4458 admissible moves; 70225 excess counts; 2970 decimal tests; minimum 1.00027805582207929884070727139050873207406705907273422614538723492672795E-9 ; 3338 rejections
+
+rational cone margins 1/200 10337/75000 17/2841 290/1629 1/8 129/250
+exact normalized dual solves 50
+6 distinct transport steps sampled 674
+8 distinct transport steps sampled 3024
+90 interpolated reverse systems and forward substitutions
+complex paired and unpaired controls 2 3 2 7
+complex paired and unpaired controls 3 4 2 9
+complex paired and unpaired controls 4 5 2 11
+wrong-data rejections 66
+order 6 determinant signs 1200
+order 8 determinant signs 7225
+reverse signs 4488
+6 ends [4274, 1850, 574]
+6 determinant degree 15 terms 93 shifted 1128
+8 determinant degree 28 terms 276 shifted 6975
+reverse shifted terms 4288
+end checks 6 [4274, 1850, 574]
