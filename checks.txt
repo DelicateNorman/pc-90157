@@ -1616,3 +1616,14 @@ Midpoint identity for arbitrary order
 48 systems; 36 on boundary; 192 deformation checks; 232 rejections
 60 string systems; 1380 positive coefficients
 Outside the claim, (4,36,36) fails the strict sign test.
+
+Convolution at growing cut order
+K upper bound under 15125
+Path bounds: terminal, exterior, present, omitted, odd subset
+[1812, 20160, 135564, 25056, 42180]
+36 systems; 13920 entries; 616 alterations detected
+700000 symmetric e 1.999999999996556 t 2.8412836116768547 ratio 0.9473812352358009
+25000000 symmetric e 2.399999999999996 t 3.1237332922097583 ratio 0.7213653872117889
+1000000000 symmetric e 2.4 t 3.1389405299731306 ratio 0.5586110418364728
+1000000000000000000000000 symmetric e 2.4 t 3.1415926535091776 ratio 0.453311716794044
+100000000000000000000000000000000000000000000000000000000000000000000000000000000 symmetric e 2.4 t 3.141592653589793 ratio 0.4532935513304603

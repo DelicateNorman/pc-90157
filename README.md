@@ -2,6 +2,17 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## An exact range approaching the convolution threshold at growing cut order
+
+[Four-page proof](convolution.pdf) · [source](convolution.md) · [rational and path checks](checkconvolution.py) · [independent matrix calculation](replayconvolution.py) · [examples](ballconvolution.py)
+
+At the cut retaining $2r$ of $2n$ fermions on $2m$ orbitals, let $k=m-n$, $l=n-r$, $c_r=\max_{1\le j\le2r}j^2(2r+1-j)$ and $e=c_r(1/(2k)+1/(2(l-r)))$ with $l>r$. The exact pairing value in the next section holds whenever
+
+* $r\ge700000$ and $e\le2$, or
+* $r\ge25000000$ and $e\le\pi^2/4-250/\sqrt r$.
+
+Thus every fixed threshold below $\pi^2/4$ works for sufficiently large $r$. In both ranges the two orientations give the equality classification as below. The proof compares the two families of transfer coefficients to a convolution on the integer line. The limiting constant is a bound for the method; the unrestricted finite conjecture remains open.
+
 ## Arbitrary cut order: an exact bound from the midpoint identity
 
 [Three-page proof](midpoint.pdf) · [source](midpoint.md) · [rational checks](checkmidpoint.py) · [independent string calculation](stringmidpoint.py)
@@ -553,6 +564,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For the **convolution theorem**:
+
+```sh
+python3 -B checkconvolution.py
+python3 -B replayconvolution.py
+python3 -B ballconvolution.py
+```
+
+Use Python 3.10 or later with assertions enabled. The first script uses the standard library and checks the Taylor bounds, Laurent inverse and finite path estimates. The other two use python-flint 0.9.0. The replay tests the matrix transformation, recovers the original identity at small orders and rejects alterations. The examples check five large orders with 320-bit real balls and exact rational cut parameters. Only the printed values are rounded. These examples are supplemental; the theorem uses analytic bounds.
 
 For the **midpoint theorem**, the following checks are supplemental:
 
