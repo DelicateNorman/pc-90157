@@ -1,6 +1,14 @@
-# Yang pairing: all even cuts through twenty fermions, eight out of 22, 24 and 26, and arbitrary orders
+# Yang pairing: all even cuts through twenty fermions, the 22-particle bounds and higher orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## All even cuts of 22 fermions through 1,300 orbitals and a uniform bound
+
+[Five-page proof](cut56.pdf) · [source](cut56.md) · [integer certificates](cut56.jsonl.gz) · [rational verifier](verifycut56.py) · [transfer replay](replaycut56.py) · [controls](checkcut56.py)
+
+For 22 fermions in $2m$ orbitals ($m>11$), retaining $2r$ particles with $1\le r\le10$, the maximum at trace $\binom{22}{2r}$ is at least the pairing value $\binom{11}r\binom{m-11+r}r/\binom mr$ and strictly less than 1.0061 times that value. For $m\le650$ or $r\notin\{5,6\}$ the maximum equals the pairing value, with only paired maximizers up to a change of basis and phase.
+
+The exact value at cuts 10 and 12 above 1,300 orbitals remains open. The comparison there uses three different thresholds for three triples, bounding the largest ratio to the respective thresholds. Nine groups of bounds and projection through successive hyperplanes suffice.
 
 ## Eight-particle cuts of 22, 24 and 26 fermions, all even dimensions
 
@@ -8,7 +16,7 @@ Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#common
 
 For $n=11,12,13$ and every integer $m>n$, retaining eight particles out of $2n$ in $2m$ orbitals, the sharp top eigenvalue at trace $\binom{2n}8$ is $\binom n4\binom{m-n+4}4/\binom m4$. All maximizers are pairing powers up to a change of basis and phase. This also holds for the transposed cuts. Equivalently we have paired equality at $(4,k,l)$ for all $k\le9$ and all $l\ge1$, including permutations, together with the earlier cases.
 
-The new proof uses 747 finite certificates and a rigidity argument from just one mixed trace list on the two unbounded intervals. One-body uniformity is a consequence of equality, not a hypothesis. For 22 fermions the unresolved family is now $(5,6,m-11)$ beyond earlier results.
+The new proof uses 747 finite certificates and a rigidity argument from just one mixed trace list on the two unbounded intervals. One-body uniformity is a consequence of equality, not a hypothesis. The new 22-particle result above uses this eight-particle theorem.
 
 ## Every even cut of twenty fermions, all even dimensions
 
@@ -424,6 +432,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **all even cuts of 22 fermions**, keep cut56.jsonl.gz compressed and run:
+
+```sh
+python3 -B verifycut56.py
+python3 -B replaycut56.py
+python3 -B checkcut56.py
+```
+
+Standard library, optional gmpy2 for the replay. Expect 623 exact and 27 weighted records, 386,154 multipliers, 128,754 positive minors or scalars and 52,054 zero coefficients. The independent calculation also checks every projection step through 20,000 orbitals and the limiting factor. The controls include 2,600 moves, 6,853 decimal tests and 12,719 rejections.
 
 For **eight out of 22, 24 and 26**, use the components referenced in the paper and run:
 
