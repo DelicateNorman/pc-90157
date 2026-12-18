@@ -1,6 +1,28 @@
-# Yang pairing: all even cuts through 26 fermions and results at higher orders
+# Yang pairing: all even cuts through 28 fermions and results at higher orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## All even cuts of 28 fermions in every allowed even dimension
+
+[Proof](complete28.pdf) · [source](complete28.md) · [integer polynomials](complete28.json.gz) · [symbolic verification](verifycomplete28.py) · [transfer replay](replaycomplete28.py) · [controls](checkcomplete28.py)
+
+For $1\le r<14<m$ the maximum top eigenvalue at trace $\binom{28}{2r}$ over arbitrary complex unit 28-forms in $2m$ orbitals is
+
+$$
+ \binom{14}r\binom{m-14+r}r\bigg/\binom mr .
+$$
+
+The only maximizing states are the normalized pairing powers up to phase and unitary change of basis. This replaces the 2% estimate. Use the [eight-particle proof](eight28.pdf) through 710 orbitals for 8/20 and the [630-orbital proof](range630.pdf) for the remaining finite ranges. The four new proofs proceed in order 8/20, 10/18, 12/16 and 14/14. They use the [26-particle theorem](ray67.pdf) below. At the middle cut we give a separate third-moment estimate including excess one-body purity. The problem for arbitrary particle numbers remains open.
+
+Keep the data compressed and run these from the repository root with Python 3.10 or later, python-flint and preferably gmpy2:
+
+~~~sh
+python3 -B verifycomplete28.py
+python3 -B replaycomplete28.py
+python3 -B checkcomplete28.py
+~~~
+
+Expect 784 polynomials, 310 identically zero coordinates, 51,259 positive coefficient matrices and 83,700 independent checks in transfer weights. The 138 rejection tests include the correction for switching between two expressions for the purity. See the proof for the exact lower endpoints.
 
 ## All even cuts of 26 fermions in every allowed even dimension
 
@@ -87,7 +109,7 @@ Take $m>15$, $1\le r\le14$ and arbitrary complex unit 30-fermion states in $2m$ 
 
 The first interval follows from the earlier small dimensions. The second is new. The four cuts with $r=4,5,6,7$ are compared together at each dimension. The proof also gives a strict ratio below $101/100$ at 29 auxiliary dimensions. It does not settle exact optimality in all dimensions.
 
-## A joint bound for 28 fermions within two per cent of pairing
+## Earlier joint bound for 28 fermions within two per cent of pairing
 
 [Three-page proof](jointbound28.pdf) · [source](jointbound28.md) · [data](jointbound28.jsonl.gz) · [trace verifier](verifyjointbound28.py) · [independent replay](replayjointbound28.py) · [controls](checkjointbound28.py) · [dimension comparison](projectjointbound28.py)
 

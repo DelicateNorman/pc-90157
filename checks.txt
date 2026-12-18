@@ -1664,3 +1664,36 @@ All even cuts of 26 in every even dimension
 1180 paired entries; ordinary caps False
 60 corruptions rejected
 1180 paired entries; ordinary caps True
+
+All even cuts of 28 in every even dimension
+purity minimum, multiplicity (Fraction(1319, 2000), 2)
+4 45 224 90 75 88 13789
+5 45 232 96 74 92 14018
+6 45 238 100 68 94 17691
+7 45 90 55 62 36 5761
+unrounded minimum 0.660414715327547 2
+4 13789 reversed coefficients
+4 23760 transfer coordinates
+5 14018 reversed coefficients
+5 24840 transfer coordinates
+6 17691 reversed coefficients
+6 25380 transfer coordinates
+7 5761 reversed coefficients
+7 9720 transfer coordinates
+unnormalized cube 15984 traces 74592 15984
+4 (32, 648) decimal checks and spectral counts
+896 paired entries; ordinary caps False
+34 corruptions rejected
+896 paired entries; ordinary caps True
+5 (32, 648) decimal checks and spectral counts
+928 paired entries; ordinary caps False
+34 corruptions rejected
+928 paired entries; ordinary caps True
+6 (32, 648) decimal checks and spectral counts
+952 paired entries; ordinary caps False
+34 corruptions rejected
+952 paired entries; ordinary caps True
+7 (32, 648) decimal checks and spectral counts
+360 paired entries; ordinary caps False
+36 corruptions rejected
+360 paired entries; ordinary caps True
