@@ -495,3 +495,11 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 15:01–15:04. Completed all four records at each dimension using nearby multiplier scales. Reconstructed the rows and signs separately in traces and transfer weights.
 * 15:04–15:07. Tested the moves on disjoint determinants, paired examples, modified inputs and omissions. Compared each product with individual projection steps and the limiting formula.
 * 15:07–15:09. Checked the exact sorted triples, the 26-fermion input, trace convention, literature, form and the three-page proof.
+
+## 18 December 2026 UTC · thirty fermions
+
+* 15:11–15:15. Changed the four-cut comparison to degree 30. Explored higher orders and self projections without relying on these for the submitted results. Verified initial exact trials at half-dimensions 60, 80 and 100.
+* 15:15–15:23. Rescaled from nearby solutions and found 276 sharp records for 52 through 120. Reconstructed them in two bases. Derived the spectral recurrence with trace 435 and a first-step crossed term on 28 particles. Tested complex inputs, disjoint determinants and changes to record coverage.
+* 15:23–15:27. Checked the different thresholds for 28 through 51, including changes of sorted order after a move. Used the prior auxiliary points at 26 and 28 particles to bound comparisons in larger dimensions.
+* 15:27–15:31. Added the remaining points through 6000. Checked all gaps and the limit by telescoping and single-orbital steps. Reviewed statements, references, status and the current form.
+* From 15:31. Checked the complete 488-record set, including both transition dimensions and the changed comparison factors. Compared the factorial formula with both transposed cuts. Reviewed the four-page proof and dependencies.

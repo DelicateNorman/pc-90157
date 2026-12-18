@@ -2,6 +2,14 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut of 30 fermions: exact in 104 to 240 orbitals and a uniform bound
+
+[Four-page proof](thirty.pdf) · [source](thirty.md) · [data](thirty.jsonl.gz) · [trace verifier](verifythirty.py) · [independent replay](replaythirty.py) · [controls](checkthirty.py) · [dimension comparison](projectthirty.py)
+
+Take $m>15$, $1\le r\le14$ and arbitrary complex unit 30-fermion states in $2m$ orbitals. At trace $\binom{30}{2r}$ the maximum largest eigenvalue divided by the pairing value $\binom{15}r\binom{m-15+r}r/\binom mr$ is strictly below $103/100$. This ratio is **one for $16\le m\le27$ and $52\le m\le120$**, with only normalized pairing powers maximizing up to phase and unitary change of basis.
+
+The first interval follows from the earlier small dimensions. The second is new. The four cuts with $r=4,5,6,7$ are compared together at each dimension. The proof also gives a strict ratio below $101/100$ at 29 auxiliary dimensions. It does not settle exact optimality in all dimensions.
+
 ## A joint bound for 28 fermions within two per cent of pairing
 
 [Three-page proof](jointbound28.pdf) · [source](jointbound28.md) · [data](jointbound28.jsonl.gz) · [trace verifier](verifyjointbound28.py) · [independent replay](replayjointbound28.py) · [controls](checkjointbound28.py) · [dimension comparison](projectjointbound28.py)
@@ -533,6 +541,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **thirty fermions**, keep thirty.jsonl.gz compressed:
+
+```sh
+python3 -B verifythirty.py
+python3 -B replaythirty.py
+python3 -B checkthirty.py
+python3 -B projectthirty.py
+```
+
+Use Python 3.10 or later with assertions enabled in this directory. Keep verifytwelve28.py, replaytwelve28.py, verifyjointbound28.py, verifyextend26.py and verifyrange26.py for imports. The standard library suffices; gmpy2 is optional. Both reconstructions check all 488 records, with 344,040 multipliers, 143,472 strict signs and 45,994 cancellations.
 
 For the **joint 28-fermion comparison**, keep jointbound28.jsonl.gz compressed:
 

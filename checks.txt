@@ -1599,3 +1599,15 @@ Joint comparison for 28 fermions below 51/50
 6 11342 steps; 15 bounds; max and first dimension (Fraction(2527647845304785573454836207159, 2479387794846900317098220915000), 350)
 7 11342 steps; 15 bounds; max and first dimension (Fraction(3711330462744279570529774503935047, 3639387084578842965454888557375000), 350)
 overall maximum 1.0197679929321841
+
+Thirty fermions in every even dimension: exact intervals and a uniform comparison
+488 raw identities; multipliers, signs, cancellations [344040, 143472, 45994] cap counts [0, 36, 1440, 1452]
+488 identities in transfer coordinates: [344040, 143472, 45994]
+Complex commutator and reversed-order negative test at degree 30
+13664 comparisons; 5368 decimal checks; minimum 1.001092836259715977616288308531913294610496229104097596396511390611760297283450905E-9
+12576 rejections; 47940 paired entries
+4 11702 steps; 30 bounds; max and first dimension (Fraction(159202860609006729, 155222444895432500), 155)
+5 11702 steps; 30 bounds; max and first dimension (Fraction(2923123723641972551169, 2844078768841051524500), 155)
+6 11702 steps; 30 bounds; max and first dimension (Fraction(1419694687641627441214053, 1379378202887909989382500), 155)
+7 11702 steps; 30 bounds; max and first dimension (Fraction(130289640568935075162537285969, 126501395608647337216279692500), 155)
+overall maximum from 120 onward 1.0299462700949742
