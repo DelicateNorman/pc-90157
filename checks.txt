@@ -730,3 +730,30 @@ degree 4 square 150/7
 degree 6 square 33/7
 
 PDF result, trace, 5 subset bounds, rounded increments, mixed bound, 10 direction tests, coefficient and box counts matched. 43 rows cover the range, positive joint weights start at row 7.
+
+1 4 5 1 6 1
+2 10 11 9/5 70 15
+3 16 17 25/7 924 210
+4 22 23 245/33 12870 3003
+5 28 29 2268/143 184756 43758
+6 34 35 7623/221 2704156 646646
+7 40 41 122694/1615 40116600 9657700
+8 46 47 1254825/7429 601080390 145422675
+9 52 53 165308/437 9075135300 2203961430
+10 58 59 59676188/70035 137846528820 33578000610
+11 64 65 199372719/103385 2104098963720 513791607420
+12 70 71 295429043/67425 32247603683100 7890371113950
+complex split, order and multiplicity 1 1 (-598, -138)
+complex split, order and multiplicity 1 2 (-156, 12)
+complex split, order and multiplicity 2 1 (-164, 496)
+complex split, order and multiplicity 2 2 (108, 1056)
+complex split, order and multiplicity 3 1 (60, 380)
+complex split, order and multiplicity 3 2 (-20, 490)
+complex split, order and multiplicity 5 1 (0, 100)
+complex split, order and multiplicity 5 2 (-30, 58)
+complex split, order and multiplicity 12 1 (-40, 480)
+complex split, order and multiplicity 12 2 (62, 154)
+rotated partner 2 9/5
+rotated partner 3 25/7
+
+All eight balanced inputs, even and odd dimensions, values and both traces checked against the PDF. Deficit and endpoints agree.

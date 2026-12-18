@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 72
+# Yang pairing through 26 orbitals, eight sharp cases in 28, and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -37,16 +37,28 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(3,3,8)$ | 28 | $825/91$ | [Seven sharp cases](upper28.pdf) |
 | $(3,4,7)$ | 28 | $150/13$ | [Seven sharp cases](upper28.pdf) |
 | $(4,4,6)$ | 28 | $2100/143$ | [Seven sharp cases](upper28.pdf) |
+| $(4,5,5)$ | 28 | $2268/143$ | [One-orbital descent](descent.pdf) |
 | $(5,5,5)$ | 30 | $3024/143$ | [Balanced results](balanced36.pdf) · [source](balanced36.md) |
+| $(5,6,6)$ | 34 | $7623/221$ | [One-orbital descent](descent.pdf) |
 | $(6,6,6)$ | 36 | $10164/221$ | [Balanced results](balanced36.pdf) |
+| $(6,7,7)$ | 40 | $122694/1615$ | [One-orbital descent](descent.pdf) |
 | $(7,7,7)$ | 42 | $163592/1615$ | [Two leading eigenvalues](balanced48.pdf) · [source](balanced48.md) |
+| $(7,8,8)$ | 46 | $1254825/7429$ | [One-orbital descent](descent.pdf) |
 | $(8,8,8)$ | 48 | $1673100/7429$ | [Two leading eigenvalues](balanced48.pdf) |
+| $(8,9,9)$ | 52 | $165308/437$ | [One-orbital descent](descent.pdf) |
 | $(9,9,9)$ | 54 | $661232/1311$ | [Balanced 54](balanced54.pdf) · [source](balanced54.md) |
+| $(9,10,10)$ | 58 | $59676188/70035$ | [One-orbital descent](descent.pdf) |
 | $(10,10,10)$ | 60 | $238704752/210105$ | [Balanced 60](balanced60.pdf) · [source](balanced60.md) |
+| $(10,11,11)$ | 64 | $199372719/103385$ | [One-orbital descent](descent.pdf) |
 | $(11,11,11)$ | 66 | $265830292/103385$ | [Balanced 66](balanced66.pdf) · [source](balanced66.md) |
+| $(11,12,12)$ | 70 | $295429043/67425$ | [One-orbital descent](descent.pdf) |
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## One-orbital descent and the eighth sharp case in 28 orbitals
+
+[Proof](descent.pdf) · [source](descent.md) · [checks](checkdescent.py). For every $k$ the maximum squared product norm of two unit $2k$-forms in $6k-1$ orbitals is exactly three quarters of the maximum in $6k$. A sharp balanced bound therefore descends to $6k-2$ orbitals. This settles $(k-1,k,k)$ through $k=12$ including equality. In particular $(4,5,5)$ is sharp at $2268/143$. Only $(3,5,6)$ is unresolved here in 28 orbitals.
 
 ## Balanced cuts through 72 orbitals
 
@@ -70,21 +82,21 @@ Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) 
 
 ## Balanced cuts through 36 orbitals
 
-[Three-page proof](balanced36.pdf) · [source](balanced36.md). For half-degrees $(k,k,k)$, the new cases are ten retained particles out of twenty in 30 orbitals, and twelve out of twenty-four in 36 orbitals. The proof gives one argument for $2\le k\le6$, including equality. A quadratic touches the spectral expression at both eigenvalues of the paired trial. The difference of two estimates on its sum reduces to positive multiples of squared norms at odd orders. Only a five-row rational table is needed. These conclusions are independent of the two open cases in 28 orbitals.
+[Three-page proof](balanced36.pdf) · [source](balanced36.md). For half-degrees $(k,k,k)$, the new cases are ten retained particles out of twenty in 30 orbitals, and twelve out of twenty-four in 36 orbitals. The proof gives one argument for $2\le k\le6$, including equality. A quadratic touches the spectral expression at both eigenvalues of the paired trial. The difference of two estimates on its sum reduces to positive multiples of squared norms at odd orders. Only a five-row rational table is needed. These proofs do not use any 28-orbital comparison.
 
-## Seven sharp cases and two upper bounds in 28 orbitals
+## Earlier bounds in 28 orbitals
 
-[Proof](upper28.pdf) · [source](upper28.md) · [integer certificates](upper28.json). The seven 28-orbital entries in the table are now **unconditional**, including their equality cases. In particular, all 28-orbital triples with a four-form slot are settled. Writing $R$ for each maximum divided by its paired trial,
+[Proof](upper28.pdf) · [source](upper28.md) · [integer certificates](upper28.json). This gives seven sharp values and bounds the two other ratios. The $(4,5,5)$ bound is superseded by the descent theorem. For $(3,5,6)$ we still have
 
 $$
-1\le R_{356}<511/500,\qquad 1\le R_{455}<107/100 .
+1\le F_{356}/(168/13)<511/500.
 $$
 
-The trials are $168/13$ and $2268/143$, respectively. These are the only two triples left open here in 28 orbitals. The proof first bounds the largest ratio using the earlier reduction. Each later test uses only the bounds from completed stages for transfers to other triples. A stronger overlap exclusion for the repeated ten-form, and three spectral tests for the last triple, help close the comparisons.
+The proof first bounds the largest ratio by the earlier reduction, then uses only estimates from completed stages in later transfers.
 
 ## Earlier reduction to two inequalities in 28 orbitals
 
-[Proof](reduction28.pdf) · [source](reduction28.md) · [integer certificates](reduction28.json). Divide each maximum by the corresponding paired trial value. The largest ratio over all positive triples of sum fourteen equals the larger of the ratios for $(3,5,6)$ and $(4,5,5)$. If the largest ratio exceeds one, only these two triples can attain it. Thus proving the squared maxima are at most $168/13$ and $2268/143$ respectively would settle all 28-orbital inequalities. We have not proved these two bounds.
+[Proof](reduction28.pdf) · [source](reduction28.md) · [integer certificates](reduction28.json). Divide each maximum by the corresponding paired trial value. The largest ratio over all positive triples of sum fourteen equals the larger of the ratios for $(3,5,6)$ and $(4,5,5)$. If the largest ratio exceeds one, only these two triples can attain it. Thus proving the squared maxima are at most $168/13$ and $2268/143$ respectively would settle all 28-orbital inequalities. The second bound is now proved by descent.
 
 The proof tests seven candidate triples. For $(3,4,7)$ it can use three separate eigenbases on the same six blocks of weights. Only one of the bases enters the eigenvalue-count split.
 
@@ -207,7 +219,13 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced case in 72 orbitals** the required data are in balanced72.json:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **one-orbital descent**:
+
+    python3 -B checkdescent.py
+
+This standard-library check covers the values, traces, polarization, the two orientations of the lift and a prescribed orbital with a rotated partner. The proof is analytic.
+
+For the **balanced case in 72 orbitals** the required data are in balanced72.json:
 
     python3 -B verifycap72.py
     python3 -B verifybalanced72.py
