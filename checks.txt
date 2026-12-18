@@ -285,3 +285,42 @@ paired maps in twelve orbitals, r = 2 entries 270
 paired maps in twelve orbitals, r = 4 entries 1260
 
 15 certificate rows match PDF on 6 pages
+
+2380 30 19 None 1518682320929
+2470 34 22 None 14538802826758
+2560 37 17 None 26437254264461
+3371 18 11 (29, 13) 27739950280472
+3372 18 11 (31, 14) 51290995179503
+3461 39 25 (24, 12) 3984622739782
+3462 39 23 (27, 13) 7563544974134
+3552 17 13 (26, 7) 1816082561722
+4451 20 13 (30, 12) 12923827927194
+4452 20 14 (32, 13) 34066041234130
+
+all 282 coordinates agree
+3371 root cells 13
+3372 root cells 11
+3461 root cells 11
+3462 root cells 10
+3552 root cells 16
+4451 root cells 13
+4452 root cells 10
+ten altered certificates rejected
+
+cross 6 8 6 0
+cross 6 14 6 676
+cross 8 10 6 50
+cross 10 10 6 220890
+trial 2 3 8 75/13
+trial 2 4 7 90/13
+trial 2 5 6 98/13
+trial 3 3 7 1200/143
+trial 3 4 6 1470/143
+trial 3 5 5 1568/143
+trial 4 4 5 1764/143
+16+16: first nonzero mass 6 10/46189
+
+spectra, overlaps and caps checked, 355 gap 27467*w**2/188160 - 9427*w/78400 + 3737/147000 -435479/1128960000
+seven invalid scalar perturbations failed
+
+PDF matches 7 level and creation rows, 7 spectral rows, 10 counts and separation floors

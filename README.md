@@ -1,4 +1,4 @@
-# Yang pairing through 24 orbitals, and general results
+# Yang pairing through 26 orbitals and general results
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -23,8 +23,19 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(2,3,7)$ | 24 | $60/11$ | [Sharp 24](sharp24.pdf) and [mixed comparisons](mixedcuts24.pdf) |
 | $(2,4,6)$ | 24 | $70/11$ | [Sharp 24](sharp24.pdf) and [mixed comparisons](mixedcuts24.pdf) |
 | $(2,5,5)$ | 24 | $147/22$ | [Sharp 24](sharp24.pdf) and [ten-form comparison](ten24.pdf) |
+| $(2,3,8)$ | 26 | $75/13$ | [Sharp 26 PDF](sharp26.pdf) · [source](sharp26.md) |
+| $(2,4,7)$ | 26 | $90/13$ | [Sharp 26](sharp26.pdf) |
+| $(2,5,6)$ | 26 | $98/13$ | [Sharp 26](sharp26.pdf) |
+| $(3,3,7)$ | 26 | $1200/143$ | [Sharp 26](sharp26.pdf) |
+| $(3,4,6)$ | 26 | $1470/143$ | [Sharp 26](sharp26.pdf) |
+| $(3,5,5)$ | 26 | $1568/143$ | [Sharp 26](sharp26.pdf) |
+| $(4,4,5)$ | 26 | $1764/143$ | [Sharp 26](sharp26.pdf) |
 
-Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 24 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## How the 26-orbital proof works
+
+Consider a triple with the largest ratio of maximum to paired trial. Using that ratio in the contraction matrices permits testing seven triples together. For four of them, a further spectral test uses the eigenbasis of the mean of two reductions. A stronger nearest-pair exclusion at $(3,5,5)$ and separate eigenvalue counts in three other cases lead to ten [integer certificates](sharp26.json). The exact argument and equality cases are in the [proof](sharp26.pdf).
 
 ## How the 24-orbital proof works
 
@@ -141,7 +152,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **sharp 24-orbital result**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **sharp 26-orbital result**:
+
+    python3 -B verifysharp26.py
+    python3 -B replaysharp26.py
+    python3 -B checksharp26.py
+
+The first checks [sharp26.json](sharp26.json) with exact fractions, including the scalar inequalities via [scalar26.py](scalar26.py). The second (SymPy 1.14.0) compares all 282 coordinates under a different reconstruction, tests the scalar rows by real root isolation and rejects ten mutations. The last tests the paired values, complex cross terms and the cutoff for a sixteen-form. The first and third need only the standard library. No numerical optimizer is needed for verification.
+
+For the **sharp 24-orbital result**:
 
     python3 -B verifysharp24.py
     python3 -B replaysharp24.py
