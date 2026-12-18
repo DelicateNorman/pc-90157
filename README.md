@@ -12,6 +12,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
 | All $i,j,k>0$, $15\le i+j+k=m\le21$ | 30–42 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Rectangular projections](cross42.pdf) · [source](cross42.md) · [data](cross42.json) |
 | $(2,k,l)$ for all $k,l\ge1$ | $2m=2(k+l+2)$ | $\binom{k+2}2\binom{l+2}2/\binom m2$ | [Proof](fourall.pdf) · [source](fourall.md) · [polynomials](fourall.json) |
+| $(3,6,m-9)$ | $2m$, $m\ge10$ | $84(m-6)(m-7)(m-8)/(m(m-1)(m-2))$ | [Proof](sixby12.pdf) · [source](sixby12.md) |
 | $(r,k,m-r-k)$ for $(r,k)=(3,4),(3,5),(4,4)$ | $2m$, $m>r+k$ | $\binom{r+k}r\binom{m-k}r/\binom mr$ | [Proof](sixteen.pdf) · [source](sixteen.md) · [data](sixteen.json) |
 | $(3,3,m-6)$ | $2m$, $m\ge7$ | $20(m-3)(m-4)(m-5)/(m(m-1)(m-2))$ | [Proof](sixall.pdf) · [source](sixall.md) |
 | $(2,3,m-5)$ | $2m$, $m\ge6$ | $10(m-3)(m-4)/(m(m-1))$ | [General PDF](four6.pdf) · [source](four6.md) · [certificate](four6.json) |
@@ -103,6 +104,12 @@ $$
 \binom n2\binom{m-n+2}2/\binom m2 .
 $$
 The maximizing states are precisely the paired powers up to unitary and phase. The proof applies to arbitrary complex inputs and gives every permutation of the three half-degrees with a two. It subtracts a multiple of the two-particle removal map before applying the two-particle bound. This yields a certificate with just two matrices of size two and no cubic moments. A single polynomial identity covers the two free parameters after symmetry and the two-particle endpoint. This includes the earlier two four-form and four-six results, whose separate arguments are retained.
+
+## Six-particle cut of eighteen fermions
+
+[Proof](sixby12.pdf) · [source](sixby12.md) · [polynomials](tail36.json) · [finite tables](fin36.json) · [verification](verify36.py) · [transfer replay](replay36.py) · [controls](check36.py).
+
+For a six-form times a twelve-form the sharp squared product for $m\ge10$ is $84(m-6)(m-7)(m-8)/(m(m-1)(m-2))$, with simultaneous pairing necessary for equality. Thus the six-particle reduction of eighteen particles at trace 18,564 is sharp; the eight-particle cut of eighteen remains unresolved here in general. Two small certificates use the pair spectrum exclusion under nonpairing, while the identity starting at 60 orbitals works directly at a maximum.
 
 ## Every even cut of fourteen and sixteen fermions
 
@@ -314,6 +321,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **the six-particle cut of eighteen fermions**:
+
+```sh
+python3 -B verify36.py
+python3 -B replay36.py
+python3 -B check36.py
+```
+
+The first command uses SymPy 1.14.0. Check 57 polynomial multipliers and two lists of 79 integers. The second and third use the standard library and included code. Expect 154 interpolation nodes, 4,606 Newton coefficients, 215 perturbations rejected, two independent decimal checks of the rational hypotheses and three direct exterior controls.
 
 For **fourteen and sixteen fermions in arbitrary even dimension**:
 

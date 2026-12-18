@@ -1243,3 +1243,20 @@ trial (4, 4, 1) four-index cross 656460
 trial (4, 5, 1) four-index cross 3792600
 
 5 pages; margins, 13 references to prior proofs, 118 polynomials and 6161 sign tests cross-checked
+
+36 rows 57 coordinates 36 D 39 row 43 multiplier 98 minors 4707
+28 rows 79 coordinates 36 D 0 row 0 multiplier 0 minors 160
+29 rows 79 coordinates 36 D 0 row 0 multiplier 0 minors 160
+
+28 79 rows; 79 rejections
+29 79 rows; 79 rejections
+154 nodes; 57 rejections; 4606 Newton coefficients
+
+28 smallest of six margins 0.00926117034852304386749262736931461420368271960035191871914391549783943565
+29 smallest of six margins 0.01225837245814863580591637591621637478595838358365601817474185869412917714
+generic (3, 6, 1) four-index cross 6506
+stationary (3, 6, 1) four-index cross 0
+
+trial (3, 6, 1) four-index cross 882000
+
+3 pages, trace 18564, pairing formula, 57 polynomial and 2 x 79 integer multipliers checked.
