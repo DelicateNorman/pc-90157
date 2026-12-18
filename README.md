@@ -2,13 +2,24 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut of 28 fermions through 352 orbitals
+
+[Five-page proof](all28.pdf) · [source](all28.md)
+
+For $15\le m\le176$, on arbitrary complex unit 28-fermion states in $2m$ orbitals, the maximum at every cut $2r$, $1\le r\le13$, with trace $\binom{28}{2r}$ is $\binom{14}r\binom{m-14+r}r/\binom mr$. Only the normalized pairing powers attain it up to phase and unitary change of basis. This proves the two remaining splits in this range, first twelve and sixteen, then fourteen and fourteen. The general conjecture remains open.
+
+* Twelve and sixteen: [data](twelve28.jsonl.gz) · [trace verifier](verifytwelve28.py) · [transfer replay](replaytwelve28.py) · [controls](checktwelve28.py).
+* Fourteen and fourteen: [data](diag28.jsonl.gz) · [trace verifier](verifydiag28.py) · [transfer replay](replaydiag28.py) · [controls](checkdiag28.py).
+
+The first calculation keeps all mixed projections. The second uses a repeated input, an exact zero from the derivative of its exterior cube and projections through order 28 on the complementary form.
+
 ## Ten out of 28 fermions through 630 orbitals
 
 [Four-page proof](ten28.pdf) · [source](ten28.md) · [certificates](ten28.jsonl.gz) · [trace verifier](verifyten28.py) · [transfer replay](replayten28.py) · [controls](checkten28.py)
 
 For arbitrary complex unit 28-fermion states in $2m$ orbitals, $14<m\le315$, the maximum at the ten-particle cut with trace 13123110 is $2002\binom{m-9}5/\binom m5$. The only maximizers are the normalized pairing powers up to phase and unitary change of basis. For larger $m$ the maximum is strictly below $21/20$ times the same expression. Exact optimality above 630 orbitals remains open here.
 
-The proof tests moving several pairs at once. It uses the preceding eight-particle comparison at three auxiliary dimensions. For 28 fermions through 630 orbitals this leaves only the splits into twelve and sixteen and into fourteen and fourteen.
+The proof tests moving several pairs at once. It uses the preceding eight-particle comparison at three auxiliary dimensions. For 28 fermions from 354 through 630 orbitals this leaves only the splits into twelve and sixteen and into fourteen and fourteen.
 
 ## Eight out of 28 fermions through 710 orbitals
 
@@ -494,6 +505,19 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **all even cuts of 28 through 352 orbitals**, keep both twelve28.jsonl.gz and diag28.jsonl.gz compressed:
+
+```sh
+python3 -B verifytwelve28.py
+python3 -B replaytwelve28.py
+python3 -B checktwelve28.py
+python3 -B verifydiag28.py
+python3 -B replaydiag28.py
+python3 -B checkdiag28.py
+```
+
+Python 3.10 or later with assertions enabled and optional gmpy2 for the replays. The two calculations together have 298 certificates, 148,220 multipliers, 70,529 strict signs and 20,932 zero coefficients. Supplementary tests include both sets of rows on paired trial spectra.
 
 For **ten out of 28**, leave ten28.jsonl.gz compressed:
 

@@ -6486,3 +6486,105 @@
 {"step": 10297, "utc": "2026-12-18T13:47:04.432Z", "event": "result", "text": ["873 pair moves; 5298 higher traces; 3168 decimal tests; minimum 1.00499793842884678887626843564780553289460877610437421398255672661835375E-9\n6075 rejections; paired 14..16; complex commutator at 26 and 28 particles; order 4, 6 and 8 Grams"]}
 {"step": 10298, "utc": "2026-12-18T13:47:09.474Z", "event": "operation", "text": "Check the posted scope, original statement and latest public status."}
 {"step": 10298, "utc": "2026-12-18T13:47:12.506Z", "event": "result", "text": []}
+{"step": 10310, "utc": "2026-12-18T13:48:59.420Z", "event": "operation", "text": "Set up twelve out of 28 using the preceding result."}
+{"step": 10310, "utc": "2026-12-18T13:49:02.873Z", "event": "result", "text": []}
+{"step": 10313, "utc": "2026-12-18T13:49:25.406Z", "event": "operation", "text": "Sample orders six and eight."}
+{"step": 10313, "utc": "2026-12-18T13:49:26.120Z", "event": "result", "text": []}
+{"step": 10315, "utc": "2026-12-18T13:49:36.095Z", "event": "operation", "text": "Inspect candidate and failed dimensions."}
+{"step": 10315, "utc": "2026-12-18T13:49:36.129Z", "event": "result", "text": ["28 8 36 False\n29 8 36 False\n32 8 36 False\n40 8 36 678\n50 6 24 636\n80 6 24 636\n120 6 24 636\n150 6 24 636\n176 6 24 636"]}
+{"step": 10321, "utc": "2026-12-18T13:50:35.981Z", "event": "operation", "text": "Test higher orders with the correct caps at ten."}
+{"step": 10321, "utc": "2026-12-18T13:50:36.418Z", "event": "result", "text": []}
+{"step": 10323, "utc": "2026-12-18T13:50:47.079Z", "event": "operation", "text": "Inspect small-dimension margins."}
+{"step": 10323, "utc": "2026-12-18T13:50:52.093Z", "event": "result", "text": ["10 -3920.8939 False 12 -3875.1578 False 16 -715.8879 False \n29 10 -1495.0654 False 12 -2386.9182 False 16 -1120.7503 False \n30 10 -376.2468 False 12 -1339.204 False"]}
+{"step": 10324, "utc": "2026-12-18T13:51:03.496Z", "event": "operation", "text": "Review the repeated-input argument."}
+{"step": 10324, "utc": "2026-12-18T13:51:03.561Z", "event": "result", "text": []}
+{"step": 10326, "utc": "2026-12-18T13:51:30.121Z", "event": "operation", "text": "Identify the first two positions for the equal split."}
+{"step": 10326, "utc": "2026-12-18T13:51:30.160Z", "event": "result", "text": []}
+{"step": 10337, "utc": "2026-12-18T13:52:48.617Z", "event": "operation", "text": "Check the exact zero row from the derivative of an exterior cube."}
+{"step": 10337, "utc": "2026-12-18T13:52:48.667Z", "event": "result", "text": []}
+{"step": 10338, "utc": "2026-12-18T13:52:59.345Z", "event": "operation", "text": "Include the zero row and more weights."}
+{"step": 10338, "utc": "2026-12-18T13:52:59.777Z", "event": "result", "text": []}
+{"step": 10340, "utc": "2026-12-18T13:53:15.898Z", "event": "operation", "text": "Explore the earlier mean-spectrum test. No new mean-spectrum bound assumed."}
+{"step": 10340, "utc": "2026-12-18T13:53:15.938Z", "event": "result", "text": []}
+{"step": 10344, "utc": "2026-12-18T13:53:49.415Z", "event": "operation", "text": "Keep all mixed transfer and rectangular projections, including even indices."}
+{"step": 10344, "utc": "2026-12-18T13:53:49.848Z", "event": "result", "text": []}
+{"step": 10347, "utc": "2026-12-18T13:54:12.432Z", "event": "operation", "text": "Remove the comparison requiring the unknown equal split."}
+{"step": 10347, "utc": "2026-12-18T13:54:12.863Z", "event": "result", "text": []}
+{"step": 10351, "utc": "2026-12-18T13:54:52.066Z", "event": "operation", "text": "Prepare the two-order schedule and integer reconstruction."}
+{"step": 10351, "utc": "2026-12-18T13:54:57.079Z", "event": "result", "text": []}
+{"step": 10353, "utc": "2026-12-18T13:55:05.729Z", "event": "operation", "text": "Generate twelve-particle certificates."}
+{"step": 10353, "utc": "2026-12-18T13:55:07.027Z", "event": "result", "text": []}
+{"step": 10363, "utc": "2026-12-18T13:56:27.277Z", "event": "operation", "text": "Set up original trace verifier."}
+{"step": 10363, "utc": "2026-12-18T13:56:27.299Z", "event": "result", "text": []}
+{"step": 10364, "utc": "2026-12-18T13:56:36.911Z", "event": "operation", "text": "Use the changed triples to decide independently which moves are available."}
+{"step": 10364, "utc": "2026-12-18T13:56:36.944Z", "event": "result", "text": []}
+{"step": 10366, "utc": "2026-12-18T13:56:49.277Z", "event": "operation", "text": "Collect integer record counts."}
+{"step": 10366, "utc": "2026-12-18T13:56:54.273Z", "event": "result", "text": ["28 10 47 100 766\n33 10 47 100 766\n39 10 46 100 766\n40 6 46 94 682\n60 6 45 94 682\n80 6 45 94 682\n100 6 45 94 682\n120 6 45 94 682\n140 6 45 94 682\n160 6 45 94 682\n176 6 45 94 682"]}
+{"step": 10368, "utc": "2026-12-18T13:57:05.910Z", "event": "operation", "text": "Check in both bases."}
+{"step": 10368, "utc": "2026-12-18T13:57:06.591Z", "event": "result", "text": []}
+{"step": 10372, "utc": "2026-12-18T13:57:41.624Z", "event": "operation", "text": "Collect trace and transfer results."}
+{"step": 10372, "utc": "2026-12-18T13:57:45.710Z", "event": "result", "text": ["149 records, multipliers, minors, cancellations [102626, 43262, 14078] cap counts [0, 6, 443, 445]\n \nreplaytwelve28\n149 identities in transfer coordinates: [102626, 43262, 14078] last half-dimension 176"]}
+{"step": 10379, "utc": "2026-12-18T13:58:51.333Z", "event": "operation", "text": "Collect negative controls."}
+{"step": 10379, "utc": "2026-12-18T13:58:52.217Z", "event": "result", "text": ["447 pair moves; 3864 higher traces; 1639 decimal tests; minimum 1.00203565664407098471819355520718530541904078253255724134558679000661355E-9\n3329 rejections; paired 14..15; complex commutator at 26 and 28 particles; order 4, 6, 8 and 10 Grams"]}
+{"step": 10384, "utc": "2026-12-18T13:59:53.785Z", "event": "operation", "text": "Test the complementary self traces and all orders through 28."}
+{"step": 10384, "utc": "2026-12-18T13:59:54.216Z", "event": "result", "text": []}
+{"step": 10385, "utc": "2026-12-18T14:00:00.357Z", "event": "operation", "text": "Compare feasibility with and without the extra projections."}
+{"step": 10385, "utc": "2026-12-18T14:00:00.396Z", "event": "result", "text": ["-2918.2187 False -1506.2791 False \n30 -1103.8354 False 523.3285 True \n32 -490.4568 False 383.0943 True \n34 -268.4779 False 234.4399 True \n36 -176.6312 False 123.7346 True \n38 -149.0118 False 6.8278 True \n39 -88.4819 False 20.7444 True"]}
+{"step": 10387, "utc": "2026-12-18T14:00:20.652Z", "event": "operation", "text": "Inspect the unusually large margin at 28."}
+{"step": 10387, "utc": "2026-12-18T14:00:20.712Z", "event": "result", "text": ["8 -4662.7042 False 10 -1506.2791 False 12 -1566.2034 False 14 99999999.9995 True \n29 8 -3275.7607 False 10 46.9011 True \n30 8 -2036.6759 False 10 523.3285 True \n31 8 -1315.1787 False 10 491.4554 True \n32 8 -913.5651 False 10 383.0943 True \n33 8 -678.4108 False 10 271.4482 True \n34 8 -468.3881 False 10 234.4399 True \n35 8 -356.6607 False 10 168.3299 True \n36 8 -284.2335 False 10 123.7346 True \n37 8 -239.3743 False 10 70.9983 True \n38 8 -220.736 False 10 6.8278 True \n39 8 -118.7036 False 10 20.7444 True \n40 8 145.8686 True"]}
+{"step": 10389, "utc": "2026-12-18T14:00:46.935Z", "event": "operation", "text": "Compare nonpairing and ordinary caps."}
+{"step": 10389, "utc": "2026-12-18T14:00:47.367Z", "event": "result", "text": []}
+{"step": 10391, "utc": "2026-12-18T14:00:59.394Z", "event": "operation", "text": "Test removal order separately from the square projections."}
+{"step": 10391, "utc": "2026-12-18T14:00:59.826Z", "event": "result", "text": []}
+{"step": 10393, "utc": "2026-12-18T14:01:26.215Z", "event": "operation", "text": "Remove the redundant full-degree move."}
+{"step": 10393, "utc": "2026-12-18T14:01:26.647Z", "event": "result", "text": []}
+{"step": 10395, "utc": "2026-12-18T14:01:42.587Z", "event": "operation", "text": "Use square projection Grams through 14, remove repeated columns and limit the removal orders."}
+{"step": 10395, "utc": "2026-12-18T14:01:42.634Z", "event": "result", "text": []}
+{"step": 10396, "utc": "2026-12-18T14:01:48.549Z", "event": "operation", "text": "Test order six across the range."}
+{"step": 10396, "utc": "2026-12-18T14:01:49.333Z", "event": "result", "text": []}
+{"step": 10399, "utc": "2026-12-18T14:02:20.028Z", "event": "operation", "text": "Generate the diagonal certificates."}
+{"step": 10399, "utc": "2026-12-18T14:02:21.045Z", "event": "result", "text": []}
+{"step": 10401, "utc": "2026-12-18T14:02:38.042Z", "event": "operation", "text": "Implement the transformation from the last input to its complement.\nExcerpt:\n    rows=E+[F-one*f,one]\n    for i in range(1,14,2):rows.append(Q(0,0,i))\n    for i in range(1,14,2):\n        rows.append(w(0,2,i))\n        if i<13:rows.append(Q(0,2,i))\n    for i in range(0,15,2):rows.extend([w(0,2,i),Q(0,2,i),w(0,0,i)])\n\n    @cache\n    def Tstar(h):\n        h=min(h,28-h)\n        return sum(T(2,2,i)*C(56-N,h-i) for i in range(h+1))\n\n    @cache\n    def Wstar(h):\n        z=sum(Tstar(i)*((-1)**i*C(28-i,h)) for i in range(29))\n        return (z-sum(Wstar(i)*(C(28-i,h-i)*C(56-h-i,28-i)) for i in range(h)))/C(56-2*h,28-h)\n\n    @cache\n    def Mstar(h):\n        return Tstar(h)-sum(Mstar(i)*(C(28-i,h-i)**2/C(N-2*i,h-i)) for"}
+{"step": 10401, "utc": "2026-12-18T14:02:38.413Z", "event": "result", "text": []}
+{"step": 10405, "utc": "2026-12-18T14:03:12.500Z", "event": "operation", "text": "Check the endpoint records and pack the data."}
+{"step": 10405, "utc": "2026-12-18T14:03:13.556Z", "event": "result", "text": []}
+{"step": 10410, "utc": "2026-12-18T14:04:00.000Z", "event": "operation", "text": "Change to transfer weights including the self traces of the complement."}
+{"step": 10410, "utc": "2026-12-18T14:04:00.067Z", "event": "result", "text": []}
+{"step": 10413, "utc": "2026-12-18T14:04:29.183Z", "event": "operation", "text": "Check the cube derivative identity and the primitive split spectrum."}
+{"step": 10413, "utc": "2026-12-18T14:04:29.239Z", "event": "result", "text": []}
+{"step": 10414, "utc": "2026-12-18T14:04:35.617Z", "event": "operation", "text": "Collect the transfer replay."}
+{"step": 10414, "utc": "2026-12-18T14:04:35.664Z", "event": "result", "text": ["149 identities in transfer coordinates: [45594, 27267, 6854] last half-dimension 176"]}
+{"step": 10416, "utc": "2026-12-18T14:05:01.141Z", "event": "operation", "text": "Evaluate the rows at paired powers with ordinary caps.\nExcerpt:\ndef trial(m,q,h,edge,diag):\n    # Paired split spectrum, primitive degree u=h-2t with t full pairs.\n    def eig(r,k,t):\n        u=k-2*t\n        if r<u+t or m-r<t:return R(0)\n        return R(C(m-u,r-u-t)*C(m-r+t,t)**2,C(m-u,t)*C(m,r))\n    def dim(u):return C(2*m,u)-(C(2*m,u-2) if u>1 else 0)\n    def mixed(i,j,k):\n        for a in (i,j):\n            assert sum(dim(k-2*t)*eig(q[a],k,t) for t in range(k//2+1))==C(2*q[a],k)\n        return sum(dim(k-2*t)*eig(q[i],k,t)*eig(q[j],k,t) for t in range(k//2+1))\n    def cub(i,t):\n        return eig(q[i-1],2,t) if i<4 else R(q[i-4],m)\n    def coord(key):\n        if not key:return R(1)\n        if"}
+{"step": 10416, "utc": "2026-12-18T14:05:01.217Z", "event": "result", "text": []}
+{"step": 10420, "utc": "2026-12-18T14:05:40.258Z", "event": "operation", "text": "Test three complex exterior cubes, including a zero cube.\nExcerpt:\ndef cube():\n    # Gaussian integers; inputs in 56 orbitals with and without a nonzero cube.\n    def sign(a,b):return (-1)**sum(i>j for i in a for j in b)\n    def wedge(X,Y):\n        D={}\n        for a,x in X.items():\n            for b,y in Y.items():\n                if a&b:continue\n                D[a|b]=D.get(a|b,0)+sign(a,b)*x*y\n        return D\n    def partial(X,i):\n        return {a-{i}:x*sign({i},a-{i}) for a,x in X.items() if i in a}\n    def norm(X):return sum((x.conjugate()*x).real for x in X.values())\n    def drop(X,Y):\n        Z={}\n        for a,x in X.items():\n            for b,y in Y.items():\n                if a<=b:\n    "}
+{"step": 10420, "utc": "2026-12-18T14:05:40.306Z", "event": "result", "text": []}
+{"step": 10424, "utc": "2026-12-18T14:06:18.561Z", "event": "operation", "text": "Collect the paired and negative checks."}
+{"step": 10424, "utc": "2026-12-18T14:06:18.616Z", "event": "result", "text": ["paired entries 7168 decimal tests 1639 least 1.0000000000000000000000000000000E-9\ncomplex cubic tests 3; altered inputs rejected 3364"]}
+{"step": 10425, "utc": "2026-12-18T14:06:28.227Z", "event": "operation", "text": "Compare the proposal, current status, references and form."}
+{"step": 10425, "utc": "2026-12-18T14:06:30.796Z", "event": "result", "text": []}
+{"step": 10426, "utc": "2026-12-18T14:06:43.836Z", "event": "operation", "text": "State both cuts and normalizations.\nExcerpt:\n---\ntitle: \"The Yang pairing bound at every even cut of 28 fermions through 352 orbitals\"\nauthor: \"Xinglang Zhang and Zhiqing Cui\"\ndate: \"Physics Commons PC-90157\"\n---\n\n# Result\n\n**Theorem.** For $15\\le m\\le176$, $1\\le r\\le13$ and every complex unit twenty-eight-form $\\Psi$ in $2m$ orbitals,\n$$\n \\lambda_{\\max}(R_{2r}(\\Psi))\\le\n \\binom{14}r\\binom{m-14+r}r\\bigg/\\binom mr .\n$$\nAt each such cut the maximizing states are exactly\n$$\n P_{14}=\\frac{\\omega^{14}}{14!\\sqrt{\\binom m{14}}},\\qquad\n \\omega=\\sum_{i=1}^m e_{2i-1}e_{2i},\n$$\nup to phase and unitary change of basis. We use exterior multiplication, orthonormal increasing determinants an"}
+{"step": 10426, "utc": "2026-12-18T14:06:43.874Z", "event": "result", "text": []}
+{"step": 10427, "utc": "2026-12-18T14:06:56.349Z", "event": "operation", "text": "Describe the diagonal reduction."}
+{"step": 10427, "utc": "2026-12-18T14:06:56.387Z", "event": "result", "text": []}
+{"step": 10428, "utc": "2026-12-18T14:07:07.672Z", "event": "operation", "text": "Check that the comparisons are not circular.\nExcerpt:\n\nFor $r=6$ take the moves in the following table, with the stated cutoff $2d\\le H$.\n\n| Move | $d$ | New half-degrees |\n|:---|:---|:---|\n| $0\\to1$ | 1 through 5 | $(6-d,8+d,l)$ |\n| $0\\to2$ | 1 through 5 | $(6-d,8,l+d)$ |\n| $1\\to0$ | 2 through 5 | $(6+d,8-d,l)$ |\n| $1\\to2$ | 1 through 5 | $(6,8-d,l+d)$ |\n\nThe third row at $d=2$ just permutes positions: use $F_{j'}=F$, $\\alpha=1$. In every other row $F_{j'}=f_{j'}$ and $F\\ge f$. Indeed a half-degree at most three is covered by [R,F,H]. If the two smallest sum to at most thirteen use [L,U] (the thirteen-pair case is available up to the present endpoint). This leaves $(4,10,l)$ and $(5,9"}
+{"step": 10428, "utc": "2026-12-18T14:07:07.741Z", "event": "result", "text": []}
+{"step": 10429, "utc": "2026-12-18T14:07:21.729Z", "event": "operation", "text": "Adapt the same spectral test to both cuts.\nExcerpt:\n# Common tests\n\nIn increasing $m$, one decompressed JSON line per dimension, the two data sets have formats\n$$\n \\begin{array}{ll}\n \\text{twelve28.jsonl.gz}\\ (r=6):&[H,m,b,V,W_0,D',J,y'],\\\\\n \\text{diag28.jsonl.gz}\\ (r=7):&[m,b,V,W_0,D',J,y'] .\n \\end{array}\n$$\nRead $V/10^9$ as $(\\sigma,\\eta_0,\\eta_1,\\eta_2)$ and the six numerator-denominator pairs of $W_0$ as $d_0,d_1,d_2,u_0,u_1,u_2$. Use the strict overlap and cap tests [A, Caps at order two, (4)] at $q=j_i$ and $q=m-j_i$ respectively with the same $\\eta_i$. These use the nonpairing assumption and $F\\ge f$. Thus\n$$\n D_i\\preceq d_i I,\\qquad U_i\\preceq u_i I .\n$$\n\nWe use the degree-28"}
+{"step": 10429, "utc": "2026-12-18T14:07:22.248Z", "event": "result", "text": []}
+{"step": 10430, "utc": "2026-12-18T14:07:39.799Z", "event": "operation", "text": "State the projections and complementary trace identity.\nExcerpt:\n\n## Projection and trace notation\n\nThe proofs of the rows in [A, Certificate rows], [W, Transfers and paired contact] and [S, A positive combination] are used here. Set $N=2m$,\n$$\n T_i(s,t)=\\operatorname{Tr}R_i(A_s)R_i(A_t),\\qquad\n S_h(s,t)=\\sum_{i=0}^{\\min(b_s,b_t)}(-1)^i\\binom{b_t-i}h T_i(s,t).\n$$\nThen $T_0=1$, $T_i(s,s)=T_{b_s-i}(s,s)$ and $F=S_0(0,1)$. For $a=b_s\\le c=b_t$, $a+c\\le N$, the transfer weights $w_i$ and rectangular projection rows $Q_i$ on this pair are given by\n$$\n \\begin{aligned}\n S_h(s,t)&=\\sum_{i=0}^h\\binom{c-i}{h-i}\\binom{a+c-h-i}{a-i}w_i,\\\\\n T_h(s,t)&=\\sum_{i=h}^a\\binom ih^2 Q_i\\bigg/\\binom{N-a-c+2i}{i-h}.\n \\e"}
+{"step": 10430, "utc": "2026-12-18T14:07:39.874Z", "event": "result", "text": []}
+{"step": 10431, "utc": "2026-12-18T14:07:50.621Z", "event": "operation", "text": "Check the removal bounds.\nExcerpt:\n\n## Matrices\n\nFor an omitted position $a$ write $s<t$ for the other two. For even $2\\le h\\le H$, use $K_h(a)$ from [S] with threshold $f$. Explicitly, let $v=(\\binom{b_s}h,\\binom{b_t}h)^t$, $D=\\binom{N-b_a}h$, $z=\\sum_{i=h}^{b_s}(-1)^i\\binom ih T_i(s,t)$ and\n$$\n G=\\begin{pmatrix}S_h(t,s)&z\\\\z&S_h(s,t)\\end{pmatrix},\\qquad\n B=\\frac{G-(F-f)vv^t/D}{f},\\qquad\n K_h(a)=\\begin{pmatrix}B&v\\\\v^t&D\\end{pmatrix}-P/\\lambda .\n$$\nHere $P$ is the order-$h$ trace Gram on $A_s,A_t,*A_a$ by [A]. The real Hilbert–Schmidt Gram of the two removal maps and multiplication by $A_a$ has leading block $G/F$ and last column $(v^t,D)^t$. Applying the adjoint of"}
+{"step": 10431, "utc": "2026-12-18T14:07:50.659Z", "event": "result", "text": []}
+{"step": 10433, "utc": "2026-12-18T14:08:13.381Z", "event": "operation", "text": "Specify the first set of rows."}
+{"step": 10433, "utc": "2026-12-18T14:08:13.424Z", "event": "result", "text": []}
+{"step": 10434, "utc": "2026-12-18T14:08:24.837Z", "event": "operation", "text": "Derive the special zero and the complement convolution.\nExcerpt:\n# The split into two fourteens\n\nHere $A_0=A_1=X$ and $A_2=Y=*(X^2)/\\sqrt F$. Put $Z=*Y$. Besides the usual projections we use two features special to this calculation.\n\nFirst, $Q_{13}(0,2)=0$ by [V, (1)]. Indeed\n$$\n F T_{14}(0,2)=\\|X^3\\|^2,\\qquad\n F T_{13}(0,2)=\\sum_i\\|(\\iota_{e_i}X)X^2\\|^2=\\frac{42}9\\|X^3\\|^2 .\n$$\nThese follow by contracting $Y$ with $X$ and the first derivatives of $X$, respectively, and differentiating $X^3$. The subtracted term in $Q_{13}$ is $196T_{14}/42$, giving the equality even at $X^3=0$.\n\nSecond, on $Z$ use the full range of orders through 28. In particular $28\\le N-28$ even at the lower endpoint. Form th"}
+{"step": 10434, "utc": "2026-12-18T14:08:24.875Z", "event": "result", "text": []}
+{"step": 10435, "utc": "2026-12-18T14:08:37.125Z", "event": "operation", "text": "Give the compressed rows for the diagonal case.\nExcerpt:\nUse **diag28.jsonl.gz**. Throughout identify copies 0 and 1 in the trace coordinates, keeping multiplicities in sums over positions. The rows are as follows:\n\n1. Take the one-body equations for $s=0,2$, then $S_0(0,2)-F=0$ and $Q_{13}(0,2)=0$. Append $F-f$ and 1.\n2. Append $Q_i(0,0)$ for increasing odd $i=1,\\ldots,13$. For increasing odd $i$ in that range append $w_i(0,2)$ and then, unless $i=13$, $Q_i(0,2)$. For increasing even $i=0,\\ldots,14$ append $w_i(0,2),Q_i(0,2),w_i(0,0)$ in triples. Append $w_i^*$ for even $0\\le i\\le28$, then $M_i^*$ for **all** $15\\le i\\le28$, in increasing order.\n3. Append (3) for $0\\to1$, then $0\\to2$, w"}
+{"step": 10435, "utc": "2026-12-18T14:08:37.171Z", "event": "result", "text": []}
+{"step": 10436, "utc": "2026-12-18T14:08:46.359Z", "event": "operation", "text": "Reconcile the counts."}
+{"step": 10436, "utc": "2026-12-18T14:08:46.405Z", "event": "result", "text": []}
+{"step": 10439, "utc": "2026-12-18T14:09:19.182Z", "event": "operation", "text": "Inspect the five-page proof and all six verification logs."}
+{"step": 10439, "utc": "2026-12-18T14:09:19.279Z", "event": "result", "text": []}
+{"step": 10441, "utc": "2026-12-18T14:09:38.848Z", "event": "operation", "text": "Make each earlier particle bound explicit in the references."}
+{"step": 10441, "utc": "2026-12-18T14:09:40.688Z", "event": "result", "text": ["1 51 545 [] The Yang pairing bound at every ... (A i ) = I, i 1\n2 51 545 [] with s, u, a distinct in ... D 2 )] ≥ 0. (2) 2\n3 51 545 [] Projection and trace notation The proofs ... [A], symmetric by cyclicity and conjugation. 3\n4 51 545 [] The split into twelve and sixteen ... slot this suffices for the theorem. 4\n5 51 545 [] Positive combination and verification For each ... [J] Every even cut of twenty-two. 5"]}
+{"step": 10442, "utc": "2026-12-18T14:09:46.835Z", "event": "operation", "text": "Inspect the revised citations and coefficient formulas."}
+{"step": 10442, "utc": "2026-12-18T14:09:46.925Z", "event": "result", "text": []}

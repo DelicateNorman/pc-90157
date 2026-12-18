@@ -1542,3 +1542,13 @@ Ten out of 28: finite checks and projection comparison
 291 identities in transfer coordinates: [182958, 67647, 26501] last half-dimension 1000
 873 pair moves; 5298 higher traces; 3168 decimal tests; minimum 1.00499793842884678887626843564780553289460877610437421398255672661835375E-9
 6075 rejections; paired 14..16; complex commutator at 26 and 28 particles; order 4, 6 and 8 Grams
+
+Every even cut of 28 through 352 orbitals: two finite calculations
+149 records, multipliers, minors, cancellations [102626, 43262, 14078] cap counts [0, 6, 443, 445]
+149 identities in transfer coordinates: [102626, 43262, 14078] last half-dimension 176
+447 pair moves; 3864 higher traces; 1639 decimal tests; minimum 1.00203565664407098471819355520718530541904078253255724134558679000661355E-9
+3329 rejections; paired 14..15; complex commutator at 26 and 28 particles; order 4, 6, 8 and 10 Grams
+149 records, multipliers, minors, cancellations [45594, 27267, 6854] cap counts [0, 6, 443, 445]
+149 identities in transfer coordinates: [45594, 27267, 6854] last half-dimension 176
+paired entries 7168 decimal tests 1639 least 1.0000000000000000000000000000000E-9
+complex cubic tests 3; altered inputs rejected 3364

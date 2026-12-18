@@ -463,3 +463,11 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 13:38–13:41. Inserted traces from moving two, three or four pairs. Integer reconstruction worked in the small dimensions already at order eight. Searched larger dimensions with a relaxed target. Chose three auxiliary points where the previous 207/199 comparison suffices.
 * 13:41–13:45. Generated 288 consecutive and three auxiliary certificates. Prepared original-trace and transfer-coordinate programs; compared intermediate outputs at three points. Derived the spectral test using 26 remaining particles and checked coverage by projection.
 * 13:45–13:47. Checked both exact reconstructions, perturbed data and complex inputs. In particular changing 347 to 348 in the last bound prevents the limiting product from proving the comparison. Read back the proof, including each of the neighboring triples.
+
+## 18 December 2026 UTC · every even cut of 28 through 352 orbitals
+
+* 13:49–13:54. Tested the twelve-particle cut with several removal orders. Retaining even as well as odd mixed projections allowed certificates in the smaller dimensions. Removed the move that would have needed the equal split.
+* 13:54–13:59. Reconstructed and verified the 149 positive combinations for twelve out of 28. Tested the diagonal reduction for the middle split, using the cube identity. Considered stronger spectral caps but did not rely on them.
+* 13:59–14:03. Projected the complementary form through order 28. A large numerical margin at m=28 was sensitive to using a redundant full-degree move; removed that move and separated the orders of the projection and removal tests. Reduced the matrices at equal inputs. Generated the 149 diagonal identities.
+* 14:03–14:06. Recomputed the second set of identities using transfer weights of both self pairs and the mixed pair. Evaluated paired trial spectra, checked exterior cubes including a zero cube, and tested modified data.
+* 14:06–14:10. Checked original trace convention, sources and current form. Wrote the two parts in dependency order. Reviewed the projection formulas, row counts, five-page paper and references.
