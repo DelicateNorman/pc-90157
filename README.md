@@ -1,12 +1,18 @@
-# Yang pairing: the six-particle bound outside 64 pairs and an exact regime at arbitrary order
+# Yang pairing: a uniform six-particle bound and an exact regime at arbitrary order
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Six-particle theorem outside 64 pairs
+## Six particles: a uniform bound and 45 remaining pairs
+
+[Weighted proof](six64.pdf) · [source](six64.md) · [data](six64.jsonl.gz) · [rational verification](verify64.py) · [independent replay](replay64.py) · [controls](check64.py).
+
+For every $3<n<m$, the maximum for a six-particle reduction at trace $\binom{2n}6$ is **strictly below 1.0055 times** the Yang value. It equals the Yang value outside 45 possible exceptions (the positive entries of the table). In particular it is exact through 56 orbitals and from 78 orbitals onward at all populations, and for $4\le n\le13$ in every even dimension. This uses the preceding 231-case argument and weighted comparisons on all its 64 gaps. Of those, 19 are exact and 45 have strict upper estimates. No violations or general uniqueness are claimed.
+
+## Preceding reduction to 64 pairs
 
 [Proof](six231.pdf) · [source](six231.md) · [integer certificates](six231.jsonl.gz) · [rational verification](verify231.py) · [transfer replay](replay231.py) · [controls](check231.py).
 
-For arbitrary complex inputs, the sharp six-particle value is $\binom n3\binom{m-n+3}3/\binom m3$ at trace $\binom{2n}6$, except possibly for the 64 unordered pairs in the first table of the proof. This includes every admissible particle count in at least 80 orbitals, also through 56 orbitals, and every even dimension for the six-particle cuts of twenty and twenty-two fermions. We settle 231 of the 295 pairs left by the preceding argument. The remaining pairs all have $29\le m\le39$. This is a bound with paired attainment; uniqueness in this range is not claimed.
+For arbitrary complex inputs, the sharp six-particle value is $\binom n3\binom{m-n+3}3/\binom m3$ at trace $\binom{2n}6$, except possibly for the 64 unordered pairs in the first table of the proof. This includes every admissible particle count in at least 80 orbitals, also through 56 orbitals, and every even dimension for the six-particle cuts of twenty and twenty-two fermions. We settle 231 of the 295 pairs left by the preceding argument. At that stage the remaining pairs all had $29\le m\le39$. This is a bound with paired attainment; uniqueness in this range is not claimed.
 
 ## Arbitrary even order with enough remaining particles and holes
 
@@ -346,6 +352,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **the weighted bound on all 64 gaps** (Python 3.10+, standard library):
+
+```sh
+python3 -B verify64.py
+python3 -B replay64.py
+python3 -B check64.py
+```
+
+Expect 64 records (19 sharp), 44,412 multipliers, 18,556 sign tests, 5,598 coefficients, 704 high-precision tests and 788 rejections. Leave the data compressed.
 
 For **the 231 additional six-particle cases** (Python 3.10+, standard library, keep assertions enabled and leave the data compressed):
 
