@@ -1220,3 +1220,26 @@ ten coefficients recovered at 28 dimensions, rejecting 280 perturbations
 9 trial 5644800 2822400
 
 four pages: both quartics in both bases, counts, trace 924, top block, endpoints and Gram difference checked
+
+34 rows 49 coordinates 32 D 28 row 32 multiplier 70 minors 2390
+35 rows 51 coordinates 34 D 34 row 38 multiplier 91 minors 3268
+44 rows 18 coordinates 17 D 27 row 31 multiplier 39 minors 503
+
+34 140 nodes; 93 rejections
+35 140 nodes; 97 rejections
+44 140 nodes; 33 rejections
+
+generic (3, 4, 1) four-index cross 2031
+stationary (3, 4, 1) four-index cross 0
+
+trial (3, 4, 1) four-index cross 67200
+generic (3, 5, 1) four-index cross 4256
+stationary (3, 5, 1) four-index cross 0
+trial (3, 5, 1) four-index cross 277200
+generic (4, 4, 1) four-index cross 5524
+stationary (4, 4, 1) four-index cross 0
+trial (4, 4, 1) four-index cross 656460
+
+trial (4, 5, 1) four-index cross 3792600
+
+5 pages; margins, 13 references to prior proofs, 118 polynomials and 6161 sign tests cross-checked

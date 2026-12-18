@@ -1,4 +1,4 @@
-# Yang pairing for four-particle reductions and twelve fermions in every even dimension, and all even cuts through 54 orbitals
+# Yang pairing for four-particle reductions and all even cuts through sixteen fermions in every even dimension, and all even cuts through 54 orbitals
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -12,6 +12,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
 | All $i,j,k>0$, $15\le i+j+k=m\le21$ | 30–42 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Rectangular projections](cross42.pdf) · [source](cross42.md) · [data](cross42.json) |
 | $(2,k,l)$ for all $k,l\ge1$ | $2m=2(k+l+2)$ | $\binom{k+2}2\binom{l+2}2/\binom m2$ | [Proof](fourall.pdf) · [source](fourall.md) · [polynomials](fourall.json) |
+| $(r,k,m-r-k)$ for $(r,k)=(3,4),(3,5),(4,4)$ | $2m$, $m>r+k$ | $\binom{r+k}r\binom{m-k}r/\binom mr$ | [Proof](sixteen.pdf) · [source](sixteen.md) · [data](sixteen.json) |
 | $(3,3,m-6)$ | $2m$, $m\ge7$ | $20(m-3)(m-4)(m-5)/(m(m-1)(m-2))$ | [Proof](sixall.pdf) · [source](sixall.md) |
 | $(2,3,m-5)$ | $2m$, $m\ge6$ | $10(m-3)(m-4)/(m(m-1))$ | [General PDF](four6.pdf) · [source](four6.md) · [certificate](four6.json) |
 | $(2,2,m-4)$ | $2m$, $m\ge5$ | $6(m-2)(m-3)/(m(m-1))$ | [General PDF](extension.pdf) · [source](extension.md); at $m=6$ see [twelve orbitals PDF](proof.pdf) · [source](proof.md) |
@@ -102,6 +103,14 @@ $$
 \binom n2\binom{m-n+2}2/\binom m2 .
 $$
 The maximizing states are precisely the paired powers up to unitary and phase. The proof applies to arbitrary complex inputs and gives every permutation of the three half-degrees with a two. It subtracts a multiple of the two-particle removal map before applying the two-particle bound. This yields a certificate with just two matrices of size two and no cubic moments. A single polynomial identity covers the two free parameters after symmetry and the two-particle endpoint. This includes the earlier two four-form and four-six results, whose separate arguments are retained.
+
+## Every even cut of fourteen and sixteen fermions
+
+[Proof](sixteen.pdf) · [source](sixteen.md) · [integer coefficients](sixteen.json) · [symbolic verification](verify16.py) · [transfer replay](replay16.py) · [complex examples](check16.py).
+
+The new infinite families are $(3,4,l),(3,5,l),(4,4,l)$ in any order, $l\ge1$. The new calculation covers all $m\ge28$ directly; the proof indexes the smaller cases above. At the trace in the question, all even cuts of up to sixteen particles are now sharp in arbitrary even dimension. The unrestricted problem remains open here.
+
+For each family the proof combines two orders of the same removal-map inequality, using the four-particle result to bound the higher one. A signed polynomial identity forces equality with the paired trial; Yang's two-particle theorem and a block count give all equality cases.
 
 ## All even cuts of twelve fermions
 
@@ -305,6 +314,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **fourteen and sixteen fermions in arbitrary even dimension**:
+
+```sh
+python3 -B verify16.py
+python3 -B replay16.py
+python3 -B check16.py
+```
+
+The first command uses SymPy 1.14.0 and checks 83 polynomial identities and 6,161 signs by exact arithmetic. The other two require only Python and files here. The transfer replay verifies 140 dimensions per identity and rejects 223 damaged certificates. The direct controls use ten exterior products over the Gaussian integers, with rational normalization. Keep assertions enabled.
 
 For **two six-forms and all cuts of twelve fermions**:
 
