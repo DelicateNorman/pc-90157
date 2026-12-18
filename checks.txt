@@ -1819,3 +1819,45 @@ occupation supports and paired examples 1368
 sector counts and ladder checks 46665
 paired rows, determinant checks, cap differences, total corruptions 27135 924 363 762
 tangent signs and all common levels checked
+
+32 fermions in 112 to 138 and 80000 or more orbitals (even only)
+python3 -B verifycut32.py
+70 [57316, 26726, 7840]
+python3 -B replaycut32.py
+70 [57316, 26726, 7840]
+python3 -B checkcut32.py
+paired entries, determinant checks, cap differences, corruptions 57316 1960 770 122
+python3 -B verifytail32.py
+weighted spectrum (182, Fraction(75404059, 100000000), 3140, Fraction(21736223, 100000000))
+4 (241, 102, 92, 49, 22721, 5) degree 233 cleared degree bound 291
+5 (255, 114, 97, 49, 22858, 5) degree 211 cleared degree bound 272
+6 (263, 120, 100, 49, 23993, 5) degree 209 cleared degree bound 269
+7 (271, 126, 102, 49, 29717, 5) degree 242 cleared degree bound 299
+8 (278, 131, 104, 49, 31568, 4) degree 247 cleared degree bound 301
+polynomials, blocks, zero coordinates, scalar tests, sign matrices, mixed parity [1308, 593, 495, 245, 130857, 24]
+python3 -B replaytail32.py
+independent moment test (182, Fraction(944523873, 1250000000), 4020, Fraction(2392069091, 10000000000))
+4 22721 5 40940
+5 22858 5 43165
+6 23993 5 44500
+7 29717 5 45390
+8 31568 4 46280
+445 nodes per cut; coefficient matrices, mixed parity, transfer checks 130857 24 220275
+python3 -B checktail32.py
+4 trial 2410
+cap [40, 980] rejections 38
+5 trial 2550
+cap [40, 980] rejections 38
+6 trial 2630
+cap [40, 980] rejections 38
+7 trial 2710
+cap [40, 980] rejections 38
+8 trial 2780
+cap [40, 980] rejections 38
+python3 -B weightedcheck32.py
+31 1 9254 264776 -15364 302408
+31 2 80544 2571648 -120288 240576
+32 1 9254 264776 -15364 302408
+32 2 80544 2571648 -120288 240576
+6 1 8868 241008 83452 435420
+6 2 149448 4347360 369064 2963504

@@ -2,6 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Thirty-two fermions in two new ranges
+
+[Proof](thirtytwo.pdf) · [source](thirtytwo.md) · [finite data](cuts32.jsonl.gz) · [polynomial data](tail32.json.gz) · [weighted estimate](p16spec.py) · [independent estimate](repweight.py)
+
+For $n=16$ the same sharp formula and all equality cases below hold at every even cut in **112 through 138 orbitals**, and for **at least 80000 orbitals** (even dimensions). The earlier result through 54 orbitals also applies. This leaves $28\le m\le55$ and $70\le m<40000$ outside the combined all-cut statement, with $2m$ the number of orbitals.
+
+The new weighted removal estimate uses the old excess bound at 5 and gives a cubic inequality at 2.7 with a one-body purity correction. The unbounded interval uses 1,308 integer polynomials; signs are verified by translation, including mixed degrees via $m=t^2$. Both ranges compare the five cuts at fixed dimension and leave the ordinary self cap out of the middle cut.
+
+Use Python 3.10 or later, assertions on, python-flint, and preferably gmpy2. Keep the imported programs beside the scripts. Run from the repository root with both data files compressed.
+
+~~~sh
+python3 -B verifycut32.py
+python3 -B replaycut32.py
+python3 -B checkcut32.py
+python3 -B verifytail32.py
+python3 -B replaytail32.py
+python3 -B checktail32.py
+python3 -B weightedcheck32.py
+~~~
+
+Expect 70 records with 7,840 cancellations in each finite calculation. In the unbounded case expect 495 symbolic cancellations, 130,857 coefficient matrices and an independent 220,275 transfer checks. See [checks.txt](checks.txt) and [log.md](log.md).
+
 ## Every even cut through 30 fermions in every allowed even dimension
 
 [Last five dimensions](complete30.pdf) · [source](complete30.md) · [data](complete30.jsonl.gz) · [raw check](verifycomplete30.py) · [transfer check](replaycomplete30.py) · [controls](checkcomplete30.py)
