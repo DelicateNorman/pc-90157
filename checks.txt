@@ -1205,3 +1205,18 @@ sign counts: 105 125 108 145 135 115 125 92 108 108 117 117 323 425
 
 total degrees: 18 25
 17 exact bivariate identities
+
+seven positive multipliers on m>=7
+ten identities, highest cleared degree 8
+
+ten coefficients recovered at 28 dimensions, rejecting 280 perturbations
+
+7 complex 0 0
+8 complex 0 0
+9 complex 306000 153000
+10 complex 306000 153000
+7 trial 0 0
+8 trial 0 0
+9 trial 5644800 2822400
+
+four pages: both quartics in both bases, counts, trace 924, top block, endpoints and Gram difference checked

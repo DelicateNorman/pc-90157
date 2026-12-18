@@ -1,4 +1,4 @@
-# Yang pairing for four-particle reductions in every even dimension and all even cuts through 54 orbitals
+# Yang pairing for four-particle reductions and twelve fermions in every even dimension, and all even cuts through 54 orbitals
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -12,6 +12,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
 | All $i,j,k>0$, $15\le i+j+k=m\le21$ | 30–42 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Rectangular projections](cross42.pdf) · [source](cross42.md) · [data](cross42.json) |
 | $(2,k,l)$ for all $k,l\ge1$ | $2m=2(k+l+2)$ | $\binom{k+2}2\binom{l+2}2/\binom m2$ | [Proof](fourall.pdf) · [source](fourall.md) · [polynomials](fourall.json) |
+| $(3,3,m-6)$ | $2m$, $m\ge7$ | $20(m-3)(m-4)(m-5)/(m(m-1)(m-2))$ | [Proof](sixall.pdf) · [source](sixall.md) |
 | $(2,3,m-5)$ | $2m$, $m\ge6$ | $10(m-3)(m-4)/(m(m-1))$ | [General PDF](four6.pdf) · [source](four6.md) · [certificate](four6.json) |
 | $(2,2,m-4)$ | $2m$, $m\ge5$ | $6(m-2)(m-3)/(m(m-1))$ | [General PDF](extension.pdf) · [source](extension.md); at $m=6$ see [twelve orbitals PDF](proof.pdf) · [source](proof.md) |
 | $(2,3,3)$ | 16 | $25/7$ | [Sixteen orbitals PDF](six.pdf) · [source](six.md) |
@@ -101,6 +102,10 @@ $$
 \binom n2\binom{m-n+2}2/\binom m2 .
 $$
 The maximizing states are precisely the paired powers up to unitary and phase. The proof applies to arbitrary complex inputs and gives every permutation of the three half-degrees with a two. It subtracts a multiple of the two-particle removal map before applying the two-particle bound. This yields a certificate with just two matrices of size two and no cubic moments. A single polynomial identity covers the two free parameters after symmetry and the two-particle endpoint. This includes the earlier two four-form and four-six results, whose separate arguments are retained.
+
+## All even cuts of twelve fermions
+
+[Two six-forms](sixall.pdf) · [source](sixall.md) · [symbolic check](verifysixall.py) · [reconstruction](replaysixall.py) · [direct tests](checksixall.py). For two arbitrary complex unit six-forms the maximum squared product in $2m$ orbitals, $m\ge7$, is $20(m-3)(m-4)(m-5)/(m(m-1)(m-2))$. This is the sharp six-particle reduction of twelve particles at trace 924. Equality requires paired powers in a common basis. A ten-term identity using the complementary six-form position removes the uniform one-body hypothesis in the earlier [diagonal theorem](uniform6.pdf). Together with the two- and four-particle results this covers every even cut of twelve fermions.
 
 ## Every cut of ten fermions in any even number of orbitals
 
@@ -200,7 +205,7 @@ A simultaneous overlap estimate gives three bounds on two-form creation. Apply t
 | $(2,3,7)$ | $60/11$ | $<5.5345$ | $<5.675$ |
 | $(2,4,6)$ | $70/11$ | $<6.72$ | $<6.817$ |
 
-## Uniform occupations for six-forms
+## Earlier result for uniform occupations of six-forms
 
 [Constrained theorem](uniform6.pdf) · [source](uniform6.md) · [checks](uniform6.py). In $2m$ orbitals for $m\ge12$, if a unit six-form $X$ has one-body matrix $(3/m)I$, then
 
@@ -300,6 +305,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **two six-forms and all cuts of twelve fermions**:
+
+```sh
+python3 -B verifysixall.py
+python3 -B replaysixall.py
+python3 -B checksixall.py
+```
+
+The proof gives all ten coefficients explicitly. The first program uses SymPy 1.14.0 to check their signs and exact polynomial cancellation. The other two use the standard library and included files. Expect 28 independent recoveries of the multipliers, 280 perturbed coefficients rejected and seven exterior-product controls. The last program imports the paired generator in checkfourall.py.
 
 For **four-particle reductions in every even dimension**:
 
