@@ -2,6 +2,14 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut of 26 fermions through 352 orbitals
+
+[Four-page proof](cuts67.pdf) · [source](cuts67.md) · [certificates](cuts67.jsonl.gz) · [trace verifier](verifycuts67.py) · [transfer replay](replaycuts67.py) · [controls](checkcuts67.py)
+
+For arbitrary complex unit 26-fermion states on $2m$ orbitals with $13<m\le176$, all even cuts have the conjectured sharp value, with only normalized pairing powers attaining it up to phase and unitary change of basis. The new case is the split into twelve and fourteen. For this split, at trace $9657700$, the maximum divided by $1716\binom{m-7}6/\binom m6$ is strictly below $16/15$ in **every** allowed even dimension. Whether the ratio equals one beyond 352 orbitals remains open here.
+
+The proof uses exact positive combinations at 149 consecutive dimensions and four auxiliary ones. Projecting out one orbital at a time, including intermediate odd dimensions, gives the uniform comparison. It uses the ten-particle theorem below, both for one of the moves and for a removal bound in 56 orbitals.
+
 ## Ten out of 26 fermions in every even dimension
 
 [Five-page proof](ten26.pdf) · [source](ten26.md) · [finite data](steps58.jsonl.gz) · [finite verifier](verifysteps58.py) · [replay](replaysteps58.py) · [controls](checksteps58.py) · [polynomials](tail58.json.gz) · [symbolic verifier](verifytail58.py) · [polynomial replay](replaytail58.py) · [further checks](checktail58.py)
@@ -470,6 +478,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **twelve out of 26**, leave cuts67.jsonl.gz compressed:
+
+```sh
+python3 -B verifycuts67.py
+python3 -B replaycuts67.py
+python3 -B checkcuts67.py
+```
+
+Python 3.10 or later with assertions enabled, optional gmpy2 for the replay. Expect 153 records with 96,603 multipliers, 33,690 positivity checks, 14,081 zero coefficients, and 3,240 rejections of altered inputs.
 
 For **ten out of 26**, keep steps58.jsonl.gz and tail58.json.gz compressed:
 

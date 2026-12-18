@@ -6234,3 +6234,87 @@
 {"step": 9948, "utc": "2026-12-18T12:55:30.576Z", "event": "result", "text": ["1 51 545 [] The ten-particle reduction of twenty-six fermions ... f j ′ /f = 1 (1)\n2 51 545 [] Spectral estimates at degree 26 For ... < 8 and 338/m < 85/100. 2\n3 51 545 [] If P < P s ∗ ... 1 and all three positions otherwise. 3\n4 51 545 [] 2. For each omitted position a ... integer count allowed by the trace. 4\n5 51 545 [] • verifytail58.py checks the spectral constants, ... Every even reduction of 24 fermions. 5"]}
 {"step": 9950, "utc": "2026-12-18T12:55:43.758Z", "event": "operation", "text": "Check official status, cited results and the current form."}
 {"step": 9950, "utc": "2026-12-18T12:55:45.381Z", "event": "result", "text": []}
+{"step": 9964, "utc": "2026-12-18T12:58:14.222Z", "event": "operation", "text": "Test the four moves after the ten-particle bound."}
+{"step": 9964, "utc": "2026-12-18T12:58:16.640Z", "event": "result", "text": []}
+{"step": 9974, "utc": "2026-12-18T13:00:02.585Z", "event": "operation", "text": "Include order ten when m=28; explore order six in other dimensions."}
+{"step": 9974, "utc": "2026-12-18T13:00:08.020Z", "event": "result", "text": []}
+{"step": 9978, "utc": "2026-12-18T13:00:35.496Z", "event": "operation", "text": "Inspect numerical feasibility. These margins are not proofs."}
+{"step": 9978, "utc": "2026-12-18T13:00:37.396Z", "event": "result", "text": ["28 691 0.7455\n35 631 111.9219\n40 631 67.277\n50 631 25.1665\n70 631 7.1205\n80 631 3.7992\n90 631 2.1653\n100 631 1.2988\n110 631 0.8086\n120 631 0.5063\n130 631 0.3067\n140 631 0.1848\n150 631 0.1134\n160 631 0.0603\n170 631 0.0201\n180 - -0.0117\n190 - -0.0345\n200 - -0.0574\n250 - -0.0909\n300 - -0.0952\n400 - -0.1061"]}
+{"step": 9979, "utc": "2026-12-18T13:00:54.541Z", "event": "operation", "text": "Try alternative order-two spectral tests."}
+{"step": 9979, "utc": "2026-12-18T13:00:55.023Z", "event": "result", "text": []}
+{"step": 9980, "utc": "2026-12-18T13:01:03.919Z", "event": "operation", "text": "Compare exploratory margins near the transition."}
+{"step": 9980, "utc": "2026-12-18T13:01:08.932Z", "event": "result", "text": ["170 -1 0 2 0.391\n170 4 0 0 0.326\n170 3 0 0 0.738\n170 0 0 2 1.297\n170 4 100 0 0.187\n200 -1 0 2 -0.319\n200 4 0 0 -0.471\n200 3 0 0 -0.027\n200 0 0 2 0.588\n200 4 100 0 -0.627\n300 -1 0 2 -0.866\n300 4 0 0 -0.961\n300 3 0 0 -0.814\n300 0 0 2 -0.422\n300 4 100 0 -0.952\n500 -1 0 2 -1.059\n500 4 0 0 -1.037\n500 3 0 0 -1.081\n500 0 0 2 -1.138\n500 4 100 0 -1.026"]}
+{"step": 9981, "utc": "2026-12-18T13:01:17.531Z", "event": "operation", "text": "Find failure of the sampled large-dimension tests."}
+{"step": 9981, "utc": "2026-12-18T13:01:17.572Z", "event": "result", "text": ["1000 -1 0 2 -1.995\n1000 4 0 0 -1.998\n1000 3 0 0 -1.971\n1000 0 0 2 -1.976\n1000 4 100 0 -1.978\n3000 -1 0 2 -1.197\n3000 4 0 0 -1.227\n3000 3 0 0 -1.069\n3000 0 0 2 -1.166\n3000 4 100 0 -1.073"]}
+{"step": 9986, "utc": "2026-12-18T13:02:08.957Z", "event": "operation", "text": "Implement the original trace check and a variable threshold."}
+{"step": 9986, "utc": "2026-12-18T13:02:09.035Z", "event": "result", "text": []}
+{"step": 9987, "utc": "2026-12-18T13:02:19.779Z", "event": "operation", "text": "Compare two exact coordinate systems on the first certificate."}
+{"step": 9987, "utc": "2026-12-18T13:02:20.240Z", "event": "result", "text": ["97 691\n(691, 250, 97, [2, 2, 3, 3, 3, 1]) (691, 250, 97)"]}
+{"step": 9990, "utc": "2026-12-18T13:02:41.992Z", "event": "operation", "text": "Collect integer identities in the consecutive range."}
+{"step": 9990, "utc": "2026-12-18T13:02:47.005Z", "event": "result", "text": ["28 691 97 45\n40 631 92 44\n60 631 92 43\n80 631 92 43\n100 631 92 43\n120 631 92 43\n140 631 92 43\n160 631 92 43"]}
+{"step": 9991, "utc": "2026-12-18T13:02:53.265Z", "event": "operation", "text": "Inspect the last successful dimensions."}
+{"step": 9991, "utc": "2026-12-18T13:02:58.277Z", "event": "result", "text": ["170 631 92 43\n171 631 92 43\n172 631 92 43\n173 631 92 43\n174 631 92 43\n175 631 92 43\n176 631 92 43\nfail 177\nfail 178"]}
+{"step": 9992, "utc": "2026-12-18T13:03:04.115Z", "event": "operation", "text": "Do not infer any violation from failed searches."}
+{"step": 9992, "utc": "2026-12-18T13:03:05.020Z", "event": "result", "text": ["fail 179\nfail 180"]}
+{"step": 9993, "utc": "2026-12-18T13:03:10.397Z", "event": "operation", "text": "Try relaxed upper bounds at a few larger dimensions."}
+{"step": 9993, "utc": "2026-12-18T13:03:15.411Z", "event": "result", "text": ["200 100 9.737379622274564e-09\n400 500 9.043492902607017e-09\n800 2500 5.7596871173833895e-09\n2000 5000 -9.779884335435732e-10"]}
+{"step": 9998, "utc": "2026-12-18T13:04:14.995Z", "event": "operation", "text": "Explore a complementary basis for the large third slot."}
+{"step": 9998, "utc": "2026-12-18T13:04:15.427Z", "event": "result", "text": []}
+{"step": 10002, "utc": "2026-12-18T13:04:51.891Z", "event": "operation", "text": "Run both exact methods on the consecutive records."}
+{"step": 10002, "utc": "2026-12-18T13:04:52.618Z", "event": "result", "text": []}
+{"step": 10004, "utc": "2026-12-18T13:05:16.852Z", "event": "operation", "text": "Check the exact range in trace coordinates."}
+{"step": 10004, "utc": "2026-12-18T13:05:21.863Z", "event": "result", "text": ["check [94079, 32810, 13713] [0, 2, 445, 447] {45: 6, 44: 17, 43: 126}"]}
+{"step": 10006, "utc": "2026-12-18T13:05:36.278Z", "event": "operation", "text": "Check independently in transfer coordinates."}
+{"step": 10006, "utc": "2026-12-18T13:05:36.321Z", "event": "result", "text": ["replay [94079, 32810, 13713] [0, 0, 0, 0] {45: 6, 44: 17, 43: 126}"]}
+{"step": 10007, "utc": "2026-12-18T13:05:48.698Z", "event": "operation", "text": "Use the projection product to select auxiliary dimensions."}
+{"step": 10007, "utc": "2026-12-18T13:05:49.549Z", "event": "result", "text": []}
+{"step": 10010, "utc": "2026-12-18T13:06:18.654Z", "event": "operation", "text": "Explore endpoints of the projection bound."}
+{"step": 10010, "utc": "2026-12-18T13:06:19.093Z", "event": "result", "text": []}
+{"step": 10013, "utc": "2026-12-18T13:06:37.442Z", "event": "operation", "text": "Compare possible upper bounds from different endpoints."}
+{"step": 10013, "utc": "2026-12-18T13:06:37.501Z", "event": "result", "text": ["700 1653 1.08\n800 2432 1.08\n900 2563 1.075\n1000 3050 1.075\n1100 2968 1.07\n1200 3300 1.07\n1300 3581 1.07\n1400 3823 1.07\n1500 4032 1.07\n1750 4941 1.075\n2000 5748 1.08\n2500 none"]}
+{"step": 10015, "utc": "2026-12-18T13:06:57.290Z", "event": "operation", "text": "Find intermediate certificates to span gaps."}
+{"step": 10015, "utc": "2026-12-18T13:06:57.773Z", "event": "result", "text": []}
+{"step": 10017, "utc": "2026-12-18T13:07:12.542Z", "event": "operation", "text": "Test the product between consecutive points."}
+{"step": 10017, "utc": "2026-12-18T13:07:12.588Z", "event": "result", "text": ["[176,0,235,1.0652480215764473]"]}
+{"step": 10018, "utc": "2026-12-18T13:07:21.033Z", "event": "operation", "text": "Assemble consecutive and auxiliary data."}
+{"step": 10018, "utc": "2026-12-18T13:07:21.764Z", "event": "result", "text": ["153 [(176, 43, 0), (235, 43, 300), (340, 43, 600), (550, 43, 1200), (1400, 44, 3499)]"]}
+{"step": 10020, "utc": "2026-12-18T13:07:43.896Z", "event": "operation", "text": "Use two different coverage checks: telescoping factors and orbital steps."}
+{"step": 10020, "utc": "2026-12-18T13:07:44.400Z", "event": "result", "text": []}
+{"step": 10023, "utc": "2026-12-18T13:08:11.800Z", "event": "operation", "text": "Collect scalar and matrix tests."}
+{"step": 10023, "utc": "2026-12-18T13:08:16.813Z", "event": "result", "text": ["153 records, multipliers, minors, cancellations [96603, 33690, 14081] cap counts [24, 2, 445, 447]\n[(235, 300), (340, 600), (550, 1200), (1400, 3499)]\nreplaycuts67 2026-12-18T13:08:00.465902+00:00"]}
+{"step": 10024, "utc": "2026-12-18T13:08:25.214Z", "event": "operation", "text": "Add negative controls for missing records and a perturbed final bound."}
+{"step": 10024, "utc": "2026-12-18T13:08:25.273Z", "event": "result", "text": []}
+{"step": 10025, "utc": "2026-12-18T13:08:31.024Z", "event": "operation", "text": "Collect transfer and projection replay."}
+{"step": 10025, "utc": "2026-12-18T13:08:31.040Z", "event": "result", "text": ["153 identities in transfer coordinates: [96603, 33690, 14081] last half-dimension 1400"]}
+{"step": 10028, "utc": "2026-12-18T13:09:05.903Z", "event": "operation", "text": "State the result and the unresolved range.\nExcerpt:\n---\ntitle: \"The twelve-particle reduction of twenty-six fermions: equality through 352 orbitals and a uniform bound\"\nauthor: \"Xinglang Zhang and Zhiqing Cui\"\ndate: \"Physics Commons PC-90157\"\n---\n\n# Result\n\nLet $m>13$, $1\\le r<13$, and take the maximum $B_{m,r}$ of the largest eigenvalue of the $2r$-particle reduction on arbitrary complex unit twenty-six-forms on $2m$ orbitals. Set\n$$\n f_{m,r}=\\binom{13}r\\binom{m-13+r}r\\bigg/\\binom mr .\n$$\nUse exterior multiplication, orthonormal increasing determinants and the inner product linear in the second argument. For a form $X$ of degree $b$, $R_h(X)=X[h]X[h]^*$ with $X[h]_{I,J}=\\langle e_I "}
+{"step": 10028, "utc": "2026-12-18T13:09:10.918Z", "event": "result", "text": []}
+{"step": 10029, "utc": "2026-12-18T13:09:17.271Z", "event": "operation", "text": "Check the normalization and constant."}
+{"step": 10029, "utc": "2026-12-18T13:09:17.392Z", "event": "result", "text": ["9657700 1716"]}
+{"step": 10030, "utc": "2026-12-18T13:09:23.542Z", "event": "operation", "text": "Compare the last projection threshold with the adjacent integer."}
+{"step": 10030, "utc": "2026-12-18T13:09:23.610Z", "event": "result", "text": ["3499 1.0666595069700118 31793397313729141/296040450189819500000\n3500 1.0666698129585428 -13363990823459/283169126268523000"]}
+{"step": 10031, "utc": "2026-12-18T13:09:40.977Z", "event": "operation", "text": "Prove the dimension comparison.\nExcerpt:\n# Auxiliary dimensions and projection\n\nFor half-degrees $j=(6,7,l)$, $l=m-13$, write $F$ for the maximum squared absolute volume coefficient of $A_0 A_1 A_2$ on unit inputs of degrees $b_i=2j_i$. Their order does not matter, and\n$$\n f_j=\\frac{\\prod_i (m-j_i)!}{m!\\prod_i j_i!}=f\n$$\nis attained by the three common pairing powers $P_{j_i}$ by counting. Maximizing in the last slot first gives the squared norm of the product of the first two. For fixed last slot the maximum over the other slots is the squared top singular value of the split at twelve of $*A_2$, for signed conjugate complementation $*$. Thus $F=B_{m,6}$, and simultaneous "}
+{"step": 10031, "utc": "2026-12-18T13:09:41.026Z", "event": "result", "text": []}
+{"step": 10036, "utc": "2026-12-18T13:11:01.882Z", "event": "operation", "text": "Recheck the proposal, status, literature and current submission form."}
+{"step": 10036, "utc": "2026-12-18T13:11:03.242Z", "event": "result", "text": []}
+{"step": 10039, "utc": "2026-12-18T13:11:18.520Z", "event": "operation", "text": "Check the earlier cap and removal formulas and references."}
+{"step": 10039, "utc": "2026-12-18T13:11:18.574Z", "event": "result", "text": []}
+{"step": 10041, "utc": "2026-12-18T13:11:33.380Z", "event": "operation", "text": "Isolate the permutation move from the three weighted comparisons.\nExcerpt:\n# The four moves\n\nWe now prove the finite claims used in (1). At each listed $m$, suppose that a maximizing triple satisfies $F\\ge t$, requiring also that it is not simultaneously paired when $\\delta=0$. Phase it to positive volume. Norming in each slot and applying rank-one orbital occupations as derivations on volume [A] give\n$$\n A_s A_u=\\sqrt F\\,*A_a,\\qquad \\sum_i R_1(A_i)=I ,\n$$\nwhere $s,u,a$ are distinct in the first identity. On two-forms write $L_i$ for half the sum of the actions of $R_1(A_i)$ on the two orbitals. Put\n$$\n U_i=R_2(A_i),\\quad D_i=R_2(*A_i)=I-2L_i+U_i,\\quad L_2=I-L_0-L_1 .\n$$\n\nWe use these moves of a pair from "}
+{"step": 10041, "utc": "2026-12-18T13:11:33.417Z", "event": "result", "text": []}
+{"step": 10042, "utc": "2026-12-18T13:11:42.160Z", "event": "operation", "text": "Apply the degree-26 spectral inequality with the two types of caps.\nExcerpt:\n# Input and spectral row\n\nEach successive decompressed line of **cuts67.jsonl.gz** is\n$$\n [H,m,b,V,W_0,d_0',J,y',\\delta]\n$$\nin increasing order of $m$ in (1). For $\\delta=0$, read $V/10^9$ as $(\\sigma,\\eta_0,\\eta_1,\\eta_2)$ and the six numerator-denominator pairs of $W_0$ as $d_0,d_1,d_2,u_0,u_1,u_2$. Check the strict overlap inequalities and cap tests of [A, Caps at order two, (4)], at $q=j_i$ and $m-j_i$ respectively with the same $\\eta_i$. These tests apply because $F\\ge f$ and simultaneous pairing is excluded. For $\\delta>0$, $V,W_0$ are empty and we use only [R]:\n$$\n d_i=(j_i+1)(m-j_i)/m,\\qquad u_i=j_i(m-j_i+1)/m .\n$$\nIn both c"}
+{"step": 10042, "utc": "2026-12-18T13:11:42.180Z", "event": "result", "text": []}
+{"step": 10043, "utc": "2026-12-18T13:11:55.784Z", "event": "operation", "text": "Specify the matrix rows and the higher-order multiplication bounds.\nExcerpt:\n# Positive combination\n\nWe use the rows of [S, A positive combination], whose definitions and proofs we adopt with the following specifications. Use $j=(6,7,m-13)$, threshold $t$ and the four moves above. Thus\n$$\n T_h(s,u)=\\operatorname{Tr}R_h(A_s)R_h(A_u),\\quad\n S_h(s,u)=\\sum_{i=0}^{\\min(b_s,b_u)}(-1)^i\\binom{b_u-i}h T_i(s,u).\n$$\nHere $T_0=1$, $F=S_0(0,1)$ and $T_h(s,s)=T_{b_s-h}(s,s)$.\n\n1. Use the five equations $\\sum_u T_1(s,u)-b_s=0$ for $s=0,1,2$, then $S_0(0,2)-F=S_0(1,2)-F=0$. Append $F-t$ and 1.\n2. At $(s,u)=(0,1),(0,2),(1,2)$ in order use $w_i,Q_i$ alternating for increasing odd $1\\le i<b_s$ as in [A]. Here $b_s\\le b_u$ and"}
+{"step": 10043, "utc": "2026-12-18T13:11:55.891Z", "event": "result", "text": []}
+{"step": 10044, "utc": "2026-12-18T13:12:07.480Z", "event": "operation", "text": "State the certificate contradiction and reproducibility counts.\nExcerpt:\nFinally for each $a$ in order append the joint and cubic rows of [S]. Use its eight-by-eight congruence at order two with the **same** $B$ above, then the six-by-six sandwich matrices for\n$$\n U_a,\\quad d_a I-D_a,\\quad u_a I-U_a,\\quad\n (m+1-j_a)L_a-U_a,\\quad (j_a+1)(I-L_a)-D_a,\n$$\nthen those for $\\alpha_{ia}D_a-U_i$ for moves into $a$ in table order. Here the centered list of [S] uses $U_2$ itself. These matrices are positive semidefinite by [S], the enlargement above, the caps and the four moves. After all positions append the left side of (2) as one scalar, using $D_2=-I+U_2+2L_0+2L_1$.\n\nMultiply entries of $y'$ whose zero-based in"}
+{"step": 10044, "utc": "2026-12-18T13:12:07.499Z", "event": "result", "text": []}
+{"step": 10046, "utc": "2026-12-18T13:12:14.370Z", "event": "operation", "text": "Render the draft."}
+{"step": 10046, "utc": "2026-12-18T13:12:16.131Z", "event": "result", "text": []}
+{"step": 10051, "utc": "2026-12-18T13:12:47.808Z", "event": "operation", "text": "Test the removal Grams directly at orders eight and ten."}
+{"step": 10051, "utc": "2026-12-18T13:12:48.006Z", "event": "result", "text": ["higher-order sparse complex Grams passed"]}
+{"step": 10052, "utc": "2026-12-18T13:12:50.931Z", "event": "operation", "text": "Include the two extra Gram checks in the controls."}
+{"step": 10052, "utc": "2026-12-18T13:12:51.391Z", "event": "result", "text": []}
+{"step": 10055, "utc": "2026-12-18T13:13:04.816Z", "event": "operation", "text": "Check final PDF layout."}
+{"step": 10055, "utc": "2026-12-18T13:13:11.574Z", "event": "result", "text": ["1 51 545 [] The twelve-particle reduction of twenty-six fermions: ... −1 , N 1 N > 26.\n2 51 545 [] Indeed, for a maximizing pair take ... even in the four auxiliary dimensions. 2\n3 51 545 [] Input and spectral row Each successive ... F , 3 g 7→ gA a\n4 51 545 [] have real Hilbert–Schmidt Gram with leading ... The ten-particle reduction of twenty-six fermions. 4"]}
+{"step": 10056, "utc": "2026-12-18T13:13:16.396Z", "event": "operation", "text": "Read back the formula and citation changes."}
+{"step": 10056, "utc": "2026-12-18T13:13:16.479Z", "event": "result", "text": []}
+{"step": 10059, "utc": "2026-12-18T13:13:35.126Z", "event": "operation", "text": "Collect supplementary tests including both high orders."}
+{"step": 10059, "utc": "2026-12-18T13:13:35.173Z", "event": "result", "text": ["612 moves; 1639 decimal tests; minimum 1.00172311993784895404305733263699066005943957728422359714842560973701975E-9\n3240 rejections; paired 13..15; complex commutator at 24 and 26 particles; order 8 and 10 Grams"]}
