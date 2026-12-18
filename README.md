@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals and general results
+# Yang pairing through 26 orbitals, a reduction in 28, and general results
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -32,6 +32,12 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(4,4,5)$ | 26 | $1764/143$ | [Sharp 26](sharp26.pdf) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Reduction to two inequalities in 28 orbitals
+
+[Proof](reduction28.pdf) · [source](reduction28.md) · [integer certificates](reduction28.json). Divide each maximum by the corresponding paired trial value. The largest ratio over all positive triples of sum fourteen equals the larger of the ratios for $(3,5,6)$ and $(4,5,5)$. If the largest ratio exceeds one, only these two triples can attain it. Thus proving the squared maxima are at most $168/13$ and $2268/143$ respectively would settle all 28-orbital inequalities. We have not proved these two bounds.
+
+The proof tests seven candidate triples. For $(3,4,7)$ it can use three separate eigenbases on the same six blocks of weights. Only one of the bases enters the eigenvalue-count split.
 
 ## How the 26-orbital proof works
 
@@ -152,7 +158,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **sharp 26-orbital result**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **28-orbital reduction**:
+
+    python3 -B verify28.py
+    python3 -B replay28.py
+    python3 -B check28.py
+
+The first checks [eleven lists](reduction28.json) with exact arithmetic, including [ten scalar rows](scalar28.py). The second uses SymPy 1.14.0 for an independent reconstruction of 316 coordinates, root isolation and eleven mutation tests. The third checks complex examples, paired spectra and the high-degree cutoff. The first and third need only the standard library.
+
+For the **sharp 26-orbital result**:
 
     python3 -B verifysharp26.py
     python3 -B replaysharp26.py

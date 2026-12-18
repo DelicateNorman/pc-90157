@@ -324,3 +324,47 @@ spectra, overlaps and caps checked, 355 gap 27467*w**2/188160 - 9427*w/78400 + 3
 seven invalid scalar perturbations failed
 
 PDF matches 7 level and creation rows, 7 spectral rows, 10 counts and separation floors
+
+2391 30 18 [(29, 15)] 2219254798887
+2392 30 16 [(30, 16)] 60058464911049
+2480 34 20 [] 6060325378721
+2570 38 24 [] 17288275850228
+2660 15 12 [] 51655089972712
+3381 18 10 [(27, 14)] 31942415804900
+3382 18 10 [(31, 16)] 57140163572908
+3471 40 24 [(22, 9), (20, 7), (30, 13)] 267913268241
+3472 40 24 [(26, 15)] 6489430897137
+4461 21 13 [(23, 13)] 6580988964786
+4462 21 13 [(28, 14)] 21264427204197
+
+all 316 coordinates agree
+2391_18 root cells 19
+2392_18 root cells 15
+3381_16 root cells 18
+3382_16 root cells 15
+3471_6 root cells 17
+3471_8 root cells 19
+3471_14 root cells 16
+3472_14 root cells 15
+4461_12 root cells 17
+4462_12 root cells 15
+eleven altered certificates rejected
+
+cross 4 18 4 4082
+cross 6 8 6 0
+cross 6 14 6 820
+cross 8 14 6 1345
+cross 12 12 6 149822
+trial 2 3 9 550/91
+trial 2 4 8 675/91
+trial 2 5 7 108/13
+trial 2 6 6 112/13
+trial 3 3 8 825/91
+trial 3 4 7 150/13
+trial 4 4 6 2100/143
+18+18: first nonzero mass 8 10/46189
+
+level spectra, tangency and creation controls verified
+rejected ten raised constant terms
+
+PDF matches 7 level and creation rows, 10 spectral rows, 11 counts and separation floors
