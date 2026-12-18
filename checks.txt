@@ -1452,3 +1452,12 @@ cleared 54
 7 1 26 nonzero rank differences
 7 2 31 nonzero rank differences
 4 rank polynomials; 48 moves; 88 rejections
+
+Ten out of 24 fermions: finite checks
+623 cases; 358848 multipliers; 121485 positive minors; 51086 coordinates; caps [0, 0, 1869, 1869] edges {43: 4, 42: 17, 41: 602}
+623 identities in transfer coordinates: [358848, 121485, 51086]
+threshold 43 from 28
+threshold 42 from 32
+threshold 41 from 49
+1869 moves; 6853 decimal tests; minimum 1.00253860980117211062069940238408143968717125343257556662675779443051165E-9
+12677 rejections; paired 12..14; complex commutator at 22 and 24 particles

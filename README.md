@@ -2,6 +2,12 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts except the middle one for 24 fermions
+
+[Four-page proof](steps57.pdf) · [source](steps57.md) · [integer data](steps57.jsonl.gz) · [trace verifier](verifysteps57.py) · [transfer replay](replaysteps57.py) · [controls](checksteps57.py)
+
+For 24 fermions in $2m$ orbitals, $m>12$, at every even cut $2r$ with $1\le r\le11$, $r\ne6$, the maximum at trace $\binom{24}{2r}$ is $\binom{12}r\binom{m-12+r}r/\binom mr$. All maximizers are the normalized pairing powers up to phase and unitary change of basis. The new finite calculation for the cuts at ten and fourteen uses a spectral threshold adapted to the two-particle cap of a putative nonpaired maximizer. It fills the gap between the results through 54 orbitals and the proof below for at least 1,302 orbitals.
+
 ## Every even cut of 22 fermions in every even dimension
 
 [Seven-page proof](close56.pdf) · [source](close56.md) · [integer polynomials](close56.json.gz) · [symbolic verifier](verifyclose56.py) · [transfer replay](replayclose56.py) · [controls](checkclose56.py)
@@ -440,6 +446,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **ten or fourteen out of 24**, keep steps57.jsonl.gz compressed and run:
+
+```sh
+python3 -B verifysteps57.py
+python3 -B replaysteps57.py
+python3 -B checksteps57.py
+```
+
+Standard library with optional gmpy2 for speed. Expect 623 records, 358,848 multipliers, 121,485 strict signs and 51,086 zero coefficients. The controls include 1,869 moves, 6,853 high-precision checks and 12,677 rejections.
 
 For **22 fermions in all dimensions**, combine the preceding finite and lower-cut theorems with the following checks for $m\ge651$ (leave the data compressed):
 
