@@ -2,6 +2,14 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut of 26 fermions through 1000 orbitals
+
+[Three-page proof](extend26.pdf) · [source](extend26.md) · [data](extend26.jsonl.gz) · [trace verifier](verifyextend26.py) · [independent replay](replayextend26.py) · [controls](checkextend26.py) · [dimension comparison](projectextend26.py)
+
+For complex unit 26-fermion states on $2m$ orbitals, $13<m\le500$, at every even cut $2r$, $1\le r\le12$, the maximum at trace $\binom{26}{2r}$ is $\binom{13}r\binom{m-13+r}r/\binom mr$. Only the normalized pairing powers attain it up to phase and unitary change of basis. For **every** $m>13$ the ratio is strictly below $101/100$.
+
+Only the 12/14 split needs the new calculation. It extends the sharp 630-orbital theorem below with 185 consecutive dimensions. Ten further certificates, each with excess below 0.2%, control the whole remaining range by projection. This does not prove exact optimality at 12/14 above 1000 orbitals.
+
 ## Every even cut of 26 and 28 fermions through 630 orbitals
 
 [Four-page proof](range630.pdf) · [source](range630.md)
@@ -45,7 +53,7 @@ The proof uses 161 integer certificates, 144 points with a single mixed trace li
 
 [Four-page proof](cuts67.pdf) · [source](cuts67.md) · [certificates](cuts67.jsonl.gz) · [trace verifier](verifycuts67.py) · [transfer replay](replaycuts67.py) · [controls](checkcuts67.py)
 
-For arbitrary complex unit 26-fermion states on $2m$ orbitals with $13<m\le176$, all even cuts have the conjectured sharp value, with only normalized pairing powers attaining it up to phase and unitary change of basis. The new case is the split into twelve and fourteen. For this split, at trace $9657700$, the maximum divided by $1716\binom{m-7}6/\binom m6$ is strictly below $16/15$ in **every** allowed even dimension. The result above extends equality through 630 orbitals.
+For arbitrary complex unit 26-fermion states on $2m$ orbitals with $13<m\le176$, all even cuts have the conjectured sharp value, with only normalized pairing powers attaining it up to phase and unitary change of basis. The new case is the split into twelve and fourteen. For this split, at trace $9657700$, the maximum divided by $1716\binom{m-7}6/\binom m6$ is strictly below $16/15$ in **every** allowed even dimension. The later result above extends equality through 1000 orbitals and improves the uniform comparison to 101/100.
 
 The proof uses exact positive combinations at 149 consecutive dimensions and four auxiliary ones. Projecting out one orbital at a time, including intermediate odd dimensions, gives the uniform comparison. It uses the ten-particle theorem below, both for one of the moves and for a removal bound in 56 orbitals.
 
@@ -517,6 +525,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **26 fermions through 1000 orbitals and the global comparison**, keep extend26.jsonl.gz compressed:
+
+```sh
+python3 -B verifyextend26.py
+python3 -B replayextend26.py
+python3 -B checkextend26.py
+python3 -B projectextend26.py
+```
+
+Run from this directory with Python 3.10 or later and assertions enabled. Keep verifyrange26.py, replayrange26.py, checktwelve28.py, verifytwelve28.py and replaytwelve28.py in the same directory for imports. The standard library suffices; the second verifier can use gmpy2. The 195 records give 142,935 multipliers, 62,790 strict signs and 19,305 cancellations.
 
 For **all even cuts of 26 and 28 through 630 orbitals**, keep range26.jsonl.gz, range28-6.jsonl.gz and range28-7.jsonl.gz compressed:
 

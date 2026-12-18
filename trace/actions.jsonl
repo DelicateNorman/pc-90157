@@ -6680,3 +6680,77 @@
 {"step": 10598, "utc": "2026-12-18T14:33:33.506Z", "event": "result", "text": []}
 {"step": 10599, "utc": "2026-12-18T14:33:38.498Z", "event": "operation", "text": "Check the exact ranges of the cited lemmas."}
 {"step": 10599, "utc": "2026-12-18T14:33:38.567Z", "event": "result", "text": []}
+{"step": 10617, "utc": "2026-12-18T14:35:54.167Z", "event": "operation", "text": "Use the 315 record to scale the 12/14 search."}
+{"step": 10617, "utc": "2026-12-18T14:35:58.175Z", "event": "result", "text": []}
+{"step": 10625, "utc": "2026-12-18T14:36:57.504Z", "event": "operation", "text": "Adapt the polynomial trial from the ten-particle result to 12/14. No positive certificate obtained."}
+{"step": 10625, "utc": "2026-12-18T14:36:58.536Z", "event": "result", "text": []}
+{"step": 10628, "utc": "2026-12-18T14:37:26.276Z", "event": "operation", "text": "Explore cross tests on centered two-body matrices, not used in this result."}
+{"step": 10628, "utc": "2026-12-18T14:37:26.707Z", "event": "result", "text": []}
+{"step": 10631, "utc": "2026-12-18T14:37:59.481Z", "event": "operation", "text": "Explore higher square projection orders on the asymptotic system."}
+{"step": 10631, "utc": "2026-12-18T14:38:00.063Z", "event": "result", "text": []}
+{"step": 10639, "utc": "2026-12-18T14:39:14.721Z", "event": "operation", "text": "Supply four exact pilot records, including the endpoints."}
+{"step": 10639, "utc": "2026-12-18T14:39:15.637Z", "event": "result", "text": []}
+{"step": 10642, "utc": "2026-12-18T14:39:35.696Z", "event": "operation", "text": "Check the pilots independently in two bases."}
+{"step": 10642, "utc": "2026-12-18T14:39:37.745Z", "event": "result", "text": ["316 (733, 322, 99) minimum gap 1.7935384988056529e-09 6 mutations rejected\n350 (733, 322, 99) minimum gap 1.4907098364467024e-09 6 mutations rejected\n400 (733, 322, 99) minimum gap 1.7095514447210768e-09 6 mutations rejected\n500 (733, 322, 99) minimum gap 1.4279257804745083e-09 6 mutations rejected"]}
+{"step": 10645, "utc": "2026-12-18T14:40:05.913Z", "event": "operation", "text": "Check the public issue and problem state."}
+{"step": 10645, "utc": "2026-12-18T14:40:07.639Z", "event": "result", "text": []}
+{"step": 10649, "utc": "2026-12-18T14:40:46.969Z", "event": "operation", "text": "Probe odd removal rows, not used."}
+{"step": 10649, "utc": "2026-12-18T14:40:47.450Z", "event": "result", "text": []}
+{"step": 10652, "utc": "2026-12-18T14:41:20.549Z", "event": "operation", "text": "Test hypothetical purity bounds only as numerical diagnostics."}
+{"step": 10652, "utc": "2026-12-18T14:41:20.979Z", "event": "result", "text": []}
+{"step": 10659, "utc": "2026-12-18T14:42:24.872Z", "event": "operation", "text": "Test adding centered one-particle terms. No infinite-interval identity claimed."}
+{"step": 10659, "utc": "2026-12-18T14:42:25.305Z", "event": "result", "text": []}
+{"step": 10662, "utc": "2026-12-18T14:42:48.718Z", "event": "operation", "text": "Generate records for the remaining dimensions through 500."}
+{"step": 10662, "utc": "2026-12-18T14:42:49.536Z", "event": "result", "text": []}
+{"step": 10667, "utc": "2026-12-18T14:43:52.031Z", "event": "operation", "text": "Distinguish the order-two permutation from comparisons with known smaller maxima."}
+{"step": 10667, "utc": "2026-12-18T14:43:52.059Z", "event": "result", "text": []}
+{"step": 10668, "utc": "2026-12-18T14:43:59.590Z", "event": "operation", "text": "Use the modified threshold in the Gram and all nonpermutation comparisons."}
+{"step": 10668, "utc": "2026-12-18T14:43:59.681Z", "event": "result", "text": []}
+{"step": 10673, "utc": "2026-12-18T14:44:46.737Z", "event": "operation", "text": "Construct the two exact row expansions.\nExcerpt:\n\"\"\"Raw traces for the extension of the 12/14 comparison. Run without -O.\"\"\"\nfrom fractions import Fraction as K\nfrom functools import cache\nfrom math import comb\nfrom pathlib import Path\nimport gzip\nimport json\nfrom verifyrange26 import C, Row, one, spectral, parameters, pd\n\n\n"}
+{"step": 10673, "utc": "2026-12-18T14:44:46.770Z", "event": "result", "text": []}
+{"step": 10675, "utc": "2026-12-18T14:45:06.258Z", "event": "operation", "text": "Specify input validation and coefficient checks."}
+{"step": 10675, "utc": "2026-12-18T14:45:06.378Z", "event": "result", "text": []}
+{"step": 10677, "utc": "2026-12-18T14:45:28.544Z", "event": "operation", "text": "Test the ratios by direct products, and use ordinary caps for the paired trial.\nExcerpt:\n\"\"\"Supplementary arithmetic and rejection tests for the extended 12/14 split.\"\"\"\nfrom fractions import Fraction as R\nfrom math import comb as C, prod\nfrom pathlib import Path\nimport gzip\nimport json\nfrom decimal import localcontext\nfrom checktwelve28 import gaps, reject\nimport verifyextend26 as V\nimport replayextend26 as A\n\n\ndef ratios(m,delta):\n    j=(6,7,m-13)\n    t=R(1716*C(m-7,6)*(100000+delta),C(m,6)*100000)\n    count=0\n    for u,a in ((0,1),(0,2),(1,0),(1,2)):\n        for d in (1,2,3):\n            x,y,z=sorted(q+d*((i==a)-(i==u)) for i,q in enumerate(j))\n            if (x,y)==(6,7):\n                assert (u,a,d)==(1,0,1)\n    "}
+{"step": 10677, "utc": "2026-12-18T14:45:28.585Z", "event": "result", "text": []}
+{"step": 10680, "utc": "2026-12-18T14:45:57.986Z", "event": "operation", "text": "Add checks for altered inputs and a wrongly scaled permutation."}
+{"step": 10680, "utc": "2026-12-18T14:45:58.075Z", "event": "result", "text": []}
+{"step": 10683, "utc": "2026-12-18T14:46:21.737Z", "event": "operation", "text": "Compute admissible spacings for the auxiliary dimensions."}
+{"step": 10683, "utc": "2026-12-18T14:46:21.807Z", "event": "result", "text": []}
+{"step": 10686, "utc": "2026-12-18T14:46:53.526Z", "event": "operation", "text": "Compare telescoped products to one-orbital projections.\nExcerpt:\n\"\"\"Dimension comparison by odd factors and by single-orbital steps.\"\"\"\nfrom fractions import Fraction as R\nfrom math import comb as C, prod\nfrom verifyextend26 import AUX\nfrom replayextend26 import EXTRA\n\ntarget=R(103,100)\n\n\ndef H(x):\n    return prod(R(2*x-i,2*x-14-i) for i in range(1,12,2))\n\n\ndef f(m):\n    return R(1716*C(m-7,6),C(m,6))\n\n\ndef direct(a,b):\n    # Compare every intervening even step with the factorization.\n    p=R(1)\n    for n in range(2*a+1,2*b+1):\n        p*=R((n-12)*(n-14),n*(n-26))\n        if n%2==0:\n            m=n//2\n            assert p*f(a)*H(m)==H(a)*f(m)\n            assert H(m)<H(m-1)\n    return p*f(a)/f(b)\n"}
+{"step": 10686, "utc": "2026-12-18T14:46:53.576Z", "event": "result", "text": []}
+{"step": 10688, "utc": "2026-12-18T14:47:09.087Z", "event": "operation", "text": "Set up the maximum and the two threshold cases.\nExcerpt:\nLet $j=(6,7,m-13)$, $b_i=2j_i$ and $F$ be the maximum squared absolute volume coefficient on triples $A_0,A_1,A_2$ of unit forms of degrees $b_i$. Thus $F=B_{m,6}$ by the singular-value characterization at $*A_2$ with signed conjugate complementation $*$. The common pairing powers $P_{j_i}$ attain $f$ by counting the splittings.\n\nFor each listed $m$ set $t=f(1+\\delta/100000)$. We rule out a maximizing triple with $F\\ge t$ that is not simultaneously paired. For $\\delta=0$ this proves the claimed equality, since any maximizing state can be used as $*A_2$. For $\\delta>0$ it implies $F<t$ since paired triples have $F=f<t$.\n"}
+{"step": 10688, "utc": "2026-12-18T14:47:09.138Z", "event": "result", "text": []}
+{"step": 10692, "utc": "2026-12-18T14:47:43.387Z", "event": "operation", "text": "Complete the consecutive search."}
+{"step": 10692, "utc": "2026-12-18T14:47:44.916Z", "event": "result", "text": ["500 43 99 733"]}
+{"step": 10693, "utc": "2026-12-18T14:47:48.401Z", "event": "operation", "text": "Start auxiliary comparisons."}
+{"step": 10693, "utc": "2026-12-18T14:47:49.948Z", "event": "result", "text": []}
+{"step": 10697, "utc": "2026-12-18T14:48:21.076Z", "event": "operation", "text": "Test preliminary bounds on three auxiliary dimensions, superseded by the following list."}
+{"step": 10697, "utc": "2026-12-18T14:48:23.111Z", "event": "result", "text": ["500 749 2055892514327298046278029579199/1998041823519230802291838589015\n750 1199 325048708520838727081294700334495353/317414398435513330582817080293920400\n1200 1999 16652867182764412104812719511373811/16337828046046874763365558037735000\n2000 limit 5193281962419304138099/5047158115794083890000\n2994 individual steps; 4 intervals; maximum 1.0289536936249775 < 103/100\n[316, 43, 0] (733, 322, 99, [2, 2, 3, 3, 3, 2]) (733, 322, 99)\n[750, 43, 250] (733, 322, 99, [2, 2, 3, 3, 3, 2]) (733, 322, 99)\n1\n[2000, 44, 750] (733, 322, 99, [2, 2, 3, 3, [excerpt]"]}
+{"step": 10698, "utc": "2026-12-18T14:48:31.864Z", "event": "operation", "text": "Rescale the search from the trial at 2000."}
+{"step": 10698, "utc": "2026-12-18T14:48:32.396Z", "event": "result", "text": []}
+{"step": 10700, "utc": "2026-12-18T14:48:47.761Z", "event": "operation", "text": "Extend the numerical search to larger auxiliary dimensions."}
+{"step": 10700, "utc": "2026-12-18T14:48:48.793Z", "event": "result", "text": []}
+{"step": 10703, "utc": "2026-12-18T14:49:12.757Z", "event": "operation", "text": "Search for a common excess of 200/100000 at closer intervals."}
+{"step": 10703, "utc": "2026-12-18T14:49:13.390Z", "event": "result", "text": []}
+{"step": 10704, "utc": "2026-12-18T14:49:19.881Z", "event": "operation", "text": "Test the interval spacings."}
+{"step": 10704, "utc": "2026-12-18T14:49:24.949Z", "event": "result", "text": ["500 560 0 1.0091304167176378\n560 620 200 1.0093512394127513\n620 700 200 1.009856487144344\n700 800 200 1.0096096922645785\n800 935 200 1.0096919259245964\n935 1130 200 1.0098642640597313\n1130 1430 200 1.009904530477352\n1430 1950 200 1.0099301647874113\n1950 3000 200 1.0096194125167934\n3000 4500 500 1.0097159296986364\n4500 6000 200 1.0043454922898918\n6000 None 200 1.0090462679629777"]}
+{"step": 10706, "utc": "2026-12-18T14:49:37.535Z", "event": "operation", "text": "Test the same excess at 3000."}
+{"step": 10706, "utc": "2026-12-18T14:49:42.017Z", "event": "result", "text": []}
+{"step": 10708, "utc": "2026-12-18T14:49:52.549Z", "event": "operation", "text": "Package the final ten auxiliary and 185 consecutive records; check the one per cent target."}
+{"step": 10708, "utc": "2026-12-18T14:49:54.481Z", "event": "result", "text": ["185 Counter({(43, 99, 733): 185})\n195 Counter({(43, 99, 733): 188, (44, 99, 733): 7})\n14222771 6667760\n500 559 13247647918578414630591754952879/13127785763973462349760285210775\n560 619 73513277160429862889270812382814513/72832205767340690480308545265602500\n620 699 7395183829115273866820089051/7323004727164010350878219500\n700 799 2059933817346144377259129481259/2040326903682614315444116387500\n800 934 6171949301263237886035471504099/6112705413199627384501225587500\n935 1129 62028011353513302315320013452211957/6142212727100171768342980263 [excerpt]"]}
+{"step": 10709, "utc": "2026-12-18T14:49:58.578Z", "event": "operation", "text": "Run both exact verifiers and the supplementary checks."}
+{"step": 10709, "utc": "2026-12-18T14:49:59.256Z", "event": "result", "text": []}
+{"step": 10710, "utc": "2026-12-18T14:50:12.824Z", "event": "operation", "text": "Set the theorem and the input table."}
+{"step": 10710, "utc": "2026-12-18T14:50:12.863Z", "event": "result", "text": []}
+{"step": 10711, "utc": "2026-12-18T14:50:24.390Z", "event": "operation", "text": "State the comparison factors, Gram replacement and spectral condition.\nExcerpt:\nUse $R_{2d}(A_s)\\preceq\\alpha R_{2d}(*A_a)$, with\n$$\n \\alpha=1\\quad\\text{on the permutation},\\qquad\n \\alpha=\\frac{f_{j'}}t=\n \\frac{\\binom{j_s}d\\binom{m-j_s+d}d}\n {\\binom{j_a+d}d\\binom{m-j_a}d}\n \\frac{100000}{100000+\\delta}\\quad\\text{otherwise}.\n$$\nThis specifies all four sandwich comparisons at order two and all 24 scalar traces at orders four and six in [C].\n\nReplace the scalar $F-f$ by $F-t$. As in [W, Matrices], use the removal Gram with upper block $G/F$ and final column $(v^t,D)^t$, where $v_i=\\binom{b_i}h$ for the two remaining slots and $D=\\binom{2m-b_a}h$ at omitted slot $a$. Replace that upper block throughout the removal a"}
+{"step": 10711, "utc": "2026-12-18T14:50:24.465Z", "event": "result", "text": []}
+{"step": 10713, "utc": "2026-12-18T14:50:48.675Z", "event": "operation", "text": "Check positive combinations and derive the telescoping bound.\nExcerpt:\n\n## Exact contradiction\n\nMultiply entries of $y'$ outside the zero-based index set $J$ by $D'$. Use the resulting 733 integers in row order, with lower triangles row by row for matrices and trace products counting off-diagonals twice. The first five equation multipliers are unrestricted. All remaining scalar multipliers and leading principal minors of the matrix multipliers are positive. The weighted sum vanishes identically in the 99 trace and cubic coordinates of [C]. Thus the nonnegative summands add to zero, impossible because the constant 1 has strictly positive multiplier. This proves the finite assertions.\n\n# Dimension compar"}
+{"step": 10713, "utc": "2026-12-18T14:50:53.690Z", "event": "result", "text": []}
+{"step": 10714, "utc": "2026-12-18T14:50:58.838Z", "event": "operation", "text": "Check the primary statement, prior cases, literature and solution form."}
+{"step": 10714, "utc": "2026-12-18T14:51:00.401Z", "event": "result", "text": []}
+{"step": 10715, "utc": "2026-12-18T14:51:10.292Z", "event": "operation", "text": "Render the proof and inspect margins."}
+{"step": 10715, "utc": "2026-12-18T14:51:12.041Z", "event": "result", "text": []}
+{"step": 10716, "utc": "2026-12-18T14:51:15.481Z", "event": "operation", "text": "Inspect the independent transfer verification."}
+{"step": 10716, "utc": "2026-12-18T14:51:20.495Z", "event": "result", "text": ["195 identities in transfer coordinates: [142935, 62790, 19305]\n \ncheckextend26"]}
+{"step": 10717, "utc": "2026-12-18T14:51:29.604Z", "event": "operation", "text": "Check the text, paired value, endpoint inequalities and unchanged dependencies."}
+{"step": 10717, "utc": "2026-12-18T14:51:29.867Z", "event": "result", "text": []}

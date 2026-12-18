@@ -479,3 +479,11 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 14:23–14:27. Applied the 12/16 system without using the equal split. Recovered m=286 at a different scaling count. Verified the identities. Corrected the supplementary case list for a known six-particle bound, then checked both intervals with altered inputs and paired trials.
 * 14:25–14:31. The earlier search for the diagonal records stopped succeeding at m=188. Explored higher orders and alternative overlap caps without using either. Varying the equilibration power gave a trial at 250. Rescaled rows using the magnitudes of those multipliers, using geometric means on matrix entries. Obtained the rest with the original rows.
 * 14:31–14:34. Verified all diagonal identities in two bases and finished the controls. Checked the extension by orbital deletion, including intermediate odd dimensions and polynomial identities for consecutive even steps. Reviewed the statement, dependencies, trace convention, literature, current form and paper.
+
+## 18 December 2026 UTC · all cuts of 26 through 1000 orbitals and ratio below 101/100
+
+* 14:35–14:40. Used the 315 record for diagonal scaling of the multipliers, with geometric means for matrix entries. Checked pilot results at 316, 350, 400 and 500. Tried polynomial certificates as at the ten-particle cut. The tested systems did not give the unbounded sharp claim.
+* 14:40–14:43. Considered odd-order and centered rows, and numerically probed stronger purity assumptions. None of these new assumptions enter the theorem.
+* 14:43–14:48. Completed the 185 consecutive dimensions and prepared the two expansions for a larger threshold. Retained the exact factor one in the permutation. Computed candidate spacings by the odd product.
+* 14:48–14:50. Used auxiliary solutions at 2000 and 3000 to adjust scales. Found ten points with a common excess threshold of 200/100000, including 6000. Verified the eleven interval bounds and compared 10,980 individual projection steps.
+* 14:50–14:53. Reconstructed all identities in raw traces and in transfer coordinates, tested the comparison coefficients and paired spectra, checked altered inputs, and reviewed the constants, earlier lemmas, latest form and three-page proof.
