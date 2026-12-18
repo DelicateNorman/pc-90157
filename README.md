@@ -1,6 +1,14 @@
-# Yang pairing: all even cuts through 22 fermions, the 24-particle bound and higher orders
+# Yang pairing: all even cuts through 24 fermions and results at higher orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Every even cut of 24 fermions in every even dimension
+
+[Four-page proof](exact66.pdf) · [source](exact66.md) · [polynomials](exact66.json.gz) · [symbolic verifier](verifyexact66.py) · [transfer replay](replayexact66.py) · [controls](checkexact66.py)
+
+For arbitrary complex unit 24-fermion states in $2m$ orbitals ($m>12$), at any cut $2r$ with $1\le r<12$, the maximum at trace $\binom{24}{2r}$ is $\binom{12}r\binom{m-12+r}r/\binom mr$. The maximizers are exactly the normalized pairing powers up to phase and unitary change of basis.
+
+This completes the middle cut at and above 60,000 orbitals. The proof controls a two-particle third moment by allowing an error proportional to the excess one-body purity. For small purity the proof bounds the crossed terms of repeated pair removal using odd-degree inputs. It makes no assumption on the occupations. The new scalar inequality yields one polynomial identity for the remaining unbounded interval.
 
 ## Every even cut of 24 fermions through 60,000 orbitals
 
@@ -8,7 +16,7 @@ Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#common
 
 For arbitrary complex 24-fermion states in $2m$ orbitals ($m>12$), at an even cut $2r$ ($1\le r\le11$), the sharp maximum at trace $\binom{24}{2r}$ is $\binom{12}r\binom{m-12+r}r/\binom mr$ for $m\le30000$ or $r\ne6$. All maximizers in those ranges are normalized pairing powers up to phase and change of orthonormal basis.
 
-Beyond 60,000 orbitals the middle cut still has maximum strictly less than 1.001201 times the paired value. Its exact value there remains open. Seven polynomial identities in the dimension parameter give the new finite result. The estimate above the last interval uses projection to successive hyperplanes.
+Beyond 60,000 orbitals the middle cut still has maximum strictly less than 1.001201 times the paired value. The new result above supersedes this approximate bound. Seven polynomial identities in the dimension parameter give the new finite result. The estimate above the last interval uses projection to successive hyperplanes.
 
 ## All even cuts except the middle one for 24 fermions
 
@@ -454,6 +462,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **the middle cut of 24 in the unbounded interval**, use the following scripts alongside the middle66 scripts, leaving both sets of data compressed:
+
+```sh
+python3 -B verifyexact66.py
+python3 -B replayexact66.py
+python3 -B checkexact66.py
+```
+
+Python 3.12, python-flint 0.9.0 and optional gmpy2 2.3.2. The 116 polynomials have degree at most 72. Expect 33 polynomial identities, 2,572 positive definite coefficient matrices, 4,389 independent replay coordinates, five paired tests, 25 explicit spectra and 132 rejections.
 
 For **the middle cut of 24 fermions**, keep middle66.json.gz compressed and run:
 

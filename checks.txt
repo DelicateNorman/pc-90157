@@ -1488,3 +1488,13 @@ denominator degree 44 cleared degree 48
 5000 15000 330 rejections
 15000 30000 385 rejections
 21 paired and endpoint/interior checks; 624 spectral tests; 200 projection steps
+
+Exact middle cut of 24, unbounded interval
+minimum last lower bound, multiplicity (Fraction(2399, 1250), 2)
+denominator degree 44 cleared degree 48
+116 multipliers; 33 identities; 2572 positive coefficient matrices
+unrounded spectral minimum 1.919831926767246
+2572 reversed coefficients
+4389 transfer coordinates
+word inequalities and reordered one-body contractions at 8, 9, 23 and 24 particles
+5 paired tests; 25 explicit spectra; 132 rejections
