@@ -1386,3 +1386,18 @@ reverse signs 4488
 8 determinant degree 28 terms 276 shifted 6975
 reverse shifted terms 4288
 end checks 6 [4274, 1850, 574]
+
+55 rows 20 coordinates 20 D 33 row 37 multiplier 51 minors 875
+451 cases; multipliers, signs, coordinates [81631, 37433, 13530] caps [0, 0, 902, 902]
+451 cases replayed [81631, 37433, 13530]
+99 tail nodes; 875 positive differences
+self and mixed removal checks 55
+self and mixed removal checks 195
+self and mixed removal checks 205
+paired spectral contact 28 20
+paired spectral contact 478 20
+paired spectral contact 479 20
+paired spectral contact 1250 20
+paired spectral contact 10000 20
+thresholds 3608 minimum positive margin 2.2812936427714942078555053077722414486869419962417819313649544075293530870612E-8
+rejections 3317 and a negative multiplier one step below the ray

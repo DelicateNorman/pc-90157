@@ -1,6 +1,14 @@
-# Yang pairing: equality at six and eight particles and bounds at arbitrary cut order
+# Yang pairing: the ten-particle middle cut, lower cuts and arbitrary-order bounds
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Middle cut of twenty fermions, all even dimensions
+
+[Five-page proof](middle55.pdf) · [source](middle55.md) · [polynomial data](tail55.json) · [finite data](mids55.jsonl.gz) · [rational verifier](verify55.py) · [transfer replay](replay55.py) · [controls](check55.py)
+
+For $m>10$, the maximum of the largest eigenvalue of the ten-particle reduction of a twenty-fermion pure state in $2m$ orbitals, at trace 184,756, is $252\binom{m-5}5/\binom m5$. All complex inputs are allowed. The only maximizing states are normalized pairing powers up to phase and a unitary change of basis. This also gives every permutation of the half-degrees $(5,5,m-10)$.
+
+The proof uses polarization at a fixed third input, a 20-row scalar identity on the unbounded interval and integer certificates with shared cubic traces on the intermediate interval. For twenty fermions the remaining family for the full conjecture is $(4,6,m-10)$ in the ranges not settled below.
 
 ## Equality at six and eight particles and a larger range at every cut order
 
@@ -392,6 +400,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **ten particles out of twenty**, keep the data compressed:
+
+```sh
+python3 -B verify55.py
+python3 -B replay55.py
+python3 -B check55.py
+```
+
+Use SymPy 1.14 for the first and third commands. The transfer replay is standard library only. Expect 451 cases, 81,631 integer multipliers, 37,433 strict signs and 13,530 zero coefficients. The polynomial check gives degrees 33, 37 and 51 for the common denominator, cleared rows and multipliers; the replay checks 99 nodes and 875 positive differences. Controls include 3,608 high-precision tests, 3,317 rejections and direct complex examples. See the earlier results below for the cited ingredients.
 
 For **equality and the larger uniform range**:
 
