@@ -1297,3 +1297,13 @@ All seven coordinates and all twelve quadrants pass.
 27 exact dual solves with paired constant and strict ratios
 
 Five pages; 295 residual pairs and the 340-orbital threshold checked.
+
+231 cases; 155674 multipliers; 62509 positive minors; 18095 coordinates; caps [0, 5, 689, 692]
+
+231 identities in transfer coordinates: [155674, 62509, 18095]
+
+uncovered middle indices: {29: [11, 12, 13], 30: [11, 12, 13], 31: [10, 11, 12, 13, 14], 32: [10, 11, 12, 13, 14], 33: [10, 11, 12, 13, 14, 15], 34: [10, 11, 12, 13, 14, 15], 35: [9, 10, 11, 12, 13, 14, 15, 16], 36: [9, 10, 11, 12, 13, 14, 15, 16], 37: [9, 10, 11, 12, 13, 14, 15, 16, 17], 38: [9, 10, 11, 12, 13, 14], 39: [9, 10, 11, 12, 13]}
+
+2541 strict decimal tests; minimum 1.0059492329041112596133532258691289294213104958070480056499826035490890E-9 ; 2365 rejections
+
+5 pages. Margins OK.

@@ -1,6 +1,12 @@
-# Yang pairing: an exact regime at arbitrary even order and all even cuts through eighteen fermions
+# Yang pairing: the six-particle bound outside 64 pairs and an exact regime at arbitrary order
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Six-particle theorem outside 64 pairs
+
+[Proof](six231.pdf) · [source](six231.md) · [integer certificates](six231.jsonl.gz) · [rational verification](verify231.py) · [transfer replay](replay231.py) · [controls](check231.py).
+
+For arbitrary complex inputs, the sharp six-particle value is $\binom n3\binom{m-n+3}3/\binom m3$ at trace $\binom{2n}6$, except possibly for the 64 unordered pairs in the first table of the proof. This includes every admissible particle count in at least 80 orbitals, also through 56 orbitals, and every even dimension for the six-particle cuts of twenty and twenty-two fermions. We settle 231 of the 295 pairs left by the preceding argument. The remaining pairs all have $29\le m\le39$. This is a bound with paired attainment; uniqueness in this range is not claimed.
 
 ## Arbitrary even order with enough remaining particles and holes
 
@@ -8,7 +14,7 @@ Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#common
 
 For any positive half-degrees $(r,k,l)$ of sum $m$, let $c_r=\max_{1\le h\le 2r} h^2(2r+1-h)$. If $l>r$ and $c_r(1/(2k)+1/(2(l-r)))\le 1/64$, the sharp bound is $\binom{r+k}r\binom{r+l}r/\binom mr$. This is an exact theorem at finite dimension, valid at arbitrary cut order. The proof uses positive multipliers on odd transfer projections and a continuation argument. It requires no coefficient table or computation.
 
-For six particles the separate two-variable certificate gives twelve explicit quadrants. Combined with previous cases this covers every six-particle cut from 340 orbitals onward and leaves at most 295 unordered pairs $(k,l)$ in that problem. These two theorems prove the sharp value and attainment by pairing, without a uniqueness assertion. The unrestricted conjecture remains open here.
+For six particles the separate two-variable certificate gives twelve explicit quadrants. Before the new finite comparison, combining these with previous cases covered every six-particle cut from 340 orbitals onward and left at most 295 unordered pairs $(k,l)$ in that problem. These two theorems prove the sharp value and attainment by pairing, without a uniqueness assertion. The unrestricted conjecture remains open here.
 
 ## Earlier results with equality classifications
 
@@ -340,6 +346,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **the 231 additional six-particle cases** (Python 3.10+, standard library, keep assertions enabled and leave the data compressed):
+
+```sh
+python3 -B verify231.py
+python3 -B replay231.py
+python3 -B check231.py
+```
+
+The first two checks give 155,674 multipliers, 62,509 strict signs and 18,095 zero coefficients. The last lists 64 gaps, tests 2,541 inequalities in 80-digit arithmetic and checks 2,365 rejections. The main verification uses exact arithmetic.
 
 For **the arbitrary-order argument and the six-particle quadrants**:
 
