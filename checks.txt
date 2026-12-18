@@ -1364,3 +1364,7 @@ direct self weights and eighth-order removals 99
 
 5 pages. Margins OK.
 23 threshold pairs match; diagonal 1..11, 12..36 and 37 onward.
+
+270 cases; 201392 multipliers; 88262 positive minors; 25765 coordinates; caps [0, 114, 730, 776]
+270 identities in transfer coordinates: [201392, 88262, 25765]
+270 pairs; 4458 admissible moves; 70225 excess counts; 2970 decimal tests; minimum 1.00027805582207929884070727139050873207406705907273422614538723492672795E-9 ; 3338 rejections

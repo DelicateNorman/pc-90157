@@ -1,6 +1,14 @@
-# Yang pairing: all six-particle cuts and central eight-particle cuts
+# Yang pairing: all six-particle cuts and eight-particle reductions through 100 orbitals
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Eight particles: through 100 orbitals, including equality
+
+[Proof](band8.pdf) · [source](band8.md) · [certificates](band8.jsonl.gz) · [raw rational check](verifyband8.py) · [transfer replay](replayband8.py) · [controls](checkband8.py)
+
+For $4<n<m\le50$, the exact eight-particle maximum at trace $\binom{2n}8$ is $\binom n4\binom{m-n+4}4/\binom m4$, with equality precisely at paired powers up to phase and an orthonormal change of basis. Both assertions also hold for $n-4=m-n\le36$. This adds 270 unequal pairs and gives the equality argument for the finite central segment. At each dimension, compare at a largest ratio within the set of cuts with minimum half-degree at most four. The strictly positive constant in the contradiction excludes nonpaired equality too.
+
+The earlier central-line and large-quadrant results below still apply outside this range, without a general uniqueness assertion there.
 
 ## Eight particles: the central line and 23 quadrants
 
@@ -8,7 +16,7 @@ Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#common
 
 For $4<n<m$ take $k,l$ to be $n-4,m-n$ in either order. The sharp largest eigenvalue at trace $\binom{2n}8$ equals $\binom{k+4}4\binom{l+4}4/\binom m4$ whenever $k=l$, and whenever $k\ge u,l\ge v$ for a column of (2) of the proof. The latter includes $k,l\ge37$. All complex inputs are allowed. This does not settle every eight-particle case.
 
-An identity with eight scalar terms gives the quadrants. The central line uses earlier results through $k=11$, a separate argument for $12\le k\le36$, and the last quadrant for $k\ge37$. The finite argument uses polarization and the six-particle theorem and spectral bound below. No maximizer classification is claimed here.
+An identity with eight scalar terms gives the quadrants. The central line uses earlier results through $k=11$, a separate argument for $12\le k\le36$, and the last quadrant for $k\ge37$. The finite argument uses polarization and the six-particle theorem and spectral bound below. For the additional equality argument on the finite segment see the first section.
 
 ## Six-particle reductions in every even dimension
 
@@ -372,6 +380,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **eight particles through 100 orbitals**, leave the data compressed:
+
+```sh
+python3 -B verifyband8.py
+python3 -B replayband8.py
+python3 -B checkband8.py
+```
+
+The first uses only the standard library. The other two optionally use gmpy2 (tested at 2.3.2); the alternate verifier falls back to fractions.Fraction. Expect 270 pairs, 201,392 integer multipliers, 88,262 positive minors including scalar signs and 25,765 zero coefficients in each calculation, 4,458 moves and 3,338 rejections. The proof also uses the earlier results, in particular the 25 central cases and the six-particle theorem.
 
 For **the eight-particle central line and quadrants**:
 
