@@ -810,3 +810,49 @@ W3-6-6 49 10 18 -67601513194712162047402368/215441
 W4-4-7 53 10 22 -22931377849419282443524820077/50413194
 W4-5-6 116 35 47 -3280252252145104922693877638097/140036650
 C3-5-7 106 35 43 -75172966829728410564517463362/339319575
+
+15 10 909 275 331
+
+16 13 1142 330 424
+17 15 1369 400 529
+18 17 1609 470 636
+
+15 10 909 275 331 337634
+16 13 1142 330 424 230087
+
+19 20 1931 550 778
+
+17 15 1369 400 529 55564
+18 17 1609 470 636 341067
+19 20 1931 550 778 678009
+20 23 2279 630 923 822225
+21 25 2662 725 1083 28609
+
+direct 10 4 6 5 projections; 4 wrong factors rejected
+direct 12 4 7 5 projections; 4 wrong factors rejected
+direct 30 8 12 3 projections; 2 wrong factors rejected
+direct 42 6 32 2 projections; 1 wrong factors rejected
+
+20 23 2279 630 923
+
+paired and negative controls through 30
+paired and negative controls through 32
+paired and negative controls through 34
+paired and negative controls through 36
+
+paired and negative controls through 38
+paired and negative controls through 40
+paired and negative controls through 42
+case count; sign/pivot, cubic and final errors rejected: 123 11360 3380 7
+
+21 25 2662 725 1083
+
+primary {15: [10, 909, 275, 331, 337634], 16: [13, 1142, 330, 424, 230087], 17: [15, 1369, 400, 529, 55564], 18: [17, 1609, 470, 636, 341067], 19: [20, 1931, 550, 778, 678009], 20: [23, 2279, 630, 923, 822225], 21: [25, 2662, 725, 1083, 28609]}
+30 19 10 sorted triples, certificates
+32 21 13 sorted triples, certificates
+34 24 15 sorted triples, certificates
+36 27 17 sorted triples, certificates
+38 30 20 sorted triples, certificates
+40 33 23 sorted triples, certificates
+42 37 25 sorted triples, certificates
+All 7 rows, 123 keys, six pages and both remaining trace lists matched.

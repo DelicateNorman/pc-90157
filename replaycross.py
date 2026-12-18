@@ -1,0 +1,188 @@
+"""Independent inversion, string projectors and formal polynomial check."""
+import json
+from pathlib import Path
+from itertools import combinations_with_replacement as pairs
+from math import comb, factorial, isqrt
+from fractions import Fraction as Q
+from sympy import Matrix, Rational as R, Poly, symbols, expand
+from functools import cache
+
+if not __debug__:
+    raise RuntimeError("run with assertions enabled")
+
+
+def trial(*ds):
+    m=sum(ds)//2
+    v=R(1,factorial(m))
+    for d in ds:v*=R(factorial(m-d//2),factorial(d//2))
+    return v
+
+
+def unpack(rows):
+    w={}
+    for *name,v in rows:
+        if isinstance(v,list):
+            n=(isqrt(1+8*len(v))-1)//2
+            A=Matrix.zeros(n)
+            for (i,j),a in zip(pairs(range(n),2),v,strict=True):
+                A[i,j]=A[j,i]=a
+            assert all(A[:k,:k].det(method='bareiss')>0 for k in range(1,n+1))
+            v=A
+        elif name[0] not in ('one','f'):assert v>0
+        w[tuple(name)]=v
+    return w
+
+
+
+def polynomial(w,raw,ds,slots):
+    N=sum(ds)
+    n=len(slots)
+    x=symbols('x:'+str(2*n))
+    t=x[0]
+    u=dict(zip(slots,x[1:1+n]))
+    if n==3:
+        h=dict(zip(slots,(*x[4:],t-x[4]-x[5])))
+    else:
+        h={slots[0]:x[3],slots[1]:(t-ds.count(slots[0])*x[3])/ds.count(slots[1])}
+    dc,uc=[dict(zip(ds,[R(j,1000) for j in col])) for col in (raw[4:7],raw[7:])]
+    X=Matrix(x)
+    p=0
+    for b in slots:
+        d=t-2*h[b]+u[b]
+        B=(w['inv',b,2][2:,2:]*d + w['pos',b,2]*u[b]
+           + w['us',b]*((1+(N-b)//2)*h[b]-u[b])
+           + w['ds',b]*((1+b//2)*(t-h[b])-d)+w['dc',b]*(dc[b]*t-d)
+           + w['uc',b]*(uc[b]*t-u[b]))
+        for a in slots:
+            if a!=b or ds.count(a)>1:
+                K=(a-2,b+2,N-b-a)
+                B+=w['move',b,a]*(trial(*K)*d/trial(*ds)-u[a])
+        p+=(X.T*B*X)[0]
+    p=Poly(expand(p),*x)
+    q,r=p.div(Poly(t,*x))
+    assert r.is_zero
+    return Matrix(2*n,2*n,lambda i,j:q.coeff_monomial(x[i]*x[j])/(1 if i==j else 2))
+
+
+@cache
+def split(N,p,q,l):
+    # Reconstruct traces from the chain of transfer norms.
+    v=[]
+    for i in range(p+1):
+        u=comb(q-l,i)*comb(p+i-l,i)
+        v.append((-1)**i*(u-sum((-1)**k*comb(q-k,i-k)*v[k] for k in range(i))))
+    # Project straight to the kernel using divided raises and lowers.
+    def primitive(i):
+        return sum(R((-1)**j*comb(p-i+j,j)*comb(q-i+j,j),comb(N+1-2*i+j,j))*v[i-j]
+                   for j in range(i+1))
+    return v,[primitive(i) for i in range(min(p,N-q)+1)]
+
+def replay(ks,raw,w):
+    ds=[2*k for k in ks]
+    N=sum(ds)
+    slots=sorted(set(ds))
+    n=len(slots)
+    f=trial(*ds)
+    target=f
+    poly=polynomial(w,raw,ds,slots)
+    scores={}
+    for tag in [None]+[(p,q,j) for p,q in pairs(slots,2)
+                       for j in range(p+1) if (p!=q or not j%2) and p+q-j<=N]:
+        p,q,l=tag or (0,0,0)
+        c=int(tag is None)
+        v,m=split(N,p,q,l)
+        def T(i,j,r):return v[r] if sorted((i,j))==[p,q] else 0
+        def M(i,j,r):return m[r] if sorted((i,j))==[p,q] else 0
+        def S(i,j,r):
+            return sum((-1)**k*comb(j-k,r)*T(i,j,k) for k in range(min(i,j)+1))
+        def Z(i,j,r):
+            x=i if i>0 else N+i
+            y=j if j>0 else N+j
+            return sum(R(comb(x-h,r-h)*comb(y-h,r-h),comb(N-2*h,r-h))
+                       *M(abs(i),abs(j),h)*((-1)**h if i*j<0 else 1)
+                       for h in range(min(r,x,y,N-x,N-y)+1))
+        def top(a,b,r):
+            z=0
+            if p==a and q==b and l<=r:
+                z=(-1)**l*comb(a+b-r-l,r-l)*comb(a+b-2*r,a-r)
+            return Matrix([[S(b,a,r),z],[z,S(a,b,r)]])
+        F=S(*ds[:2],0)
+        score=w['F',]*(F-target*c)
+        for (op,*args),a0 in w.items():
+            if op=='one':
+                b,=args
+                score+=a0*(sum(T(i,b,1) for i in ds)-b*c)
+            if op=='f':score+=a0*(S(*args,0)-F)
+            if op=='tr':
+                a,b,r,i=args
+                dest=(a-r,b+r,N-a-b)
+                score+=a0*f*(trial(*dest)*Z(-b,i,r)/target-T(a,i,r))
+            if op=='trans':
+                a,b,r=args
+                score+=a0*sum((-1)**j*R(comb(r+j,j)**2,comb(N+1-a-b+2*r+j,j))*T(a,b,r+j)
+                              for j in range(a-r+1))
+            if op=='M':
+                r,=args
+                active=[i for i in slots if r<=i<=N-r]
+                score+=sum(a0[i,j]*M(a,b,r) for i,a in enumerate(active)
+                           for j,b in enumerate(active))
+        # Two-body Gram from scalar and primitive parts, with scalar offsets
+        # using norm one instead of the sum of each block.
+        mass=Matrix([comb(N,2)]+[comb(i,2) for i in slots]+[R((N-1)*i,2) for i in slots[:-1]])
+        G=c*mass*mass.T/comb(N,2)
+        for i,a in enumerate(slots+slots[:-1],1):
+            for j,b in enumerate(slots+slots[:-1],1):
+                G[i,j]+=R((a-1 if i<=n else (N-2)//2)*(b-1 if j<=n else (N-2)//2),N-2)*M(a,b,1)
+                if max(i,j)<=n:G[i,j]+=M(a,b,2)
+        score+=(G*poly).trace()
+        for b in slots:
+            rest=ds.copy();rest.remove(b)
+            a,h=rest
+            vec=Matrix([comb(a,2),comb(h,2)])
+            U=top(a,h,2)/target-(F/target-c)*vec*vec.T/comb(N-b,2)
+            B=w['inv',b,2]
+            score+=(B[:2,:2]*U).trace()
+            score+=2*(B[:2,2:]*G[:,[slots.index(a)+1,slots.index(h)+1]]).trace()
+            for r in (4,6,8):
+                if ('P',b,r) not in w:continue
+                u=Matrix([comb(a,r),comb(h,r),comb(N-b,r)])
+                A=F*u*u.T/u[2]
+                A[:2,:2]=top(a,h,r)
+                ids=[a,h,-b]
+                dest=(b,r,N-r-b)
+                A=trial(*dest)*A/target-Matrix([[Z(i,j,r) for j in ids] for i in ids])
+                score+=(A*w['P',b,r]).trace()
+        scores[tag]=Q(score)
+    return scores
+
+def run(ks,raw,cert):
+    from verifycross import verify
+    y=replay(ks,raw,unpack(cert))
+    r,z,values,maxima=verify(ks,raw,cert)
+    assert set(y)==set(values)|{None}
+    shift=0
+    for b,mx in maxima.items():
+        diffs={y[t]-v for t,v in values.items() if t[:2]==b}
+        assert len(diffs)==1,(ks,b,diffs)
+        shift+=diffs.pop()
+    assert y[None]+shift+sum(maxima.values())==r
+    return len(cert),len(z),len(values)
+
+
+def check(m,data):
+    cases=[s for s in pairs3(m)]
+    counts=[]
+    for ks in cases:
+        counts.append(run(ks,*data['-'.join(map(str,ks))]))
+    print(m,len(cases),*[sum(s) for s in zip(*counts)],flush=True)
+
+
+def pairs3(m):
+    from itertools import combinations_with_replacement
+    for a,b,c in combinations_with_replacement(range(2,m),3):
+        if a+b+c==m and b>2 and a<c:yield a,b,c
+
+
+if __name__=='__main__':
+    data=json.loads(Path(__file__).with_name('cross42.json').read_text())
+    for m in range(15,22):check(m,data)

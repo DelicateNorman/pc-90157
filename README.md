@@ -1,4 +1,4 @@
-# Yang pairing through 28 orbitals, eight more sharp cuts in 30, and balanced cuts through 72
+# Yang pairing through 42 orbitals and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -6,6 +6,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 | Half-degrees (in any order) | Orbitals | Sharp value | Proof |
 |---|---|---|---|
+| All $i,j,k>0$, $15\le i+j+k=m\le21$ | 30–42 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Rectangular projections](cross42.pdf) · [source](cross42.md) · [data](cross42.json) |
 | $(2,2,m-4)$ | $2m$, $m\ge5$ | $6(m-2)(m-3)/(m(m-1))$ | [General PDF](extension.pdf) · [source](extension.md); at $m=6$ see [twelve orbitals PDF](proof.pdf) · [source](proof.md) |
 | $(2,3,3)$ | 16 | $25/7$ | [Sixteen orbitals PDF](six.pdf) · [source](six.md) |
 | $(3,3,3)$ | 18 | $100/21$ | [Balanced PDF](balanced.pdf) · [source](balanced.md) |
@@ -45,8 +46,10 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(2,6,7)$ | 30 | $48/5$ | [Weighted comparison](weight30.pdf) |
 | $(3,3,9)$ | 30 | $880/91$ | [Weighted comparison](weight30.pdf) |
 | $(3,4,8)$ | 30 | $165/13$ | [Weighted comparison](weight30.pdf) |
+| $(3,5,7)$ | 30 | $192/13$ | [Rectangular projections](cross42.pdf) |
 | $(3,6,6)$ | 30 | $1008/65$ | [Weighted comparison](weight30.pdf) |
 | $(4,4,7)$ | 30 | $220/13$ | [Weighted comparison](weight30.pdf) |
+| $(4,5,6)$ | 30 | $252/13$ | [Rectangular projections](cross42.pdf) |
 | $(5,5,5)$ | 30 | $3024/143$ | [Balanced results](balanced36.pdf) · [source](balanced36.md) |
 | $(5,6,6)$ | 34 | $7623/221$ | [One-orbital descent](descent.pdf) |
 | $(6,6,6)$ | 36 | $10164/221$ | [Balanced results](balanced36.pdf) |
@@ -63,17 +66,15 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(11,12,12)$ | 70 | $295429043/67425$ | [One-orbital descent](descent.pdf) |
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
-Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 28 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 42 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
 
-## Eight sharp cuts and a reduction to one inequality in 30 orbitals
+## Every cut from 30 through 42 orbitals
 
-[Proof](weight30.pdf) · [source](weight30.md) · [required integer certificates](weight30.json). We obtain eight further exact maxima and their equality cases, including all remaining cuts with a four-form slot. For the two cases without sharpness write $R_{357}=F_{357}/(192/13)$ and $R_{456}=F_{456}/(252/13)$ with $F$ the maximum squared volume. We prove
+[Proof](cross42.pdf) · [source](cross42.md) · [required certificates](cross42.json). The seven dimensions are treated separately. Besides the two-particle, two four-form and balanced inputs, there are 123 sorted triples. We project a rectangular product of two unequal split matrices, which relates adjacent overlaps from the other end of the split. A separate count of empty pairs improves the creation bound in four cases. In particular $F_{357}=192/13$ and $F_{456}=252/13$ in 30 orbitals, including equality.
 
-$$
-1\le R_{357}<1003/1000,\qquad R_{357}\le R_{456}<53/50.
-$$
+## Earlier comparison in 30 orbitals
 
-A tie requires both ratios to be one. Thus $F_{456}\le252/13$ would settle every inequality in this dimension. The weighted comparison does not assume sharpness at either of the two open cuts.
+[Proof](weight30.pdf) · [source](weight30.md) · [integer certificates](weight30.json). This established eight sharp cases and two upper bounds, reducing the full inequality to $(4,5,6)$. Both upper bounds have now been replaced by the exact values above.
 
 ## All cuts in 28 orbitals
 
@@ -240,7 +241,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **30-orbital comparison**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For **all cuts from 30 through 42 orbitals**:
+
+```sh
+python3 -B verifycross.py
+python3 -B replaycross.py
+python3 -B checkcross.py
+```
+
+The first uses standard-library fractions and the integer data in cross42.json. Its columns are half the orbital dimension, number of triples, terms, cubic cancellations, block weights, and the scaled minimum sign margin in the paper. The second (SymPy 1.14.0) checks the 4,704 weight columns modulo block normalization by an independent reconstruction. The third (standard library) builds rectangular operators on complex examples, checks paired reductions and tests sign, pivot, coefficient and final-bound errors. Clarabel 0.11.1 was used only to find multipliers. No solver is required to check the proofs.
+
+For the **earlier 30-orbital comparison**:
 
 ```sh
 python3 -B verifyweight30.py
