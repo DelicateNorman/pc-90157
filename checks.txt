@@ -1433,3 +1433,22 @@ anchors [(747, 100), (854, 100), (997, 100), (1198, 100), (1500, 100), (2007, 10
 650 identities in transfer coordinates: [386154, 128754, 52054] last half-dimension 10000
 632 dimensions; 2600 moves; 6853 decimal tests; minimum 1.0001419900415741609002141876399022038821677355438514930958636090382473E-9
 12719 rejections; projection dimensions 23..26; paired 11..13
+
+Every even reduction of 22 fermions (replay, symbolic check, algebra and controls)
+6 240 transfer nodes; 19200 coefficients; 11524 forward difference blocks
+7 240 transfer nodes; 19680 coefficients; 11524 forward difference blocks
+mixed determinant 1 10 10
+mixed determinant 2 15 40
+cleared 48
+6 207 67 9839 80 44 156
+mixed determinant 1 12 12
+mixed determinant 2 15 40
+cleared 54
+7 197 67 10723 82 50 171
+11 B 55991/1260 c 7051/651 margin 447039829/499968000 677262143/333312000 40337/78120
+12 B 58301/1155 c 2560/217 margin 387857/83891115 232631041/335564460 1048/35805
+6 1 26 nonzero rank differences
+6 2 31 nonzero rank differences
+7 1 26 nonzero rank differences
+7 2 31 nonzero rank differences
+4 rank polynomials; 48 moves; 88 rejections

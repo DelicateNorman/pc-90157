@@ -1,6 +1,14 @@
-# Yang pairing: all even cuts through twenty fermions, the 22-particle bounds and higher orders
+# Yang pairing: all even cuts through twenty-two fermions and results at higher orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Every even cut of 22 fermions in every even dimension
+
+[Seven-page proof](close56.pdf) · [source](close56.md) · [integer polynomials](close56.json.gz) · [symbolic verifier](verifyclose56.py) · [transfer replay](replayclose56.py) · [controls](checkclose56.py)
+
+For arbitrary complex 22-fermion pure states in $2m$ orbitals, $m>11$, retaining $2r$ particles with $1\le r\le10$, the sharp maximum at trace $\binom{22}{2r}$ is $\binom{11}r\binom{m-11+r}r/\binom mr$. Only pairing powers attain it, up to phase and unitary change of basis. At $m\ge651$ the same result holds for the ten-particle cut of 24 fermions (replace 11 by 12 and 22 by 24).
+
+The proof uses the preceding finite result through $m=650$. For larger $m$, the sum of the excesses above $41/10$ in the two-particle spectrum of a 22- or 24-fermion state cannot exceed the excess of a single paired eigenvalue. This yields a third-moment constraint for two coupled comparisons. The proof makes no assumption on one-body occupations.
 
 ## All even cuts of 22 fermions through 1,300 orbitals and a uniform bound
 
@@ -8,7 +16,7 @@ Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#common
 
 For 22 fermions in $2m$ orbitals ($m>11$), retaining $2r$ particles with $1\le r\le10$, the maximum at trace $\binom{22}{2r}$ is at least the pairing value $\binom{11}r\binom{m-11+r}r/\binom mr$ and strictly less than 1.0061 times that value. For $m\le650$ or $r\notin\{5,6\}$ the maximum equals the pairing value, with only paired maximizers up to a change of basis and phase.
 
-The exact value at cuts 10 and 12 above 1,300 orbitals remains open. The comparison there uses three different thresholds for three triples, bounding the largest ratio to the respective thresholds. Nine groups of bounds and projection through successive hyperplanes suffice.
+The new result above supersedes this comparison at cuts 10 and 12 above 1,300 orbitals. The comparison there uses three different thresholds for three triples, bounding the largest ratio to the respective thresholds. Nine groups of bounds and projection through successive hyperplanes suffice.
 
 ## Eight-particle cuts of 22, 24 and 26 fermions, all even dimensions
 
@@ -433,7 +441,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
 
-For **all even cuts of 22 fermions**, keep cut56.jsonl.gz compressed and run:
+For **22 fermions in all dimensions**, combine the preceding finite and lower-cut theorems with the following checks for $m\ge651$ (leave the data compressed):
+
+```sh
+python3 -B verifyclose56.py
+python3 -B replayclose56.py
+python3 -B checkclose56.py
+```
+
+Python 3.12, python-flint 0.9.0 and SymPy 1.14.0; optional gmpy2 2.3.2 for replay speed. Expect 404 polynomial multipliers, 20,562 coefficient matrices and 162 symbolic identities. The replay checks 38,880 coefficients and 23,048 difference matrices. The controls check the spectral margins, four rank polynomials, 48 moves and 88 rejections.
+
+For **the previous 22-particle comparison**, keep cut56.jsonl.gz compressed and run:
 
 ```sh
 python3 -B verifycut56.py
