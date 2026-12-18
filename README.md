@@ -2,11 +2,19 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Twenty fermions, all even cuts
+## Every even cut of twenty fermions, all even dimensions
+
+[Five-page proof](strip67.pdf) · [source](strip67.md) · [integer polynomials](strip67.json.gz) · [symbolic verifier](verifystrip67.py) · [transfer replay](replaystrip67.py) · [controls](checkstrip67.py) · [outer polynomials](wide8.json)
+
+For twenty fermions in $2m$ orbitals ($m>10$), retaining $2r$ particles with $1\le r<10$, the sharp maximum of the largest eigenvalue at trace $\binom{20}{2r}$ is $\binom{10}r\binom{m-10+r}r/\binom mr$. Equality holds exactly for normalized pairing powers up to phase and change of orthonormal basis. This removes the last gap for twenty particles, the cuts at 8 and 12 in more than 1,500 orbitals.
+
+We prove this by comparing $(4,6,m-10)$ with $(4,7,m-11)$ for $m\ge350$, using the larger of their ratios to the paired trial. A separate specialization settles the needed neighbor $(4,8,m-12)$. The additional ranges for $(4,k,l)$, up to permutation, are $k=7,l\ge339$ with equality classified, and $k=8,l\ge338$ or $k=9,l\ge100$ for the value. The unrestricted conjecture for arbitrary particle counts remains open.
+
+## Earlier finite proof and comparison for twenty fermions
 
 [Four-page proof](twenty46.pdf) · [source](twenty46.md) · [integer certificates](twenty46.jsonl.gz) · [rational verifier](verifytwenty46.py) · [transfer replay](replaytwenty46.py) · [controls](checktwenty46.py)
 
-For twenty fermions in $2m$ orbitals ($m>10$), the largest eigenvalue for every even cut is maximized by Yang pairing through **1,500 orbitals**. All maximizers are paired up to phase and change of basis. In every higher even dimension the same holds except possibly for the equivalent cuts at 8 and 12 particles. There the maximum at trace 125,970 is at least the pairing value $210\binom{m-6}4/\binom m4$ and **strictly less than 1.0084 times** that value. The exact comparison in this last range remains open.
+For twenty fermions in $2m$ orbitals ($m>10$), the largest eigenvalue for every even cut is maximized by Yang pairing through **1,500 orbitals**. All maximizers are paired up to phase and change of basis. In every higher even dimension the same holds except possibly for the equivalent cuts at 8 and 12 particles. There the maximum at trace 125,970 is at least the pairing value $210\binom{m-6}4/\binom m4$ and **strictly less than 1.0084 times** that value. The exact theorem above supersedes this last comparison.
 
 The new argument for $(4,6,m-10)$ uses the middle cut below in an operator comparison. Nine additional certificates and a projection from $N$ to $N-1$ orbitals give the uniform estimate, including an explicit check of the transition between every two successive tested dimensions.
 
@@ -16,7 +24,7 @@ The new argument for $(4,6,m-10)$ uses the middle cut below in an operator compa
 
 For $m>10$, the maximum of the largest eigenvalue of the ten-particle reduction of a twenty-fermion pure state in $2m$ orbitals, at trace 184,756, is $252\binom{m-5}5/\binom m5$. All complex inputs are allowed. The only maximizing states are normalized pairing powers up to phase and a unitary change of basis. This also gives every permutation of the half-degrees $(5,5,m-10)$.
 
-The proof uses polarization at a fixed third input, a 20-row scalar identity on the unbounded interval and integer certificates with shared cubic traces on the intermediate interval. For twenty fermions the remaining family for the full conjecture is $(4,6,m-10)$ with $m>750$.
+The proof uses polarization at a fixed third input, a 20-row scalar identity on the unbounded interval and integer certificates with shared cubic traces on the intermediate interval. This result is used in the proof for the other cuts above.
 
 ## Equality at six and eight particles and a larger range at every cut order
 
@@ -409,7 +417,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
 
-For **all cuts of twenty fermions**, keep the data compressed and run:
+For **the exact result on twenty fermions**, use the earlier components in the proof (including the finite range below) and run:
+
+```sh
+python3 -B verifystrip67.py
+python3 -B replaystrip67.py
+python3 -B checkstrip67.py
+```
+
+Keep strip67.json.gz compressed and include wide8.json and replaywide8.py. Use python-flint 0.9.0 for symbolic verification and controls. The independent transfer replay uses the standard library with optional gmpy2. Expect 400 integer polynomials, 15,294 coefficient matrices and 154 rational identities. The replay uses 402 interpolation nodes, 30,954 coordinate tests and 16,875 forward difference matrices. Supplemental tests include 108 rejections.
+
+For **the earlier finite and approximate bounds on twenty fermions**, keep the data compressed and run:
 
 ```sh
 python3 -B verifytwenty46.py

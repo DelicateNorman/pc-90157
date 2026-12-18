@@ -1406,3 +1406,16 @@ rejections 3317 and a negative multiplier one step below the ray
 anchors [(1012, 220), (1364, 320), (1927, 570), (2453, 620), (3155, 660), (4120, 660), (5938, 690), (9393, 700), (20568, 715)]
 709 identities in transfer coordinates: [407675, 133292, 53884] last half-dimension 20568
 709 records; 2836 moves; 7700 decimal tests; minimum 1.0003670414438316087104133432835335985091207750502567107055832332800048E-9 ; 14228 rejections; orbitals 21..24; paired 10..12
+
+6 201 transfer nodes; 15276 coefficients; 8370 forward difference blocks
+7 201 transfer nodes; 15678 coefficients; 8505 forward difference blocks
+wide8 8 338 192
+wide8 9 100 192
+mixed determinant 1 8 8
+mixed determinant 2 10 26
+6 202 62 7736 76 44 134
+mixed determinant 1 9 9
+mixed determinant 2 10 26
+7 198 63 7558 78 48 131
+wide8 384 differences, 342 identities
+24 rank tests; 54 moves; 108 rejections
