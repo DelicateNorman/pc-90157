@@ -1861,3 +1861,35 @@ python3 -B weightedcheck32.py
 32 2 80544 2571648 -120288 240576
 6 1 8868 241008 83452 435420
 6 2 149448 4347360 369064 2963504
+
+32 fermions in every even dimension from 7200 onward
+python3 -B verifyfront32.py
+weighted spectrum (182, 13680553, 21924, 13948922)
+4 (241, 102, 92, 49, 22721, 5) degree 233 cleared degree bound 291
+5 (255, 114, 97, 49, 30712, 5) degree 277 cleared degree bound 338
+6 (263, 120, 100, 49, 28618, 5) degree 246 cleared degree bound 306
+7 (271, 126, 102, 49, 32730, 5) degree 265 cleared degree bound 322
+8 (278, 131, 104, 49, 30893, 4) degree 242 cleared degree bound 296
+polynomials, blocks, zero coordinates, scalar tests, sign matrices, mixed parity [1308, 593, 495, 245, 145674, 24]
+python3 -B replayfront32.py
+independent moment test (182, 1368057770, 27405, 1727440983)
+4 22721 5 40940
+5 30712 5 43165
+6 28618 5 44500
+7 32730 5 45390
+8 30893 4 46280
+445 nodes per cut; coefficient matrices, mixed parity, transfer checks 145674 24 220275
+python3 -B checkfront32.py
+4 trial 2410
+cap [40, 980] rejections 38
+5 trial 2550
+cap [40, 980] rejections 38
+6 trial 2630
+cap [40, 980] rejections 38
+7 trial 2710
+cap [40, 980] rejections 38
+8 trial 2780
+cap [40, 980] rejections 38
+python3 -B checkmodes32.py
+mode tests, saturation, single occupancy 54 9 45
+paired equality and cut normalizations 9 135

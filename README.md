@@ -2,11 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Thirty-two fermions in two new ranges
+## 32 fermions from 7,200 orbitals onward
+
+[Proof](front32.pdf) · [source](front32.md) · [data](front32.json.gz) · [polynomial check](verifyfront32.py) · [transfer replay](replayfront32.py) · [controls](checkfront32.py) · [occupation check](checkmodes32.py)
+
+For 32 fermions in **every even dimension from 7,200 on**, the sharp Yang bound holds for all complex unit states at every even cut. Equality holds precisely for the normalized pairing powers up to a phase and a unitary change of orbitals. The new range adds 36,400 half-dimensions $3600\le m<40000$ to [the previous proof](thirtytwo.pdf). The combined all-cut result now covers $17\le m\le27$, $56\le m\le69$ and $m\ge3600$. This leaves $28\le m\le55$ and $70\le m\le3599$ at this particle count.
+
+The [moment calculation](frontmoment32.py) separates the leading eigenmode and uses an occupation bound on that specific mode. The [second calculation](replaymoment32.py) uses a finer purity grid. The polynomial argument checks 495 identities symbolically and 145,674 coefficient matrices for positive definiteness, with 220,275 additional transfer coordinates checked independently.
+
+Run in this directory with assertions enabled, Python 3.10+, python-flint and preferably gmpy2. Keep the earlier files for imports and the data compressed.
+
+~~~sh
+python3 -B verifyfront32.py
+python3 -B replayfront32.py
+python3 -B checkfront32.py
+python3 -B checkmodes32.py
+~~~
+
+## Previous 32-fermion proof
 
 [Proof](thirtytwo.pdf) · [source](thirtytwo.md) · [finite data](cuts32.jsonl.gz) · [polynomial data](tail32.json.gz) · [weighted estimate](p16spec.py) · [independent estimate](repweight.py)
 
-For $n=16$ the same sharp formula and all equality cases below hold at every even cut in **112 through 138 orbitals**, and for **at least 80000 orbitals** (even dimensions). The earlier result through 54 orbitals also applies. This leaves $28\le m\le55$ and $70\le m<40000$ outside the combined all-cut statement, with $2m$ the number of orbitals.
+For $n=16$ the same sharp formula and all equality cases below hold at every even cut in **112 through 138 orbitals**, and for **at least 80000 orbitals** (even dimensions). The earlier result through 54 orbitals also applies. The upper range is extended above.
 
 The new weighted removal estimate uses the old excess bound at 5 and gives a cubic inequality at 2.7 with a one-body purity correction. The unbounded interval uses 1,308 integer polynomials; signs are verified by translation, including mixed degrees via $m=t^2$. Both ranges compare the five cuts at fixed dimension and leave the ordinary self cap out of the middle cut.
 
