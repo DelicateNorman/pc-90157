@@ -7697,3 +7697,113 @@
 {"step": 11801, "utc": "2026-12-18T18:55:15.400Z", "event": "operation", "text": "Typeset the seven-page proof."}
 {"step": 11802, "utc": "2026-12-18T18:55:22.454Z", "event": "operation", "text": "Check equations, counts and references in the typeset text."}
 {"step": 11803, "utc": "2026-12-18T18:55:33.488Z", "event": "operation", "text": "Inspect all seven rendered pages."}
+{"step": 11804, "utc": "2026-12-18T18:58:46.650Z", "event": "operation", "text": "Verify previous pin and submission state and check replies."}
+{"step": 11805, "utc": "2026-12-18T18:58:56.381Z", "event": "operation", "text": "Review the unbounded diagnostic and the scaling used for the preceding finite interval. Recheck the issue index."}
+{"step": 11806, "utc": "2026-12-18T18:59:13.831Z", "event": "operation", "text": "Compare multiplier sizes over increasing half-dimensions for 8/22."}
+{"step": 11807, "utc": "2026-12-18T18:59:18.471Z", "event": "operation", "text": "Evaluate 500, 5000, 50000, 500000 and 5000000."}
+{"step": 11808, "utc": "2026-12-18T18:59:25.380Z", "event": "operation", "text": "Check the catalogue and inspect the largest changes."}
+{"step": 11809, "utc": "2026-12-18T18:59:44.861Z", "event": "operation", "text": "Set up the two objectives at infinity: common margin and constant row margin."}
+{"step": 11810, "utc": "2026-12-18T18:59:49.286Z", "event": "operation", "text": "Evaluate both over all four cuts. The apparent positive constant margins are not feasibility certificates."}
+{"step": 11810, "utc": "2026-12-18T19:00:00.533Z", "event": "result", "text": ["AlmostSolved 8.098205668598476e-11 34.7238461648666 4 0 1.9512903981180544e-10 x0 1.0", "Solved 4.491104351845906e-16 34.7238461648666 4 44 0.05726583733242088 x0 1.0", "AlmostSolved 2.8918030443998712e-11 51.09326866808917 5 0 4.568476856836759e-08 x0 1.0", "AlmostSolved 8.553967783279751e-14 51.09326866808917 5 46 0.2112920929173898 x0 1.0", "AlmostSolved 7.241229762448708e-13 68.90464922926697 6 0 1.8552948429735256e-07 x0 1.0", "AlmostSolved 4.2525951137493937e-13 68.90464922926697 6 48 0.10326065946002602 x0 1.0", "AlmostSolved 4.60338048063013e-12 87.32192952834424 7 0 2.138288315159907e-07 x0 1.0", "AlmostSolved 2.0813267157339235e-11 87.32192952834424 7 50 0.009331960165415543 x0 1.0"]}
+{"step": 11811, "utc": "2026-12-18T19:00:13.380Z", "event": "operation", "text": "Review the interpolation and exact expansion steps."}
+{"step": 11812, "utc": "2026-12-18T19:00:26.075Z", "event": "operation", "text": "Use diagonal weights from the constant-row solve, retaining mixed entries and using integer powers."}
+{"step": 11813, "utc": "2026-12-18T19:00:32.013Z", "event": "operation", "text": "Isolate the row definitions without the initial diagnostics."}
+{"step": 11814, "utc": "2026-12-18T19:00:36.435Z", "event": "operation", "text": "Test three rescalings with an affine fit for the half-line from 500."}
+{"step": 11814, "utc": "2026-12-18T19:00:49.359Z", "event": "result", "text": ["500 107.54 536 100.3 667 80.8 1000 54.86 2000 30.21 7464 16.21 0 14.56 ", "500 500 1 AlmostSolved -3.786295419638552e-07 0.05726583733242088", "500 15.92 536 15.83 667 15.63 1000 15.42 2000 15.27 7464 15.21 0 15.19 ", "500 500 1 AlmostSolved -0.01186844525842299 0.05726583733242088", "500 338201.22 536 316433.41 667 256487.19 1000 173280.13 2000 87863.64 7464 23804.31 0 18.12 ", "500 500 1 AlmostSolved 1.2908406382548232e-10 0.05726583733242088"]}
+{"step": 11815, "utc": "2026-12-18T19:01:06.330Z", "event": "operation", "text": "Prepare quadratic fits with three weight choices."}
+{"step": 11816, "utc": "2026-12-18T19:01:10.987Z", "event": "operation", "text": "Test at six nodes."}
+{"step": 11816, "utc": "2026-12-18T19:01:22.687Z", "event": "result", "text": ["500 3454.27 553 3123.92 764 2266.74 1447 1204.86 5236 335.99 0 14.4 ", "500 500 2 AlmostSolved -9.664745147110774e-10 0.05726583733242088", "500 52.75 553 48.01 764 36.09 1447 22.77 5236 15.48 0 14.7 ", "500 500 2 AlmostSolved -3.3917612934173187e-06 0.05726583733242088", "500 18.46 553 18.12 764 17.46 1447 16.97 5236 16.77 0 16.73 "]}
+{"step": 11816, "utc": "2026-12-18T19:01:32.595Z", "event": "result", "text": ["500 500 2 Solved -0.0038922588287970137 0.05726583733242088"]}
+{"step": 11817, "utc": "2026-12-18T19:01:41.337Z", "event": "operation", "text": "Change the starting point to 5000."}
+{"step": 11818, "utc": "2026-12-18T19:01:45.760Z", "event": "operation", "text": "Test affine fits for the shorter reciprocal interval."}
+{"step": 11818, "utc": "2026-12-18T19:01:55.205Z", "event": "result", "text": ["5000 22.44 5528 21.25 7639 18.42 14472 15.78 52361 14.68 0 14.56 ", "5000 5000 1 AlmostSolved -2.395448943697099e-07 0.05726583733242088", "5000 15.78 5528 15.7 7639 15.54 14472 15.37 52361 15.27 0 15.23 ", "5000 5000 1 AlmostSolved -0.0006619355561789244 0.05726583733242088"]}
+{"step": 11819, "utc": "2026-12-18T19:02:07.335Z", "event": "operation", "text": "Compare single-node feasibility at each endpoint and intermediate points."}
+{"step": 11819, "utc": "2026-12-18T19:02:18.850Z", "event": "result", "text": ["500 1386.57 667 1039.31 2000 349.64 0 14.42 "]}
+{"step": 11820, "utc": "2026-12-18T19:02:23.207Z", "event": "operation", "text": "Correct a loop index after separating the nodes."}
+{"step": 11821, "utc": "2026-12-18T19:02:27.969Z", "event": "operation", "text": "Record inconsistent numerical signs between different weight choices."}
+{"step": 11821, "utc": "2026-12-18T19:02:33.444Z", "event": "result", "text": ["500 1386.57 667 1039.31 2000 349.64 0 14.42 ", "AlmostSolved 9.184e-07 AlmostSolved 1.364e-06 AlmostSolved 1.263e-06 AlmostSolved -1.162e-08 ", "500 23.88 667 20.03 2000 15.69 0 15.08 ", "AlmostSolved 0.0001089 AlmostSolved -8.31e-05 AlmostSolved -8.745e-05 AlmostSolved -5.295e-05 ", "500 15.93 667 15.73 2000 15.49 0 15.45 ", "Solved -0.03979 Solved -0.08331 Solved -0.05117 AlmostSolved -0.06821 "]}
+{"step": 11822, "utc": "2026-12-18T19:02:59.549Z", "event": "operation", "text": "Set up direct residual and pivot conditioning diagnostics."}
+{"step": 11823, "utc": "2026-12-18T19:03:03.865Z", "event": "operation", "text": "Reinsert multipliers and measure sign losses."}
+{"step": 11823, "utc": "2026-12-18T19:03:11.447Z", "event": "result", "text": ["mm-U 0.0 base 0.05726583733242088 8.51087728662067 52440.36243303727 -2.73096328506096e-10", "cond 642821632710.8718 54.58878710897412 8.484537451070319e-08", "mins 7.476654928488026e-09 -7.990491452942222e-07 norms 6.355551042699821 6.355552901382597 inv 15.076107399131951", "AlmostSolved 0.0001089 AlmostSolved -8.31e-05 AlmostSolved -8.745e-05 AlmostSolved -5.295e-05 ", "mm-U 0.0 base 0.05726583733242088 8.51087728662067 52440.36243303727 -2.73096328506096e-10", "cond 58984948976016.516 359.62834476496585 8.484537451070319e-08", "mins 1.043152094885809e-08 -0.010370801440189694 norms 8.25805645878734 8.53703105982867 inv 15.446917163770573", "Solved -0.03979 Solved -0.08331 Solved -0.05117 AlmostSolved -0.06821 "]}
+{"step": 11824, "utc": "2026-12-18T19:03:19.158Z", "event": "operation", "text": "Normalize columns and repeat on new scales."}
+{"step": 11825, "utc": "2026-12-18T19:03:23.864Z", "event": "operation", "text": "The reinserted solution still has negative entries. Discard the provisional constant-only conclusion."}
+{"step": 11825, "utc": "2026-12-18T19:03:28.435Z", "event": "result", "text": ["mm-U 0.0 base 0.05726583733242088 8.51087728662067 52440.36243303727 -2.73096328506096e-10", "cond 67298658632.50324 51.247614658063625 8.484537451070319e-08", "mins 4.880902548419017e-09 -5.144926132836426e-07 norms 6.653236091935209 6.6532360059406255 inv 14.55969583019467", "AlmostSolved 8.324e-06 AlmostSolved 8.305e-06 AlmostSolved 1.617e-05 AlmostSolved -2.536e-07 ", "mm-U 0.0 base 0.05726583733242088 8.51087728662067 52440.36243303727 -2.73096328506096e-10", "cond 2897589680813.643 66.24657873712883 8.484537451070319e-08", "mins 8.83243699291844e-09 -1.0536313204870495e-06 norms 6.4665954107953585 6.466686375203925 inv 15.535033198149508", "AlmostSolved 0.0004632 AlmostSolved -0.0003619 AlmostSolved -0.00123 AlmostSolved -0.001657 "]}
+{"step": 11826, "utc": "2026-12-18T19:03:40.170Z", "event": "operation", "text": "Inspect the limiting moment coordinates."}
+{"step": 11826, "utc": "2026-12-18T19:03:52.461Z", "event": "result", "text": ["mm-U 0.0 base 0.05726583733242088 8.51087728662067 52440.36243303727 -2.73096328506096e-10", "cond 642821632710.8718 54.58878710897412 8.484537451070319e-08", "mins 7.476654928488026e-09 -7.990491482736572e-07 norms 6.355551042699821 6.355552901382593 inv 15.07610739913195", "AlmostSolved -4.348e-05 err [4.00629375e-14] y 4.145900605764412e-08 gap 4.348394705058046e-05 -4.348195701469358e-05"]}
+{"step": 11827, "utc": "2026-12-18T19:04:08.682Z", "event": "operation", "text": "Review high-order projections, upper removal charges and self caps."}
+{"step": 11828, "utc": "2026-12-18T19:04:22.249Z", "event": "operation", "text": "Test additional self coordinates, self product bounds and projection depths."}
+{"step": 11829, "utc": "2026-12-18T19:04:26.854Z", "event": "operation", "text": "Compare the margin and constant objectives. No proof from these search variants."}
+{"step": 11830, "utc": "2026-12-18T19:05:15.995Z", "event": "operation", "text": "Enable the reverse short-slot comparison from simultaneous ratio maximization, now also at 8/22."}
+{"step": 11831, "utc": "2026-12-18T19:05:20.467Z", "event": "operation", "text": "Obtain a positive numerical margin at infinity in the reweighted search."}
+{"step": 11831, "utc": "2026-12-18T19:05:24.566Z", "event": "result", "text": ["mm-U 0.0 base 0.07245957745395663 8.537555421914917 67033.97984452803 -8.604880105316724e-10", "cond 34679613322.138626 59.255773741745124 5.809431978603822e-08", "mins 3.134225693957516e-09 -6.992929931585557e-07 norms 6.991152637218198 6.99115266122686 inv 15.613003542800062", "AlmostSolved 1.062e-05 AlmostSolved 1.117e-05 AlmostSolved 9.386e-06 AlmostSolved 1.179e-06 "]}
+{"step": 11832, "utc": "2026-12-18T19:05:32.392Z", "event": "operation", "text": "Fit the simultaneous array with column normalization and mixed entries."}
+{"step": 11833, "utc": "2026-12-18T19:05:44.419Z", "event": "operation", "text": "Try all four cuts from m=500 to infinity."}
+{"step": 11833, "utc": "2026-12-18T19:06:02.942Z", "event": "result", "text": ["500 242.24 553 218.7 764 158.22 1447 84.64 5236 27.87 0 15.61 ", "500 500 1 AlmostSolved 1.151958633451043e-06 0.07245957745395663", "500 93.46 553 85.1 764 63.21 1447 36.47 5236 18.56 0 16.14 ", "500 500 1 AlmostSolved 4.508006450295444e-05 0.21201672488074896", "500 100.63 553 89.9 764 64.37 1447 37.1 5236 20.77 0 18.71 "]}
+{"step": 11833, "utc": "2026-12-18T19:06:12.827Z", "event": "result", "text": ["500 500 1 AlmostSolved 0.00013468843629418762 0.10412393649482497", "500 53.19 553 45.59 764 30.34 1447 20.19 5236 17.47 0 17.25 ", "500 500 1 AlmostSolved 0.00012293931299276964 0.009331960165415543"]}
+{"step": 11834, "utc": "2026-12-18T19:06:20.660Z", "event": "operation", "text": "Set up independent-point screening of the fitted multipliers."}
+{"step": 11835, "utc": "2026-12-18T19:06:25.512Z", "event": "operation", "text": "Screen 8/22."}
+{"step": 11836, "utc": "2026-12-18T19:06:31.068Z", "event": "operation", "text": "Negative eigenvalue at m=1025 despite positive sampled margins."}
+{"step": 11836, "utc": "2026-12-18T19:06:31.147Z", "event": "result", "text": ["floor 4 -0.029671077952124304 (1025, 146)"]}
+{"step": 11837, "utc": "2026-12-18T19:06:44.147Z", "event": "operation", "text": "Add weighted second differences on a nine-node cosine grid in the square root of 500/m. Use quadratic free entries in reciprocal dimension."}
+{"step": 11838, "utc": "2026-12-18T19:06:49.241Z", "event": "operation", "text": "Fit the first array."}
+{"step": 11838, "utc": "2026-12-18T19:07:01.807Z", "event": "result", "text": ["500 242.24 540 224.03 686 176.13 1046 116.03 2000 62.24 5248 27.82 23314 16.46 345165 15.62 0 15.61 "]}
+{"step": 11839, "utc": "2026-12-18T19:07:10.492Z", "event": "operation", "text": "Plan two sign checks by diagonal congruence for uniform and mixed parity."}
+{"step": 11839, "utc": "2026-12-18T19:07:14.977Z", "event": "result", "text": ["500 500 2 AlmostSolved 9.889588658264608e-07 0.07245957745395663"]}
+{"step": 11840, "utc": "2026-12-18T19:07:25.428Z", "event": "operation", "text": "Restore the omitted screening function and reuse the fitted entries."}
+{"step": 11841, "utc": "2026-12-18T19:07:30.586Z", "event": "operation", "text": "Test the revised first fit at 42 points."}
+{"step": 11841, "utc": "2026-12-18T19:07:37.300Z", "event": "result", "text": ["floor 4 9.886879750697835e-07 (0, np.int64(28))"]}
+{"step": 11842, "utc": "2026-12-18T19:07:48.791Z", "event": "operation", "text": "Use m=5t^2 for opposite parity blocks, preserving the endpoint t=10. Set up exact rational elimination."}
+{"step": 11843, "utc": "2026-12-18T19:07:53.408Z", "event": "operation", "text": "Solve the first identity, clear denominators and expand each congruence at its endpoint."}
+{"step": 11843, "utc": "2026-12-18T19:08:13.082Z", "event": "result", "text": ["floor 4 9.886879750697835e-07 (0, np.int64(28))"]}
+{"step": 11844, "utc": "2026-12-18T19:08:23.694Z", "event": "operation", "text": "Check 19550 coefficient matrices at 8/22."}
+{"step": 11844, "utc": "2026-12-18T19:08:23.745Z", "event": "result", "text": ["degree 182 205 1", "expanded 24.88509464263916", "test 4 239 100 (19550, [])"]}
+{"step": 11845, "utc": "2026-12-18T19:08:28.493Z", "event": "operation", "text": "Solve, screen and check the other three arrays sequentially."}
+{"step": 11846, "utc": "2026-12-18T19:08:46.224Z", "event": "operation", "text": "Review the previous row builders and the fourth comparison."}
+{"step": 11846, "utc": "2026-12-18T19:08:56.429Z", "event": "result", "text": ["500 93.46 540 87.0 686 69.74 1046 47.78 2000 28.73 5248 18.55 23314 16.28 345165 16.15 0 16.14 "]}
+{"step": 11846, "utc": "2026-12-18T19:09:07.359Z", "event": "result", "text": ["500 500 2 AlmostSolved 5.444829095189178e-05 0.21201672488074896", "floor 5 5.445056504627166e-05 (500, np.int64(36))"]}
+{"step": 11847, "utc": "2026-12-18T19:09:19.448Z", "event": "operation", "text": "Add an opt-in joint comparison to both row builders."}
+{"step": 11848, "utc": "2026-12-18T19:09:37.332Z", "event": "operation", "text": "Check the second identity and its 21732 signs."}
+{"step": 11848, "utc": "2026-12-18T19:09:42.346Z", "event": "result", "text": ["degree 185 206 1", "expanded 27.07792592048645", "test 5 251 110 (21732, [])", "500 100.63 540 92.29 686 71.64 1046 48.2 2000 29.84 5248 20.77 23314 18.83 345165 18.71 0 18.71 "]}
+{"step": 11849, "utc": "2026-12-18T19:09:57.414Z", "event": "operation", "text": "Assemble symbolic cancellation and sign tests for the larger arrays."}
+{"step": 11850, "utc": "2026-12-18T19:10:30.235Z", "event": "operation", "text": "Set up the independent transfer checks with binomial expansion and reversed pivots."}
+{"step": 11850, "utc": "2026-12-18T19:10:45.096Z", "event": "result", "text": ["500 500 2 AlmostSolved 8.97723871894706e-05 0.10412393649482497", "floor 6 8.977116409293015e-05 (500, np.int64(30))"]}
+{"step": 11851, "utc": "2026-12-18T19:10:52.978Z", "event": "operation", "text": "Reuse binomial coefficients in the independent expansion."}
+{"step": 11852, "utc": "2026-12-18T19:10:59.615Z", "event": "operation", "text": "Add an endpoint rejection before the full formal check."}
+{"step": 11853, "utc": "2026-12-18T19:11:04.724Z", "event": "operation", "text": "Confirm the third identity and 27328 coefficient tests."}
+{"step": 11853, "utc": "2026-12-18T19:11:09.740Z", "event": "result", "text": ["degree 222 241 1", "expanded 52.548917055130005", "test 6 259 116 (27328, [])", "500 53.19 540 47.23 686 34.2 1046 23.44 2000 18.71 5248 17.47 23314 17.27 345165 17.25 0 17.25 "]}
+{"step": 11854, "utc": "2026-12-18T19:11:38.896Z", "event": "operation", "text": "Add paired controls and two corruption classes: an invisible endpoint error and a sign change with cancellation preserved."}
+{"step": 11854, "utc": "2026-12-18T19:11:49.205Z", "event": "result", "text": ["500 500 2 AlmostSolved 0.0001752571872487024 0.009331960165415543", "floor 7 0.00017526466422295307 (500, np.int64(36))"]}
+{"step": 11855, "utc": "2026-12-18T19:11:54.726Z", "event": "operation", "text": "Set up compressed data and the public verification sequence."}
+{"step": 11856, "utc": "2026-12-18T19:12:09.652Z", "event": "operation", "text": "Inspect modifications to both row generators."}
+{"step": 11857, "utc": "2026-12-18T19:12:23.434Z", "event": "operation", "text": "Correct a name clash between the joint switch and a Gram constructor before verification."}
+{"step": 11858, "utc": "2026-12-18T19:12:32.319Z", "event": "operation", "text": "Require equality with the earlier lists when the additional block is removed."}
+{"step": 11859, "utc": "2026-12-18T19:12:37.183Z", "event": "operation", "text": "Check 28927 coefficient matrices at the final cut."}
+{"step": 11859, "utc": "2026-12-18T19:12:37.240Z", "event": "result", "text": ["degree 224 241 1", "expanded 56.12124037742615", "test 7 267 122 (28927, [])"]}
+{"step": 11860, "utc": "2026-12-18T19:12:42.274Z", "event": "operation", "text": "Package all four arrays and run raw, transfer and control programs on the final compressed data."}
+{"step": 11861, "utc": "2026-12-18T19:13:00.152Z", "event": "operation", "text": "Recheck proposal, primary papers and current publication form."}
+{"step": 11862, "utc": "2026-12-18T19:13:05.991Z", "event": "operation", "text": "Compare degree bounds and all 97537 positivity tests."}
+{"step": 11862, "utc": "2026-12-18T19:13:11.008Z", "event": "result", "text": ["4 (239, 100, 90, 47, 19550, 5) degree 205 cleared degree bound 263", "5 (251, 110, 95, 47, 21732, 5) degree 206 cleared degree bound 267", "6 (259, 116, 97, 47, 27328, 5) degree 241 cleared degree bound 299", "7 (267, 122, 99, 47, 28927, 5) degree 241 cleared degree bound 296"]}
+{"step": 11863, "utc": "2026-12-18T19:13:24.113Z", "event": "operation", "text": "Draft the theorem and dimension split."}
+{"step": 11864, "utc": "2026-12-18T19:13:41.531Z", "event": "operation", "text": "Write the joint maximum argument."}
+{"step": 11865, "utc": "2026-12-18T19:13:55.907Z", "event": "operation", "text": "Check both directions, including the permutation at 7/8."}
+{"step": 11865, "utc": "2026-12-18T19:14:00.932Z", "event": "result", "text": ["4 19550 5 40050"]}
+{"step": 11866, "utc": "2026-12-18T19:14:12.695Z", "event": "operation", "text": "State the spectral tests and the order restrictions."}
+{"step": 11867, "utc": "2026-12-18T19:14:24.630Z", "event": "operation", "text": "Specify the inserted block and the order of all terms."}
+{"step": 11867, "utc": "2026-12-18T19:14:29.711Z", "event": "result", "text": ["4 19550 5 40050", "6 (259, 116, 97, 47, 27328, 5) degree 241 cleared degree bound 299", "7 (267, 122, 99, 47, 28927, 5) degree 241 cleared degree bound 296"]}
+{"step": 11868, "utc": "2026-12-18T19:14:37.348Z", "event": "operation", "text": "Assemble coefficient counts."}
+{"step": 11869, "utc": "2026-12-18T19:14:52.711Z", "event": "operation", "text": "State the diagonal congruences and the argument treating all ties."}
+{"step": 11870, "utc": "2026-12-18T19:14:58.416Z", "event": "operation", "text": "Check the first two transfer counts."}
+{"step": 11870, "utc": "2026-12-18T19:14:58.595Z", "event": "result", "text": ["4 19550 5 40050", "5 21732 5 42275"]}
+{"step": 11871, "utc": "2026-12-18T19:15:13.619Z", "event": "operation", "text": "Prepare verification instructions and discovery notes."}
+{"step": 11872, "utc": "2026-12-18T19:15:20.151Z", "event": "operation", "text": "Review the sources and assemble the proof."}
+{"step": 11872, "utc": "2026-12-18T19:15:26.021Z", "event": "result", "text": ["4 19550 5 40050", "5 21732 5 42275"]}
+{"step": 11873, "utc": "2026-12-18T19:15:31.875Z", "event": "operation", "text": "Check the recorded model and effort."}
+{"step": 11874, "utc": "2026-12-18T19:15:54.334Z", "event": "operation", "text": "Confirm 43165 checks for 12/18."}
+{"step": 11874, "utc": "2026-12-18T19:15:54.392Z", "event": "result", "text": ["4 19550 5 40050", "5 21732 5 42275", "6 27328 5 43165"]}
+{"step": 11874, "utc": "2026-12-18T19:16:28.454Z", "event": "result", "text": ["4 19550 5 40050", "5 21732 5 42275", "6 27328 5 43165"]}
+{"step": 11875, "utc": "2026-12-18T19:16:42.456Z", "event": "operation", "text": "Check the results of the 445-point replay for all four cuts and begin confirming corruption controls."}
+{"step": 11875, "utc": "2026-12-18T19:16:47.474Z", "event": "result", "text": ["4 19550 5 40050", "5 21732 5 42275", "6 27328 5 43165", "7 28927 5 44055"]}
+{"step": 11876, "utc": "2026-12-18T19:17:42.101Z", "event": "operation", "text": "Confirm the last group of rejections. All 152 corrupted cases rejected."}
+{"step": 11877, "utc": "2026-12-18T19:17:48.313Z", "event": "operation", "text": "Typeset the proof, check replies and recheck other issue states."}
+{"step": 11878, "utc": "2026-12-18T19:17:55.097Z", "event": "operation", "text": "Inspect the published layout at four pages."}
+{"step": 11879, "utc": "2026-12-18T19:18:00.831Z", "event": "operation", "text": "Review all four pages including the proof order, data and endpoints."}

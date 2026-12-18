@@ -9,7 +9,7 @@ from pathlib import Path
 from verifymiddle66 import K, P, R, m, C, Row, one, positive
 
 
-def system(r,ordinary=False):
+def system(r,ordinary=False,*,joint=False):
     k=15-r
     N=2*m
     j=(r,k,m-15)
@@ -181,7 +181,8 @@ def system(r,ordinary=False):
         sub(lambda i,l:(gram(i,l)-Z(a,i,l))*(q+1)-D(a,i,l))
 
         for u in (s,t):
-            if u==0 or (u==1 and (a==2 or r==7)):
+            # The reverse move needs a maximum over cuts unless it just swaps them.
+            if u==0 or (u==1 and (a==2 or r==7 or joint)):
                 ratio=K(j[u]*(m-j[u]+1),(q+1)*(m-q))
                 sub(lambda i,l:D(a,i,l)*ratio-L3(i,l,u+1))
 

@@ -1720,3 +1720,26 @@ cap [64, 1392] rejections 34
 cap [64, 1392] rejections 34
 7 trial 2670
 cap [64, 1392] rejections 34
+
+30 fermions, m>=500 (joint half-line)
+python3 -B verifytail30.py
+4 (239, 100, 90, 47, 19550, 5) degree 205 cleared degree bound 263
+5 (251, 110, 95, 47, 21732, 5) degree 206 cleared degree bound 267
+6 (259, 116, 97, 47, 27328, 5) degree 241 cleared degree bound 299
+7 (267, 122, 99, 47, 28927, 5) degree 241 cleared degree bound 296
+polynomials, blocks, zero coordinates, scalar tests, sign matrices, mixed parity [1016, 448, 381, 188, 97537, 20]
+python3 -B replaytail30.py
+4 19550 5 40050
+5 21732 5 42275
+6 27328 5 43165
+7 28927 5 44055
+445 nodes per cut; coefficient matrices, mixed parity, transfer checks 97537 20 169545
+python3 -B checktail30.py
+4 trial 2390
+cap [64, 1392] rejections 38
+5 trial 2510
+cap [64, 1392] rejections 38
+6 trial 2590
+cap [64, 1392] rejections 38
+7 trial 2670
+cap [64, 1392] rejections 38

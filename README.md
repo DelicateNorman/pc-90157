@@ -2,7 +2,29 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Every even cut of 30 fermions in 104 to 1000 orbitals
+## Every even cut of 30 fermions from 104 orbitals onward
+
+[Proof](tail30.pdf) · [source](tail30.md) · [integer polynomials](tail30.json.gz) · [symbolic verification](verifytail30.py) · [transfer replay](replaytail30.py) · [controls](checktail30.py)
+
+For arbitrary complex unit states of 30 fermions in $2m$ orbitals and $1\le r<15$, the maximum top eigenvalue at trace $\binom{30}{2r}$ is
+
+$$
+ \binom{15}r\binom{m-15+r}r\bigg/\binom mr
+$$
+
+for every $m\ge52$ and also $16\le m\le27$. Only normalized pairing powers attain it up to unitary change of orbitals and phase. Use [thirty](thirty.pdf) and [window30](window30.pdf) through $m=500$. The new proof works on $m\ge500$ with no upper cutoff. Instead of proving the four cuts in order, it chooses a largest ratio to pairing at each dimension. This allows comparisons in both directions between the two short slots.
+
+This leaves 24 half-dimensions, $28\le m\le51$, for an all-cut theorem at 30. The arbitrary particle-number problem remains open. Run with Python 3.10+, python-flint and preferably gmpy2, keeping the data compressed and the previous window30 programs for imports:
+
+~~~sh
+python3 -B verifytail30.py
+python3 -B replaytail30.py
+python3 -B checktail30.py
+~~~
+
+Expect 1,016 polynomial multipliers, 381 formal cancellations and 97,537 positive coefficient matrices, including five blocks with mixed degree parity per cut. There are 169,545 separate coordinate checks at 445 test points per cut and 152 deliberate corruptions.
+
+## Earlier interval for 30 fermions: all even cuts in 104 to 1000 orbitals
 
 [Proof](window30.pdf) · [source](window30.md) · [integer polynomials](window30.json.gz) · [symbolic verification](verifywindow30.py) · [transfer replay](replaywindow30.py) · [controls](checkwindow30.py)
 
@@ -12,7 +34,7 @@ $$
  \binom{15}r\binom{m-15+r}r\bigg/\binom mr .
 $$
 
-The only maximizing states are normalized pairing powers up to phase and unitary change of basis. Use the [previous proof](thirty.pdf) through $m=120$. The four new polynomial identities cover $m=121,\ldots,500$ and use the 28-fermion theorem below. For 30 particles there is also an earlier exact interval $16\le m\le27$, with the ratio to pairing strictly below 1.03 in every allowed dimension. The remaining gaps for the assertion at **all** cuts of 30 are $28\le m\le51$ and $m>500$.
+The only maximizing states are normalized pairing powers up to phase and unitary change of basis. Use the [previous proof](thirty.pdf) through $m=120$. The four polynomial identities cover $m=121,\ldots,500$ and use the 28-fermion theorem below.
 
 Run from the repository root with Python 3.10 or later, python-flint and preferably gmpy2. Keep the data compressed.
 

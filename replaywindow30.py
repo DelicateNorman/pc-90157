@@ -34,7 +34,7 @@ def test_signs(d,vec):
 
 
 
-def blocks(cut,m,ordinary=False):
+def blocks(cut,m,ordinary=False,*,joint=False):
     k=15-cut
     edge=R(49,10)
     caps=[R(j*(m-j+1),m) for j in (m-cut,m-k,15,cut,k,m-15)]
@@ -114,7 +114,10 @@ def blocks(cut,m,ordinary=False):
         parts[i]-=h//2
         parts[j]+=h//2
         x,y,z=sorted(parts)
-        assert x+y<=14 or (x,y)==(cut-1,k+1) or (x,y)==(7,8) and cut==7
+        if joint:
+            assert x+y<=14 or x+y==15 and 4<=x<=7 or x<=3
+        else:
+            assert x+y<=14 or (x,y)==(cut-1,k+1) or (x,y)==(7,8) and cut==7
         return phi(*parts)/f
 
     for i in range(3):yield 0,[sum(T(i,z,1) for z in range(3))-unit*b[i]]
@@ -203,18 +206,18 @@ def blocks(cut,m,ordinary=False):
     J,K=[B[i]-B[0]*(g[i]/g[0]) for i in (1,2)]
     for a in range(3):
         i,j=sorted(set(range(3))-{a})
-        def joint(x,y,z,w):
+        def joint_gram(x,y,z,w):
             v=R(C(c[i],2)*x+C(c[j],2)*y,C(m-c[a],2))
             t=J*z+K*w-e*v-B[0]*((x*g[i]+y*g[j]-g[a]*v)/(caps[a]*g[0]))
             q=C(b[i],2)*x+C(b[j],2)*y
             norm=upper(i,j,2,x,y)-gap*R(q*q,C(n-b[a],2))
             return norm*R(1,f)+times(t,u[i]*x+u[j]*y)*2+sandwich(t,d[a])
-        yield quad(4,joint)
+        yield quad(4,joint_gram)
         yield quad(2,lambda x,y:sandwich(J*x+K*y,u[a]))
         ops=[e*caps[a]-d[a],e*caps[a+3]-u[a],
              H[a]*(m+1-c[a])-u[a],(e-H[a])*(c[a]+1)-d[a]]
         for v in (i,j):
-            if v<2 and (a!=0 or cut==7):ops.append(d[a]*move(v,a,2)-u[v])
+            if v<2 and (a!=0 or cut==7 or joint):ops.append(d[a]*move(v,a,2)-u[v])
         for op in ops:yield quad(3,lambda x,y,z:sandwich(B[0]*x+B[1]*y+B[2]*z,op))
 
     p=R(210,m*(m-1))
