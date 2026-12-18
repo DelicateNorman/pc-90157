@@ -1790,3 +1790,17 @@ gap and missing-interval rejections 204
 Cauchy boundary and complement checks 651
 paired rows, determinant checks, cap differences, total corruptions 27992 952 374 616
 tangent signs and all common levels checked
+
+30 fermions, m=36,42,43
+python3 -B verifyjoint30.py
+records 35 multipliers, signs, cancellations, null, tangent, sector tests [29021, 13339, 3832, 164, 1247, 49402]
+minimum margins, floors times 10^6: [143, 1055]
+python3 -B replayjoint30.py
+35 transfer records; multipliers, signs, coordinates, null and tangent leaves [29021, 13339, 3832, 164, 1247]
+minimum margins, floors times 10^6: [143, 1055]
+python3 -B checkjoint30.py
+gap and missing-interval rejections 210
+Cauchy boundary and complement checks 363
+occupation supports and paired examples 2052
+paired rows, determinant checks, cap differences, total corruptions 28995 980 385 724
+tangent signs and all common levels checked

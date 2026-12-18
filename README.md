@@ -2,25 +2,31 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Every even cut for 30 fermions in 32 to 70 and at least 88 orbitals
+## Every even cut for 30 fermions in 32 to 72 and at least 84 orbitals
 
-[Proof](prefix30.pdf) · [source](prefix30.md) · [data](prefix30.jsonl.gz) · [raw check](verifyprefix30.py) · [transfer check](replayprefix30.py) · [controls](checkprefix30.py)
+[Proof](joint30.pdf) · [source](joint30.md) · [data](joint30.jsonl.gz) · [raw check](verifyjoint30.py) · [transfer check](replayjoint30.py) · [controls](checkjoint30.py)
 
-The five new dimensions are 70, 88, 90, 92 and 94. For any $1\le r<15<m$, with $m\le35$ or $m\ge44$, the maximum largest eigenvalue of the $2r$-particle reduction of a pure 30-fermion state on $2m$ orbitals at trace $\binom{30}{2r}$ is
+The three new dimensions are 72, 84 and 86. For any $1\le r<15<m$, with $m\le36$ or $m\ge42$, the maximum largest eigenvalue of the $2r$-particle reduction of a pure 30-fermion state on $2m$ orbitals at trace $\binom{30}{2r}$ is
 
 $$
  \binom{15}r\binom{m-15+r}r\bigg/\binom mr .
 $$
 
-Equality requires and is attained by a normalized pairing power up to phase and unitary change of orbitals. For an all-cut theorem at 30 fermions the remaining gap is $36\le m\le43$. Through 28 fermions the result holds in every allowed even dimension.
+Equality requires and is attained by a normalized pairing power up to phase and unitary change of orbitals. For an all-cut theorem at 30 fermions the remaining gap is $37\le m\le41$. Through 28 fermions the result holds in every allowed even dimension.
 
 Use Python 3.10 or later with assertions enabled. Keep the earlier programs in this directory and the proof data compressed. Optional gmpy2 speeds up the transfer calculation.
 
 ~~~sh
-python3 -B verifyprefix30.py
-python3 -B replayprefix30.py
-python3 -B checkprefix30.py
+python3 -B verifyjoint30.py
+python3 -B replayjoint30.py
+python3 -B checkjoint30.py
 ~~~
+
+The proof controls a leading pair direction using the mean occupation of the two orbitals at each position. The same centered diagonal then enters all partial sums. Two exact calculations give 3,832 cancellations and 13,339 sign tests. The controls include 2,052 occupation and pairing tests and 724 rejections.
+
+## Previous result: 70, 88, 90, 92 and 94 orbitals
+
+[Proof](prefix30.pdf) · [source](prefix30.md) · [data](prefix30.jsonl.gz) · [raw check](verifyprefix30.py) · [transfer check](replayprefix30.py) · [controls](checkprefix30.py)
 
 The proof uses partial sums of ordered pair weights down to one pair, with an occupation bound on each of the omitted spaces. Two calculations give 3,710 cancellations and 12,883 sign checks. The first enumerates outside particle counts, and the second works from active particle counts and primitive degrees.
 
