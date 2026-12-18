@@ -1,8 +1,28 @@
-# Yang pairing: all even cuts through 24 fermions and results at higher orders
+# Yang pairing: all even cuts through 26 fermions and results at higher orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Twenty-six fermions: exact through 3000 orbitals, uniform error below 0.05%
+## All even cuts of 26 fermions in every allowed even dimension
+
+[Proof](ray67.pdf) · [source](ray67.md) · [integer polynomials](ray67.json.gz) · [symbolic verification](verifyray67.py) · [transfer replay](replayray67.py) · [controls](checkray67.py)
+
+Let $1\le r<13<m$. For arbitrary complex unit states of 26 fermions in $2m$ orbitals, the exact maximum of the top eigenvalue at trace $\binom{26}{2r}$ is
+
+$$
+ \binom{13}r\binom{m-13+r}r\bigg/\binom mr .
+$$
+
+Only normalized pairing powers attain it, up to phase and unitary change of basis. The new result closes the split into 12 and 14 for $m\ge1500$ and supersedes the global 0.05% estimate. Use [walk26](walk26.pdf) through $m=1500$ and [ten26](ten26.pdf) at every other even split. The full conjecture in arbitrary particle number remains open.
+
+The verification uses 236 polynomial multipliers in 93 scalar or matrix blocks after the five equations. The symbolic program checks all 91 cancellations, 43 strict scalar tests and 13,003 positive coefficient matrices. The second program replays the identity in transfer coordinates at 300 points and checks all signs by reverse elimination. The third includes paired controls, 110-digit comparisons and 60 deliberate corruptions. Run these commands in the repository root with python-flint installed, keeping the data compressed. Optional gmpy2 accelerates the replay.
+
+~~~sh
+python3 -B verifyray67.py
+python3 -B replayray67.py
+python3 -B checkray67.py
+~~~
+
+## Earlier result for 26 fermions: exact through 3000 orbitals, uniform error below 0.05%
 
 [Proof](walk26.pdf) · [source](walk26.md) · [certificates](walk26.jsonl.gz) · [raw check](verifywalk26.py) · [transfer check](replaywalk26.py) · [controls](checkwalk26.py) · [dimension bounds](projectwalk26.py)
 
@@ -13,7 +33,7 @@ $$
  \quad\text{and}\quad (2001/2000)f_{m,r}
 $$
 
-with strict upper inequality. For $m\le1500$ it is exactly $f_{m,r}$, attained only by pairing powers up to unitary change of basis and phase. Above that range the only unsettled split here is 12/14. This replaces the former through-1000 and 1% bounds.
+with strict upper inequality. For $m\le1500$ it is exactly $f_{m,r}$, attained only by pairing powers up to unitary change of basis and phase. The new polynomial argument above gives sharpness and rigidity also beyond this range.
 
 The new matrices project orders 8 through 12 on the two short slots. The 1000 consecutive records and 34 auxiliary records are checked twice. Between auxiliary points use inclusion from one direction and deletion from the other. Run these in the repository root with Python 3.10 or later, assertions on, keeping the data compressed. Optional gmpy2 speeds the exact arithmetic. The checkers do not run a numerical optimizer.
 

@@ -1654,3 +1654,13 @@ passed 244816 leaves, depth 22
 20478 rejections; 5236 paired entries
 34 bridges; 247000 orbital steps; largest square at 36533 125000
 peak of pointwise envelope 58507 1.0004820224172308 limit 1.0004361075406472
+
+All even cuts of 26 in every even dimension
+43 strict scalar tests
+236 polynomials; 93 blocks; 91 identities; 13003 positive coefficient matrices
+13003 reversed coefficients
+27300 transfer coordinates
+32 decimal checks; 576 spectral counts
+1180 paired entries; ordinary caps False
+60 corruptions rejected
+1180 paired entries; ordinary caps True
