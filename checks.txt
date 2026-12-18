@@ -1743,3 +1743,13 @@ cap [64, 1392] rejections 38
 cap [64, 1392] rejections 38
 7 trial 2670
 cap [64, 1392] rejections 38
+
+30 fermions, m=28..30 or 48..51
+python3 -B verifyedges30.py
+records 25 multipliers, signs, cancellations, boxes, sector tests [20298, 9304, 2675, 2641, 1317]
+minimum margins, floors times 10^6: [1511, 180096]
+python3 -B replayedges30.py
+25 transfer records; multipliers, signs, coordinates, phase boxes [20298, 9304, 2675, 2441]
+minimum margins, floors times 10^6: [1535, 180096]
+python3 -B checkedges30.py
+paired entries, determinant checks, cap differences, corruptions 20298 700 275 256

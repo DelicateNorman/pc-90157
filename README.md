@@ -2,7 +2,29 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Every even cut of 30 fermions from 104 orbitals onward
+## All even cuts of 30 fermions except for 17 remaining dimensions
+
+[Proof](edges30.pdf) · [source](edges30.md) · [data](edges30.jsonl.gz) · [raw check](verifyedges30.py) · [transfer check](replayedges30.py) · [controls](checkedges30.py)
+
+Let $1\le r<15<m$. For arbitrary complex unit states of 30 fermions in $2m$ orbitals, at trace $\binom{30}{2r}$ the maximum largest eigenvalue is exactly
+
+$$
+ \binom{15}r\binom{m-15+r}r\bigg/\binom mr
+$$
+
+for every $m\le30$ or $m\ge48$. Equality requires a normalized pairing power up to phase and unitary change of orbitals. The seven new half-dimensions are 28, 29, 30, 48, 49, 50 and 51. For the first three the proof uses a new bound on the mean two-particle spectrum at a nonpaired maximum. For the other dimensions in the theorem use [thirty](thirty.pdf) and [tail30](tail30.pdf). The remaining gap for an all-cut theorem at 30 is $31\le m\le47$.
+
+Keep the data compressed. Run in this directory with Python 3.10 or later, optionally with gmpy2.
+
+~~~sh
+python3 -B verifyedges30.py
+python3 -B replayedges30.py
+python3 -B checkedges30.py
+~~~
+
+The two coordinates give 20,298 multipliers, 9,304 sign checks and 2,675 cancellations. The first calculation checks 2,641 terminal boxes; the second uses 2,441. Controls include 256 rejections.
+
+## Earlier result for 30 fermions from 104 orbitals onward
 
 [Proof](tail30.pdf) · [source](tail30.md) · [integer polynomials](tail30.json.gz) · [symbolic verification](verifytail30.py) · [transfer replay](replaytail30.py) · [controls](checktail30.py)
 
@@ -14,7 +36,7 @@ $$
 
 for every $m\ge52$ and also $16\le m\le27$. Only normalized pairing powers attain it up to unitary change of orbitals and phase. Use [thirty](thirty.pdf) and [window30](window30.pdf) through $m=500$. The new proof works on $m\ge500$ with no upper cutoff. Instead of proving the four cuts in order, it chooses a largest ratio to pairing at each dimension. This allows comparisons in both directions between the two short slots.
 
-This leaves 24 half-dimensions, $28\le m\le51$, for an all-cut theorem at 30. The arbitrary particle-number problem remains open. Run with Python 3.10+, python-flint and preferably gmpy2, keeping the data compressed and the previous window30 programs for imports:
+The arbitrary particle-number problem remains open. Run with Python 3.10+, python-flint and preferably gmpy2, keeping the data compressed and the previous window30 programs for imports:
 
 ~~~sh
 python3 -B verifytail30.py
