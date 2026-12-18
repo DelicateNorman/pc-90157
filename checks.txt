@@ -607,3 +607,126 @@ degrees 4 5 mixed trace 39794 all transfers; divided contraction and nonprimitiv
 degrees 6 7 mixed trace 67013 all transfers; divided contraction and nonprimitive control passed
 
 Result, trace, mixed trace coefficients, eight recursions, eight square checks, twelve intervals, 22 column lists and 88 code assignments match the PDF. Both coefficient minima verified. No circular or out-of-band columns.
+
+caps [Fraction(67, 9), Fraction(1597, 210), Fraction(27137, 3570), Fraction(620297, 81972), Fraction(119, 16)]
+last six [Fraction(48241997, 100000000), Fraction(11805739, 25000000), Fraction(18759377, 50000000), Fraction(27386997, 100000000), Fraction(23830899, 100000000), Fraction(2804521, 50000000)] sum of squares 15426616738012541/2000000000000000 7.7133083690062705
+
+component (138*x**2 + 50*x)/(639*x**2 - 150*x + 75)
+4 119/16 [(2/3, (2, 0)), (1/3, (4, 0))]
+3 620297/81972 [(233/1242, (1, 0)), (595/828, (2, Fraction(92, 595))), (233/2484, (4, 0))]
+2 27137/3570 [(11/210, (0, Fraction(46, 105))), (59/105, (1, 0)), (27/70, (2, Fraction(8, 35)))]
+1 1597/210 [(1/6, (0, Fraction(2, 3))), (1/6, (0, 0)), (2/3, (1, 0))]
+0 67/9 only the mass and overlap constraints
+direct sum 7.7133083631609222586
+
+trial 1181716172/202275 trace 32247603683100
+mixed equality indices [4, 6, 10, 12, 15, 17, 22, 24]
+directions 2 10110 9112 8351 7640 6933 6209 5458 5396
+directions 2 10130 9134 8375 7667 6963 6244 5497 5399
+directions 2 10160 9159 8394 7683 6976 6253 5505 5408
+directions 2 10210 9200 8428 7710 6998 6271 5520 5422
+directions 2 10280 9256 8470 7741 7019 6285 5527 5443
+directions 2 10330 9303 8516 7786 7065 6333 5579 5454
+directions 2 10380 9354 8568 7840 7124 6399 5652 5464
+directions 2 10430 9392 8594 7857 7132 6398 5644 5480
+directions 2 10470 9415 8599 7845 7103 6353 5583 5498
+directions 3 12300 10658 9552 8622 7775 6967 6176 5687
+
+1179 systems; minimum coefficient x 10^9 39
+minimum constant x 1000 0
+14148 altered coefficients rejected
+
+7 6000 193
+8 6100 193
+9 6200 197
+10 6300 201
+11 6400 208
+
+12 6500 281
+13 6610 280
+14 6730 299
+15 6840 263
+16 6940 287
+17 7020 295
+18 7120 280
+19 7165 285
+20 7210 299
+21 7250 290
+22 7290 289
+23 7325 289
+24 7360 292
+25 7390 295
+26 7420 259
+27 7445 257
+28 7470 252
+29 7492 262
+30 7515 242
+31 7535 244
+32 7555 250
+33 7572 251
+34 7590 244
+35 7605 242
+36 7620 208
+37 7632 213
+38 7645 200
+39 7655 198
+40 7666 251
+41 7684 245
+42 7700 242
+total terminal boxes 9076
+
+interpolation, convexity, monotone square loss checked
+mixed coefficients recovered Matrix([[17691587380600/15692134189, -235915024345/15692134189, -27816459160/172613476079, -8637230/517840428237, -1546010810/517840428237, -10161815667/345226952158, -343863543265/94152805134, 318374688768/15692134189]])
+ten direct product recursions agree
+
+1179 independent systems agree; 14148/14148 coefficients
+
+7 365
+8 371
+9 385
+
+10 393
+11 409
+12 415
+13 445
+14 467
+15 513
+16 571
+17 569
+18 467
+19 481
+20 489
+21 493
+22 499
+23 513
+24 519
+25 523
+26 529
+27 531
+28 431
+29 429
+30 423
+31 421
+32 443
+33 439
+34 401
+35 385
+36 363
+37 359
+38 369
+39 369
+40 433
+41 405
+42 377
+independent terminal boxes 15994
+
+12 paired F, S 1181716172/202275 28369092584/67425 spectrum 25/3 11/105
+6 gamma 1345/2401 variances 2/9 1016/3087 removal 32/2401 192/117649 creation 736/2401 11904/117649
+6th split identities pass 6
+8 gamma 515/1331 variances 2/9 29576/131769 removal 1120/14641 37056/1771561 creation 7104/14641 719232/1771561
+degree 0 square 12
+degree 2 square 540/11
+degree 4 square 150/7
+degree 6 square 33/7
+
+PDF result, trace, 5 subset bounds, rounded increments, mixed bound, 10 direction tests, coefficient and box counts matched. 43 rows cover the range, positive joint weights start at row 7.

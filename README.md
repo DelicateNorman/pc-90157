@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 66
+# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -44,8 +44,13 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(9,9,9)$ | 54 | $661232/1311$ | [Balanced 54](balanced54.pdf) · [source](balanced54.md) |
 | $(10,10,10)$ | 60 | $238704752/210105$ | [Balanced 60](balanced60.pdf) · [source](balanced60.md) |
 | $(11,11,11)$ | 66 | $265830292/103385$ | [Balanced 66](balanced66.pdf) · [source](balanced66.md) |
+| $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Balanced cuts through 72 orbitals
+
+[Proof](balanced72.pdf) · [source](balanced72.md) · [required certificate data](balanced72.json). For 24 of 48 fermions in 72 orbitals at trace $32247603683100$, the sharp top eigenvalue is $1181716172/202275$. The maximizing states are precisely the normalized 24th powers of the equal pairing form up to unitary transformations and phase. Tests on subsets of a paired basis and joint projections at the square and cube of a leading direction exclude a nonpaired maximum.
 
 ## Balanced cuts through 66 orbitals
 
@@ -202,7 +207,19 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced case in 66 orbitals**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced case in 72 orbitals** the required data are in balanced72.json:
+
+    python3 -B verifycap72.py
+    python3 -B verifybalanced72.py
+    python3 -B boxesbalanced72.py
+    python3 -B checkbalanced72.py
+    python3 -B replaycap72.py
+    python3 -B replaybalanced72.py
+    python3 -B intervals72.py
+
+The first three check the prefix bound, ten direction recursions, the mixed inequality, 1179 rational systems and the joint projection estimate over 9076 rectangles. The coefficient checks reject 14148 mutations. The fourth tests the paired trial and complex identities with unequal weights. The last three give independent checks by vertex enumeration, alternating projectors on strings and fixed-point interval arithmetic (15994 rectangles). Only replaycap72.py and replaybalanced72.py require SymPy 1.14.0; the other five use the standard library and included modules.
+
+For the **balanced case in 66 orbitals**:
 
     python3 -B verifybalanced66.py
     python3 -B replaybalanced66.py
