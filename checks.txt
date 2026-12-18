@@ -1419,3 +1419,11 @@ mixed determinant 2 10 26
 7 198 63 7558 78 48 131
 wide8 384 differences, 342 identities
 24 rank tests; 54 moves; 108 rejections
+
+k 8 m >= 350 15 positive fractions; 169 strict signs
+k 9 m >= 200 15 positive fractions; 169 strict signs
+747 identities in transfer coordinates: [457749, 155442, 61788]
+8 350 21 nonzero determinant differences; upper envelope strictly below one
+9 200 21 nonzero determinant differences; upper envelope strictly below one
+747 cases; 457749 multipliers; 155442 positive minors; 61788 coordinates; caps [0, 0, 2241, 2241]
+747 records; 2839 moves; 8217 decimal tests; minimum 1.00025702466046264409783872757956489242327136922816627839339655503900215E-9 ; 15240 rejections

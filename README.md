@@ -1,6 +1,14 @@
-# Yang pairing: even cuts of twenty fermions, equality results and bounds at arbitrary order
+# Yang pairing: all even cuts through twenty fermions, eight out of 22, 24 and 26, and arbitrary orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Eight-particle cuts of 22, 24 and 26 fermions, all even dimensions
+
+[Six-page proof](band789.pdf) · [source](band789.md) · [certificates](band789.jsonl.gz) · [trace verifier](verifyband789.py) · [transfer replay](replayband789.py) · [controls](checkband789.py) · [rigidity inequalities](uniform789.py) · [independent rigidity checks](checkuniform789.py)
+
+For $n=11,12,13$ and every integer $m>n$, retaining eight particles out of $2n$ in $2m$ orbitals, the sharp top eigenvalue at trace $\binom{2n}8$ is $\binom n4\binom{m-n+4}4/\binom m4$. All maximizers are pairing powers up to a change of basis and phase. This also holds for the transposed cuts. Equivalently we have paired equality at $(4,k,l)$ for all $k\le9$ and all $l\ge1$, including permutations, together with the earlier cases.
+
+The new proof uses 747 finite certificates and a rigidity argument from just one mixed trace list on the two unbounded intervals. One-body uniformity is a consequence of equality, not a hypothesis. For 22 fermions the unresolved family is now $(5,6,m-11)$ beyond earlier results.
 
 ## Every even cut of twenty fermions, all even dimensions
 
@@ -416,6 +424,18 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **eight out of 22, 24 and 26**, use the components referenced in the paper and run:
+
+```sh
+python3 -B verifyband789.py
+python3 -B replayband789.py
+python3 -B checkband789.py
+python3 -B uniform789.py
+python3 -B checkuniform789.py
+```
+
+Keep band789.jsonl.gz compressed. The first three use the standard library with optional gmpy2 acceleration in the second and third. The fourth imports verifystrip67.py and uses python-flint 0.9.0. The last uses SymPy 1.14. Expect 747 cases, 457,749 integer multipliers, 155,442 strict signs and 61,788 zero coefficients. Supplemental checks include 8,217 high precision tests and 15,240 rejections. The two rigidity intervals use 338 strict polynomial signs; the alternate calculation uses 33 determinant differences on each.
 
 For **the exact result on twenty fermions**, use the earlier components in the proof (including the finite range below) and run:
 
