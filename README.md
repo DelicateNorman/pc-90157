@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 36
+# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 48
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -39,8 +39,14 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(4,4,6)$ | 28 | $2100/143$ | [Seven sharp cases](upper28.pdf) |
 | $(5,5,5)$ | 30 | $3024/143$ | [Balanced results](balanced36.pdf) · [source](balanced36.md) |
 | $(6,6,6)$ | 36 | $10164/221$ | [Balanced results](balanced36.pdf) |
+| $(7,7,7)$ | 42 | $163592/1615$ | [Two leading eigenvalues](balanced48.pdf) · [source](balanced48.md) |
+| $(8,8,8)$ | 48 | $1673100/7429$ | [Two leading eigenvalues](balanced48.pdf) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Balanced cuts through 48 orbitals
+
+[Proof](balanced48.pdf) · [source](balanced48.md). The new cases are fourteen of twenty-eight particles in 42 orbitals and sixteen of thirty-two in 48 orbitals. The previous coefficient test fails at $k=7$. The new argument bounds the sum of the leading two eigenvalues of the two-particle reduction of a hypothetical nonpaired diagonal maximizer. It averages repeated removals over a complex two-dimensional span and uses the resulting bound in two endpoint tests for each dimension. These theorems are for the balanced triples, including the equality cases.
 
 ## Balanced cuts through 36 orbitals
 
@@ -181,7 +187,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced cases**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced cases in 42 and 48 orbitals**:
+
+    python3 -B verifybalanced48.py
+    python3 -B replaybalanced48.py
+    python3 -B checkbalanced48.py
+
+The first checks the forward and backward recursions, solves four small rational systems and rejects thirty changes. The second independently reconstructs all coefficients using the two-copy strings, and checks the interpolation and curvature with SymPy 1.14.0. The third tests the crossed contractions, complex sphere averages, eigenvector projections and paired purities. The first and third require only the standard library.
+
+For the **balanced cases through 36 orbitals**:
 
     python3 -B verifybalanced36.py
     python3 -B replaybalanced36.py

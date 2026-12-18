@@ -447,3 +447,34 @@ k=7: no feasible b for this certificate
 6 sparse 6 F, S 2/3 22
 
 Matched both theorem rows, five coefficient rows and strict gaps to the compiled PDF.
+
+7 cap margins 7/10800 522448127/57170926440 recursion 6695 5027 4653 6299 5817
+trial 163592/1615 trace 40116600
+7 0 coefficients 35456 5018 183 1667 19362 110825 251
+7 1 coefficients 6584 5958 230 2176 21915 85320 204
+8 cap margins 1817/67500 1667666413/238884522360 recursion 8024 6105 5631 6523 5765
+trial 1673100/7429 trace 601080390
+8 0 coefficients 22169 4411 284 2457 33590 178749 355 85
+8 1 coefficients 479 5692 17 331 3758 37621 49711 221
+30 altered coefficients rejected
+
+scalar contact, endpoint interpolation and curvature verified
+7 direct T2 contradiction and cap 7/10800
+7 0 agreement 7 constant 271026892711842581433/7643998394490111250
+7 1 agreement 7 constant 6298998778278431035293/956594591920193436250
+8 direct T2 contradiction and cap 1817/67500
+8 0 agreement 8 constant 21118316412959596275591600/952578254066943204236333
+8 1 agreement 8 constant 93405838819046587491497400/194884372822072122278178593
+
+6 2 eigenvector projections and one-pair bound
+9 3 eigenvector projections and one-pair bound
+7 paired F, S 163592/1615 8027019/3230 spectrum 5 1/10
+42 14 orders 3 wrong cross signs rejected 3
+42 13 orders 3 wrong cross signs rejected 3
+8 paired F, S 1673100/7429 6989840/969 spectrum 17/3 7/69
+48 16 orders 3 wrong cross signs rejected 3
+48 15 orders 3 wrong cross signs rejected 3
+16 8 orders 4 wrong cross signs rejected 3
+16 7 orders 3 wrong cross signs rejected 3
+
+All result, cap, recursion and coefficient rows in the PDF matched.
