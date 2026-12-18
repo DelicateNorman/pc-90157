@@ -1,6 +1,14 @@
-# Yang pairing: exact six-particle reductions in every even dimension
+# Yang pairing: all six-particle cuts and central eight-particle cuts
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Eight particles: the central line and 23 quadrants
+
+[Proof](central8.pdf) · [source](central8.md) · [rational functions](wide8.json) · [symbolic calculation](verifywide8.py) · [transfer replay](replaywide8.py) · [finite data](central8.jsonl) · [rational check](verifycentral8.py) · [purity replay](replaycentral8.py) · [controls](checkcentral8.py).
+
+For $4<n<m$ take $k,l$ to be $n-4,m-n$ in either order. The sharp largest eigenvalue at trace $\binom{2n}8$ equals $\binom{k+4}4\binom{l+4}4/\binom m4$ whenever $k=l$, and whenever $k\ge u,l\ge v$ for a column of (2) of the proof. The latter includes $k,l\ge37$. All complex inputs are allowed. This does not settle every eight-particle case.
+
+An identity with eight scalar terms gives the quadrants. The central line uses earlier results through $k=11$, a separate argument for $12\le k\le36$, and the last quadrant for $k\ge37$. The finite argument uses polarization and the six-particle theorem and spectral bound below. No maximizer classification is claimed here.
 
 ## Six-particle reductions in every even dimension
 
@@ -364,6 +372,18 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **the eight-particle central line and quadrants**:
+
+```sh
+python3 -B verifywide8.py
+python3 -B replaywide8.py
+python3 -B verifycentral8.py
+python3 -B replaycentral8.py
+python3 -B checkcentral8.py
+```
+
+The first command uses SymPy 1.14; the rest use the standard library and included code. Expect nine equations over two indeterminates and 23 translations, 14,706 nodes and 78,522 Newton coefficients, 16 altered fractions rejected; 25 central cases, 6,422 multipliers, 3,647 strict signs and 1,175 zero coefficients. Supplementary tests include 4,591 excess counts, 275 high-precision comparisons and 375 rejections. For the earlier six-particle ingredients see the next commands.
 
 For **the six-particle theorem in every even dimension** (Python 3.10+, standard library, leave the data compressed):
 

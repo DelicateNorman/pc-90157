@@ -1335,3 +1335,32 @@ ordered words 7 4 4 wrong crossed signs rejected 3
 
 4 pages. Margins OK.
 64 pairs agree with the manuscript table
+
+Newton coefficients 78522
+
+14706 nodes 132354 weight equations
+altered numerator/denominator controls 16
+
+degrees 24 16 terms 163 108
+degrees 20 16 terms 118 108
+degrees 23 16 terms 146 108
+degrees 20 17 terms 128 119
+degrees 22 16 terms 128 108
+degrees 20 18 terms 137 130
+degrees 21 16 terms 109 108
+degrees 20 19 terms 145 141
+All nine coordinates and all 23 quadrants pass.
+
+25 cases; 6422 multipliers; 3647 positive minors; 1175 coordinates; caps [0, 0, 50, 50]
+
+25 identities in self purities: [6422, 3647, 1175]
+
+23 corners and two sign boundaries
+
+4591 excess counts; 275 decimal tests; 375 rejections
+
+direct self weights and eighth-order removals 57
+direct self weights and eighth-order removals 99
+
+5 pages. Margins OK.
+23 threshold pairs match; diagonal 1..11, 12..36 and 37 onward.
