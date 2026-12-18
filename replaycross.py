@@ -64,14 +64,22 @@ def polynomial(w,raw,ds,slots):
             eta=R(47,100)
             p+=w['lost',b]*((d-eta*t)**2*(3*t-d)+(H-eta)**2*(H-3)*t**3/comb(N,2))
     if ('mean',) in w:
-        assert N==48
+        assert N in (48,50,52)
         d=sum(t-2*h[b]+u[b] for b in ds)/3
-        cap=R(279,50)
+        if N==48:cap,xi=R(279,50),R(5,2)
+        elif N==50:
+            caps={(12,14,24):5710,(12,16,22):5760,(12,18,20):5780,
+                  (14,14,22):5755,(14,16,20):5800,(14,18,18):5810,(16,16,18):5810}
+            cap,xi=R(caps[tuple(ds)],1000),R(51,20)
+        else:
+            caps={(12,14,26):5901,(12,16,24):5952,(12,18,22):5984,(12,20,20):5997,
+                  (14,14,24):5957,(14,16,22):6002,(14,18,20):6020,(16,16,20):6025}
+            cap,xi=R(caps[tuple(ds)],1000),R(13,5)
         p+=(X.T*w['mean',]*X)[0]*(cap*t-d)
         for key,coeff in w.items():
             if key[0]=='tail':
                 eta=R(key[1],1000)
-                p+=coeff*((d-eta*t)**2*(R(5,2)*t-d)+(cap-eta)**2*(cap-R(5,2))*t**3/comb(N,2))
+                p+=coeff*((d-eta*t)**2*(xi*t-d)+(cap-eta)**2*(cap-xi)*t**3/comb(N,2))
     p=Poly(expand(p),*x)
     q,r=p.div(Poly(t,*x))
     assert r.is_zero

@@ -12,7 +12,7 @@ PBOUND={
 }
 
 def boxes(ks,sigma,eta,P):
-    r=[Q(i,24-i) for i in ks]
+    r=[Q(i,sum(ks)-i) for i in ks]
     T=Q(3*sigma,2000-sigma)
     def visit(l,u,n):
         if sum(a*a for a in u)<=P:return 1

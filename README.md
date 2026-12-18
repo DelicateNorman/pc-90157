@@ -1,4 +1,4 @@
-# Yang pairing through 48 orbitals and balanced cuts through 72
+# Yang pairing through 52 orbitals and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -6,6 +6,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 | Half-degrees (in any order) | Orbitals | Sharp value | Proof |
 |---|---|---|---|
+| All $i,j,k>0$, $i+j+k=m\in\{25,26\}$ | 50, 52 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Mean spectrum criterion](cross52.pdf) · [source](cross52.md) · [50 data](cross50.json) · [52 data](cross52.json) |
 | All $i,j,k>0$, $i+j+k=24$ | 48 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{24}{i}$ | [Averaging unequal degrees](cross48.pdf) · [source](cross48.md) · [data](cross48.json) |
 | All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
 | All $i,j,k>0$, $15\le i+j+k=m\le21$ | 30–42 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Rectangular projections](cross42.pdf) · [source](cross42.md) · [data](cross42.json) |
@@ -67,6 +68,12 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(7,7,10)$ | 48 | $252824/1311$ | [Mean creation bound](cross48.pdf) |
 | $(7,8,9)$ | 48 | $92950/437$ | [Mean creation bound](cross48.pdf) |
 | $(8,8,8)$ | 48 | $1673100/7429$ | [Two leading eigenvalues](balanced48.pdf) |
+| $(7,7,11)$ | 50 | $2482272/10925$ | [Repeated position](cross52.pdf) |
+| $(7,8,10)$ | 50 | $568854/2185$ | [Mean spectrum](cross52.pdf) |
+| $(8,8,9)$ | 50 | $126412/437$ | [Mean spectrum](cross52.pdf) |
+| $(6,10,10)$ | 52 | $32032/115$ | [Order 18 projection](cross52.pdf) |
+| $(7,9,10)$ | 52 | $38896/115$ | [Mean spectrum](cross52.pdf) |
+| $(8,8,10)$ | 52 | $787644/2185$ | [Mean spectrum](cross52.pdf) |
 | $(8,9,9)$ | 52 | $165308/437$ | [One-orbital descent](descent.pdf) |
 | $(9,9,9)$ | 54 | $661232/1311$ | [Balanced 54](balanced54.pdf) · [source](balanced54.md) |
 | $(9,10,10)$ | 58 | $59676188/70035$ | [One-orbital descent](descent.pdf) |
@@ -76,7 +83,11 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(11,12,12)$ | 70 | $295429043/67425$ | [One-orbital descent](descent.pdf) |
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
-Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 48 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 52 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Every cut in 50 and 52 orbitals
+
+[Proof](cross52.pdf) · [source](cross52.md) · [50-orbital certificates](cross50.json) · [52-orbital certificates](cross52.json). The proof gives a sufficient test for the mean spectrum in variable dimension. It applies the test in fifteen cases, using a stronger overlap bound for the repeated 14-form in $(7,7,11)$. The remaining inputs include the [rectangular comparison](cross42.pdf), the [vanishing row](cross46.pdf), [mean spectrum method](cross48.pdf) and [descent](descent.pdf) at $k=9$ for $(8,9,9)$.
 
 ## Every cut in 48 orbitals
 
@@ -259,7 +270,24 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For **all cuts in 48 orbitals**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For **all cuts in 50 and 52 orbitals**:
+
+```sh
+python3 -B verify52.py
+python3 -B replay52.py
+python3 -B check52.py
+```
+
+Use the full checkout of this version. The first command checks the integer lists and [spectral bounds](mean52.py) with standard-library fractions, including the table of leaves and margins. Summary lines:
+
+```text
+25 39 4496 1140 1937 40083
+26 42 4986 1245 2159 227592
+```
+
+The next two also need SymPy 1.14.0. They compare all 4,096 weight columns modulo block constants, check the subdivision, repeated-position bound and 741 linear systems independently, and exercise paired reductions and damaged certificates. The columns of the summary lines have the same meanings as below.
+
+For **all cuts in 48 orbitals**:
 
 ```sh
 python3 -B verify48.py

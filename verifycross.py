@@ -90,7 +90,7 @@ def parse(ks,cert):
             rows[ix]=w
         elif name=='M':
             i,=args
-            assert 1<=i<=16 and active(v,i,sum(d))
+            assert 1<=i<=(18 if sum(d)==52 else 16) and active(v,i,sum(d))
             rows[ix]=positive(len(active(v,i,sum(d))),w)
         else:
             rows[ix]=positive({'P':3,'mean':size,'inv':size+2,'pos':size,'dc':size,'us':size,
@@ -215,8 +215,14 @@ def evaluate(ks,raw,rows,label=None,cube=None):
                    for t in range(size) for u in range(size) for w in range(size))+(H-Q(47,100))**2*(H-3)*e
 
     if ('mean',) in rows:
-        from mean48 import check,H
-        assert N==48 and check(ks,*raw[:4])
+        if N==48:
+            from mean48 import check,H,xi
+        else:
+            from mean52 import check,PARAM,XI
+            assert N in (50,52) and ks in PARAM
+            xi=XI[N//2]
+            H=Q(PARAM[ks][1],1000)
+        assert check(ks,*raw[:4])
         v=[Q(1,3)]+[Q(dseq.count(a),3) for a in degrees]+[Q(0)]*(count-1)
         def moment3(i,j,L):
             return sum(c*moment(i,j,l) for l,c in enumerate(L))
@@ -239,12 +245,12 @@ def evaluate(ks,raw,rows,label=None,cube=None):
         elif name=='tail':
             assert ('mean',) in rows
             h,=arg
-            assert h in (420,435)
+            assert h in ((420,435) if N==48 else (435,))
             h=Q(h,1000)
             B=v.copy();B[0]-=h
-            L=[-z for z in v];L[0]+=Q(5,2)
+            L=[-z for z in v];L[0]+=xi
             score+=w*(sum(B[i]*B[j]*moment3(i,j,L) for i in range(size)
-                       for j in range(size))+(H-h)**2*(H-Q(5,2))*e)
+                       for j in range(size))+(H-h)**2*(H-xi)*e)
         elif name=='lost':
             score+=w*loss(*arg)
         elif name=='zero':
