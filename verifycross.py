@@ -19,7 +19,7 @@ def factor(*degrees):
     return {(10,22,22):Q(1003,1000),(16,18,20):Q(101,100)}.get(tuple(sorted(degrees)),Q(1))
 
 
-def price(a,b,c):
+def weighted(a,b,c):
     return factor(a,b,c)*trial(a,b,c)
 
 
@@ -109,6 +109,10 @@ def evaluate(ks,raw,rows,label=None,cube=None):
     dseq,degrees,*_=setup(ks)
     N=sum(dseq)
     f=trial(*dseq)
+    # The separate (5,11,11) test uses unit weights. Its transfers
+    # avoid (8,9,10); the original weighted list lacks a mean row.
+    unweighted=ks==(5,11,11) and ('mean',) in rows
+    price=trial if unweighted else weighted
     target=price(*dseq)
     count=len(degrees)
     size=2*count
@@ -224,14 +228,17 @@ def evaluate(ks,raw,rows,label=None,cube=None):
                    for t in range(size) for u in range(size) for w in range(size))+(H-Q(47,100))**2*(H-3)*e
 
     if ('mean',) in rows:
-        if N==48:
+        if unweighted:
+            from variance54 import check as variance,H,xi
+            assert variance()
+        elif N==48:
             from mean48 import check,H,xi
         else:
             from mean52 import check,PARAM,XI
             assert N in (50,52,54) and ks in PARAM
             xi=XI[N//2]
             H=Q(PARAM[ks][1],1000)
-        assert check(ks,*raw[:4])
+        if not unweighted:assert check(ks,*raw[:4])
         v=[Q(1,3)]+[Q(dseq.count(a),3) for a in degrees]+[Q(0)]*(count-1)
         def moment3(i,j,L):
             return sum(c*moment(i,j,l) for l,c in enumerate(L))

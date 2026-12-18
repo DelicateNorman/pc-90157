@@ -19,6 +19,7 @@ def trial(*ds):
 
 
 LIMITS={
+    (10,22,22): 6025,
     (12,14,28): 6077,
     (12,16,26): 6142,
     (12,18,24): 6180,
@@ -31,7 +32,7 @@ LIMITS={
     (16,18,20): 6249,
 }
 
-def bound(*ds):
+def weighted_bound(*ds):
     s=sorted(d//2 for d in ds)
     v=R(101,100) if s==[8,9,10] else R(1003,1000) if s==[5,11,11] else 1
     return v*trial(*ds)
@@ -55,6 +56,7 @@ def unpack(rows):
 
 def polynomial(w,raw,ds,slots):
     N=sum(ds)
+    bound=trial if ds==[10,22,22] and ('mean',) in w else weighted_bound
     n=len(slots)
     x=symbols('x:'+str(2*n))
     t=x[0]
@@ -122,6 +124,7 @@ def split(N,p,q,l):
 def replay(ks,raw,w):
     ds=[2*k for k in ks]
     N=sum(ds)
+    bound=trial if ds==[10,22,22] and ('mean',) in w else weighted_bound
     slots=sorted(set(ds))
     n=len(slots)
     f=trial(*ds)

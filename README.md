@@ -1,4 +1,4 @@
-# Yang pairing through 52 orbitals, 59 sharp triples in 54 and balanced cuts through 72
+# Yang pairing through 52 orbitals, 60 sharp triples in 54 and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -6,7 +6,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 | Half-degrees (in any order) | Orbitals | Sharp value | Proof |
 |---|---|---|---|
-| All $i,j,k>0$, $i+j+k=27$ except permutations of $(5,11,11)$ and $(8,9,10)$ | 54 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{27}{i}$ | [Reciprocal trace](cross54.pdf) · [source](cross54.md) · [data](cross54.json) |
+| All $i,j,k>0$, $i+j+k=27$ except permutations of $(8,9,10)$ | 54 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{27}{i}$ | [Reciprocal trace](cross54.pdf) · [source](cross54.md) · [data](cross54.json) · [Variance](variance54.pdf) · [source](variance54.md) · [data](variance54.json) |
 | All $i,j,k>0$, $i+j+k=m\in\{25,26\}$ | 50, 52 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Mean spectrum criterion](cross52.pdf) · [source](cross52.md) · [50 data](cross50.json) · [52 data](cross52.json) |
 | All $i,j,k>0$, $i+j+k=24$ | 48 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{24}{i}$ | [Averaging unequal degrees](cross48.pdf) · [source](cross48.md) · [data](cross48.json) |
 | All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
@@ -77,6 +77,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(8,8,10)$ | 52 | $787644/2185$ | [Mean spectrum](cross52.pdf) |
 | $(8,9,9)$ | 52 | $165308/437$ | [One-orbital descent](descent.pdf) |
 | $(2,12,13)$ | 54 | $245/9$ | [Weighted comparison](cross54.pdf) |
+| $(5,11,11)$ | 54 | $81536/345$ | [Variance](variance54.pdf) |
 | $(6,10,11)$ | 54 | $346528/1035$ | [Reciprocal trace](cross54.pdf) |
 | $(7,10,10)$ | 54 | $1322464/3105$ | [Reciprocal trace](cross54.pdf) |
 | $(8,8,11)$ | 54 | $50388/115$ | [Reciprocal trace](cross54.pdf) |
@@ -90,16 +91,11 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 52 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
 
-## 54 orbitals: 59 sharp triples and two strict bounds
+## 54 orbitals: 60 sharp triples and one strict bound
 
-[Proof](cross54.pdf) · [source](cross54.md) · [required certificates](cross54.json). Of 61 sorted positive triples, 15 follow from the two-particle, two four-form and [balanced](balanced54.pdf) results. We prove 44 further sharp values with paired equality. For the remaining two, the ratio of the largest squared volume to the paired value satisfies:
+[Variance argument](variance54.pdf) · [source](variance54.md) · [new certificate](variance54.json). At $(5,11,11)$, the sharp value is $81536/345$ with only paired equality. A signed overlap estimate on the repeated input and the variance of conditional means strengthen the mean spectrum test. No transfer in this list needs the remaining case $(8,9,10)$, for which $1\le R<101/100$ relative to the paired value $165308/345$.
 
-| Half-degrees | Paired value | Ratio bound |
-|---|---:|---:|
-| $(5,11,11)$ | $81536/345$ | $1\le R<1003/1000$ |
-| $(8,9,10)$ | $165308/345$ | $1\le R<101/100$ |
-
-The comparison uses both weights simultaneously. Summing the slot maps in a direct sum gives a reciprocal trace estimate for the [mean creation operator](cross52.pdf). The estimate uses all of its eigenvalues. The proof also uses the [rectangular projections](cross42.pdf) and the [zero row](cross46.pdf). Neither remaining triple is claimed sharp.
+[Earlier weighted proof](cross54.pdf) · [source](cross54.md) · [required certificates](cross54.json). Of 61 sorted positive triples, 15 follow from the two-particle, two four-form and [balanced](balanced54.pdf) results. The weighted comparison proves 44 further sharp values with paired equality and bounds the two remaining ratios. Its bound $R<1003/1000$ at $(5,11,11)$ is superseded above. Summing the slot maps in a direct sum gives a reciprocal trace estimate for the [mean creation operator](cross52.pdf). The proof also uses the [rectangular projections](cross42.pdf) and the [zero row](cross46.pdf).
 
 ## Every cut in 50 and 52 orbitals
 
@@ -286,7 +282,18 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **54-orbital weighted comparison**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For the **variance argument at (5,11,11)**, after the weighted comparison:
+
+```sh
+python3 -B variance54.py
+python3 -B checkvariance54.py
+```
+
+The first uses only the standard library. Expect 86 terms, 10 cubics, 29 weight columns, and floor 1037. The second uses SymPy 1.14.0 to cross-check the new and preceding lists, including 38 systems by inversion. Its controls include 83 sign or pivot errors, 10 cubic errors, a false final bound and four invalid row choices.
+
+For the **54-orbital weighted comparison**:
 
 ```sh
 python3 -B verify54.py

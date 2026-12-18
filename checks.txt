@@ -1118,3 +1118,18 @@ checked ten leading triples
 (8, 8, 11) 50388/115 [601080390, 22239974430] 1
 (8, 9, 10) 165308/345 [2203961430, 7307872110, 33578000610] 101/100
 61 triples, 46 weighted tests, all rows of four tables matched
+
+linear gaps x1000, floors: [85, 472, 802, 1104, 1390, 1666, 1936, 2202, 2465, 2725, 2983, 3240, 3496, 3751, 4005, 4258, 4511, 4763, 838]
+terms, cubics, weights, floor: 86 10 29 1037
+B = -28899451166154608089167132281798469407351202715751138283116151752/27851775236056127765784375
+
+gap: 11*(15125*w**2 - 9370*w + 1616)/1161216 discriminant: -3723775/4161798144
+repeated and mixed factors: [11/16, 11/24] [5/32, 5/252]
+Z, cap at S=5, slack: 10659/25 57757/9600 83/9600
+38 systems, direction and reciprocal polynomials checked
+destinations: [(0, 11, 16), (1, 11, 15), (2, 5, 20), (2, 11, 14), (3, 5, 19), (3, 11, 13), (4, 5, 18), (4, 11, 12), (5, 6, 16), (5, 7, 15), (5, 8, 14), (5, 9, 13), (5, 10, 12), (6, 10, 11), (7, 9, 11), (8, 8, 11)]
+new list: (86, 10, 29)
+prior list: (83, 10, 29)
+four row errors; signs or pivots, cubic and final errors: 83 10 1
+
+61 triples, value, both traces, overlap and variance constants, recursions, parameters and counts matched in source and three-page PDF
