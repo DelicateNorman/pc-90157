@@ -63,6 +63,15 @@ def polynomial(w,raw,ds,slots):
             H=R(661,125) if ds==[14,14,18] else R(1337,250)
             eta=R(47,100)
             p+=w['lost',b]*((d-eta*t)**2*(3*t-d)+(H-eta)**2*(H-3)*t**3/comb(N,2))
+    if ('mean',) in w:
+        assert N==48
+        d=sum(t-2*h[b]+u[b] for b in ds)/3
+        cap=R(279,50)
+        p+=(X.T*w['mean',]*X)[0]*(cap*t-d)
+        for key,coeff in w.items():
+            if key[0]=='tail':
+                eta=R(key[1],1000)
+                p+=coeff*((d-eta*t)**2*(R(5,2)*t-d)+(cap-eta)**2*(cap-R(5,2))*t**3/comb(N,2))
     p=Poly(expand(p),*x)
     q,r=p.div(Poly(t,*x))
     assert r.is_zero

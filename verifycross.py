@@ -85,7 +85,7 @@ def parse(ks,cert):
     for name,*args,w in cert:
         ix=(name,*args)
         assert ix not in rows and all(type(a)==int for a in args)
-        if name in ('one','f','zero','lost','tr','F','trans'):
+        if name in ('one','f','zero','lost','tail','tr','F','trans'):
             assert type(w)==int and (name in ('one','f','zero') or w>=0)
             rows[ix]=w
         elif name=='M':
@@ -93,7 +93,7 @@ def parse(ks,cert):
             assert 1<=i<=16 and active(v,i,sum(d))
             rows[ix]=positive(len(active(v,i,sum(d))),w)
         else:
-            rows[ix]=positive({'P':3,'inv':size+2,'pos':size,'dc':size,'us':size,
+            rows[ix]=positive({'P':3,'mean':size,'inv':size+2,'pos':size,'dc':size,'us':size,
                                'ds':size,'move':size,'uc':size}[name],w)
     return rows
 
@@ -214,6 +214,15 @@ def evaluate(ks,raw,rows,label=None,cube=None):
         return sum(B[t]*B[u]*L[w]*moment(t,u,w)
                    for t in range(size) for u in range(size) for w in range(size))+(H-Q(47,100))**2*(H-3)*e
 
+    if ('mean',) in rows:
+        from mean48 import check,H
+        assert N==48 and check(ks,*raw[:4])
+        v=[Q(1,3)]+[Q(dseq.count(a),3) for a in degrees]+[Q(0)]*(count-1)
+        def moment3(i,j,L):
+            return sum(c*moment(i,j,l) for l,c in enumerate(L))
+        W=[-c for c in v];W[0]+=H
+        matrices['mean',]=[[moment3(i,j,W) for i in range(size)] for j in range(size)]
+
     score=Q(0)
     for (name,*arg),w in rows.items():
         if name=='one':
@@ -227,6 +236,15 @@ def evaluate(ks,raw,rows,label=None,cube=None):
         elif name=='F':
             assert not arg
             score+=w*(F-f*e)
+        elif name=='tail':
+            assert ('mean',) in rows
+            h,=arg
+            assert h in (420,435)
+            h=Q(h,1000)
+            B=v.copy();B[0]-=h
+            L=[-z for z in v];L[0]+=Q(5,2)
+            score+=w*(sum(B[i]*B[j]*moment3(i,j,L) for i in range(size)
+                       for j in range(size))+(H-h)**2*(H-Q(5,2))*e)
         elif name=='lost':
             score+=w*loss(*arg)
         elif name=='zero':
