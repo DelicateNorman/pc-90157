@@ -2,7 +2,29 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## All even cuts of 30 fermions except for 17 remaining dimensions
+## Every even cut for 30 fermions in 32 to 64 and at least 96 orbitals
+
+[Proof](inner30.pdf) · [source](inner30.md) · [data](inner30.jsonl.gz) · [raw check](verifyinner30.py) · [transfer check](replayinner30.py) · [controls](checkinner30.py)
+
+The two new dimensions are 62 and 64. For any $1\le r<15<m$, with $m\le32$ or $m\ge48$, the maximum largest eigenvalue of the $2r$-particle reduction of a pure 30-fermion state on $2m$ orbitals at trace $\binom{30}{2r}$ is
+
+$$
+ \binom{15}r\binom{m-15+r}r\bigg/\binom mr .
+$$
+
+Equality requires and is attained by a normalized pairing power up to phase and unitary change of orbitals. For an all-cut theorem at 30 fermions the remaining gap is $33\le m\le47$. Through 28 fermions the result holds in every allowed even dimension.
+
+Use Python 3.10 or later with assertions enabled. Keep the earlier programs in this directory and the proof data compressed. Optional gmpy2 speeds up the transfer calculation.
+
+~~~sh
+python3 -B verifyinner30.py
+python3 -B replayinner30.py
+python3 -B checkinner30.py
+~~~
+
+The 392 nontrivial leaves bound a joint overlap when the last input exceeds half the dimension. The first test compares high levels with level two using a positive three-by-three matrix. The independent replay tests each level directly. Both calculations give 648 cancellations and 2,260 sign checks. The controls include 106 rejected corruptions.
+
+## Previous intervals for 30 fermions
 
 [Proof](edges30.pdf) · [source](edges30.md) · [data](edges30.jsonl.gz) · [raw check](verifyedges30.py) · [transfer check](replayedges30.py) · [controls](checkedges30.py)
 
@@ -12,7 +34,7 @@ $$
  \binom{15}r\binom{m-15+r}r\bigg/\binom mr
 $$
 
-for every $m\le30$ or $m\ge48$. Equality requires a normalized pairing power up to phase and unitary change of orbitals. The seven new half-dimensions are 28, 29, 30, 48, 49, 50 and 51. For the first three the proof uses a new bound on the mean two-particle spectrum at a nonpaired maximum. For the other dimensions in the theorem use [thirty](thirty.pdf) and [tail30](tail30.pdf). The remaining gap for an all-cut theorem at 30 is $31\le m\le47$.
+for every $m\le30$ or $m\ge48$. Equality requires a normalized pairing power up to phase and unitary change of orbitals. This part covers the seven half-dimensions 28, 29, 30, 48, 49, 50 and 51. For the first three the proof uses a bound on the mean two-particle spectrum at a nonpaired maximum. For the other dimensions in this statement use [thirty](thirty.pdf) and [tail30](tail30.pdf).
 
 Keep the data compressed. Run in this directory with Python 3.10 or later, optionally with gmpy2.
 

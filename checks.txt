@@ -1753,3 +1753,14 @@ python3 -B replayedges30.py
 minimum margins, floors times 10^6: [1535, 180096]
 python3 -B checkedges30.py
 paired entries, determinant checks, cap differences, corruptions 20298 700 275 256
+
+30 fermions, m=31,32
+python3 -B verifyinner30.py
+records 6 multipliers, signs, cancellations, null, tangent, sector tests [4930, 2260, 648, 54, 392, 588]
+minimum margins, floors times 10^6: [1524, 28432]
+python3 -B replayinner30.py
+6 transfer records; multipliers, signs, coordinates, null and tangent leaves [4930, 2260, 648, 54, 392]
+minimum margins, floors times 10^6: [1531, 28432]
+python3 -B checkinner30.py
+paired entries, determinant checks, cap differences, corruptions 4930 168 66 106
+real and imaginary tangents and all common primitive factors checked
