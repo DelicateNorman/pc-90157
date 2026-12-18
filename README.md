@@ -1,4 +1,4 @@
-# Yang pairing for ten fermions in arbitrary even dimension, all cuts through 54 orbitals and balanced cuts through 72
+# Yang pairing for four-particle reductions in every even dimension and all even cuts through 54 orbitals
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -11,6 +11,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | All $i,j,k>0$, $i+j+k=24$ | 48 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{24}{i}$ | [Averaging unequal degrees](cross48.pdf) · [source](cross48.md) · [data](cross48.json) |
 | All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
 | All $i,j,k>0$, $15\le i+j+k=m\le21$ | 30–42 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Rectangular projections](cross42.pdf) · [source](cross42.md) · [data](cross42.json) |
+| $(2,k,l)$ for all $k,l\ge1$ | $2m=2(k+l+2)$ | $\binom{k+2}2\binom{l+2}2/\binom m2$ | [Proof](fourall.pdf) · [source](fourall.md) · [polynomials](fourall.json) |
 | $(2,3,m-5)$ | $2m$, $m\ge6$ | $10(m-3)(m-4)/(m(m-1))$ | [General PDF](four6.pdf) · [source](four6.md) · [certificate](four6.json) |
 | $(2,2,m-4)$ | $2m$, $m\ge5$ | $6(m-2)(m-3)/(m(m-1))$ | [General PDF](extension.pdf) · [source](extension.md); at $m=6$ see [twelve orbitals PDF](proof.pdf) · [source](proof.md) |
 | $(2,3,3)$ | 16 | $25/7$ | [Sixteen orbitals PDF](six.pdf) · [source](six.md) |
@@ -92,6 +93,14 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 54 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Four-particle reductions in every even dimension
+
+[Proof](fourall.pdf) · [source](fourall.md) · [integer polynomials](fourall.json). For $3\le n<m$ and $2n$ fermions in $2m$ orbitals, the largest eigenvalue at trace $\binom{2n}4$ has sharp upper bound
+$$
+\binom n2\binom{m-n+2}2/\binom m2 .
+$$
+The maximizing states are precisely the paired powers up to unitary and phase. The proof applies to arbitrary complex inputs and gives every permutation of the three half-degrees with a two. It subtracts a multiple of the two-particle removal map before applying the two-particle bound. This yields a certificate with just two matrices of size two and no cubic moments. A single polynomial identity covers the two free parameters after symmetry and the two-particle endpoint. This includes the earlier two four-form and four-six results, whose separate arguments are retained.
 
 ## Every cut of ten fermions in any even number of orbitals
 
@@ -291,6 +300,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **four-particle reductions in every even dimension**:
+
+```sh
+python3 -B verifyfourall.py
+python3 -B buildfourall.py
+python3 -B replayfourall.py
+python3 -B checkfourall.py
+```
+
+The first two use SymPy 1.14.0. The verifier clears the rational coefficients and checks all 17 bivariate identities and all positivity tests. The builder independently recovers the data from 190 linear systems and interpolation; if the file exists, it checks all 1,627 monomials against it. The last two use the standard library and included modules. The replay uses transfer weights on a triangle of 1,176 nodes and 9,842 finite difference coefficients for positivity. It also checks 32 damaged values. The last program tests complex exterior products on paired, nonpaired and stationary inputs, including two different four-forms.
 
 For **four and six-forms in every even dimension**:
 

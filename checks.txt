@@ -1176,3 +1176,32 @@ alternate reconstruction at all m from 7 to 129
 28 complex cross term 10562
 
 five pages, block sizes, degree and sign counts, trace normalization, boundary and trial checks passed
+
+18 coefficient and 14 positivity errors rejected
+lattice points checked: 1176
+Newton coefficients: 703 9842
+
+two-particle boundary and permutations verified
+4 1 paired Gram differences 0 0 0
+6 2 paired Gram differences 0 0 0
+7 2 paired Gram differences 0 0 0
+
+8 3 paired Gram differences 0 0 0
+9 3 paired Gram differences 0 0 0
+
+10 4 paired Gram differences 0 0 0
+6 2 sparse mixed trace 828081
+8 3 sparse mixed trace 1077156
+10 4 sparse mixed trace 1135374
+14 5 sparse mixed trace 1255029
+10 4 stationary Gram differences 824/225 -376/225 808/75
+
+190 nonsingular systems
+matched all 1627 monomials
+
+five pages: counts of 18 multipliers, terms, signs, lattice points, degree and program names matched
+
+sign counts: 105 125 108 145 135 115 125 92 108 108 117 117 323 425
+
+total degrees: 18 25
+17 exact bivariate identities
