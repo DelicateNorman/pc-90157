@@ -105,14 +105,17 @@ def parse(ks,cert):
                                'ds':size,'move':size,'uc':size}[name],w)
     return rows
 
-def evaluate(ks,raw,rows,label=None,cube=None):
+def evaluate(ks,raw,rows,label=None,cube=None,*,tangent=False):
     dseq,degrees,*_=setup(ks)
     N=sum(dseq)
     f=trial(*dseq)
     # The separate (5,11,11) test uses unit weights. Its transfers
     # avoid (8,9,10); the original weighted list lacks a mean row.
     unweighted=ks==(5,11,11) and ('mean',) in rows
-    price=trial if unweighted else weighted
+    if tangent:
+        assert ks==(8,9,10) and raw[:4]==[549,578,542,512]
+        assert {('mean',),('tail',435),('res',435)}<=rows.keys()
+    price=trial if unweighted or tangent else weighted
     target=price(*dseq)
     count=len(degrees)
     size=2*count
@@ -228,7 +231,10 @@ def evaluate(ks,raw,rows,label=None,cube=None):
                    for t in range(size) for u in range(size) for w in range(size))+(H-Q(47,100))**2*(H-3)*e
 
     if ('mean',) in rows:
-        if unweighted:
+        if tangent:
+            from tangent54 import check as boxes,H,xi
+            assert boxes()
+        elif unweighted:
             from variance54 import check as variance,H,xi
             assert variance()
         elif N==48:
@@ -238,7 +244,7 @@ def evaluate(ks,raw,rows,label=None,cube=None):
             assert N in (50,52,54) and ks in PARAM
             xi=XI[N//2]
             H=Q(PARAM[ks][1],1000)
-        if not unweighted:assert check(ks,*raw[:4])
+        if not unweighted and not tangent:assert check(ks,*raw[:4])
         v=[Q(1,3)]+[Q(dseq.count(a),3) for a in degrees]+[Q(0)]*(count-1)
         def moment3(i,j,L):
             return sum(c*moment(i,j,l) for l,c in enumerate(L))
@@ -307,15 +313,15 @@ def evaluate(ks,raw,rows,label=None,cube=None):
 
 
 
-def verify(ks,raw,cert):
+def verify(ks,raw,cert,*,tangent=False):
     d,v,blocks,coords,cubes=setup(ks)
     overlap(ks,raw)
     rows=parse(ks,cert)
-    coeff={t:evaluate(ks,raw,rows,cube=t) for t in cubes}
+    coeff={t:evaluate(ks,raw,rows,cube=t,tangent=tangent) for t in cubes}
     assert not any(coeff.values()),[(t,w) for t,w in coeff.items() if w]
-    values={t:evaluate(ks,raw,rows,label=t) for t in coords}
+    values={t:evaluate(ks,raw,rows,label=t,tangent=tangent) for t in coords}
     maxima={b:max(w for t,w in values.items() if t[:2]==b) for b in blocks}
-    total=evaluate(ks,raw,rows)+sum(maxima.values())
+    total=evaluate(ks,raw,rows,tangent=tangent)+sum(maxima.values())
     assert total<0,total
     return total,coeff,values,maxima
 

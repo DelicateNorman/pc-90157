@@ -54,9 +54,9 @@ def unpack(rows):
 
 
 
-def polynomial(w,raw,ds,slots):
+def polynomial(w,raw,ds,slots,tangent):
     N=sum(ds)
-    bound=trial if ds==[10,22,22] and ('mean',) in w else weighted_bound
+    bound=trial if tangent or (ds==[10,22,22] and ('mean',) in w) else weighted_bound
     n=len(slots)
     x=symbols('x:'+str(2*n))
     t=x[0]
@@ -92,6 +92,7 @@ def polynomial(w,raw,ds,slots):
             caps={(12,14,24):5710,(12,16,22):5760,(12,18,20):5780,
                   (14,14,22):5755,(14,16,20):5800,(14,18,18):5810,(16,16,18):5810}
             cap,xi=R(caps[tuple(ds)],1000),R(51,20)
+        elif tangent:cap,xi=R(6115,1000),R(27,10)
         elif N==54:cap,xi=R(LIMITS[tuple(ds)],1000),R(53,20)
         else:
             caps={(12,14,26):5901,(12,16,24):5952,(12,18,22):5984,(12,20,20):5997,
@@ -121,15 +122,16 @@ def split(N,p,q,l):
                    for j in range(i+1))
     return v,[primitive(i) for i in range(min(p,N-q)+1)]
 
-def replay(ks,raw,w):
+def replay(ks,raw,w,*,tangent=False):
+    if tangent:assert ks==(8,9,10)
     ds=[2*k for k in ks]
     N=sum(ds)
-    bound=trial if ds==[10,22,22] and ('mean',) in w else weighted_bound
+    bound=trial if tangent or (ds==[10,22,22] and ('mean',) in w) else weighted_bound
     slots=sorted(set(ds))
     n=len(slots)
     f=trial(*ds)
     target=bound(*ds)
-    poly=polynomial(w,raw,ds,slots)
+    poly=polynomial(w,raw,ds,slots,tangent)
     scores={}
     for tag in [None]+[(p,q,j) for p,q in pairs(slots,2)
                        for j in range(p+1) if (p!=q or not j%2) and p+q-j<=N]:
@@ -186,9 +188,9 @@ def replay(ks,raw,w):
         score+=(G*poly).trace()
         if ('res',435) in w:
             # Reconstruct the second moment using all nine hole overlaps.
-            H=R(LIMITS[tuple(ds)],1000)
+            H=R(6115,1000) if tangent else R(LIMITS[tuple(ds)],1000)
             eta=R(87,200)
-            xi=R(53,20)
+            xi=R(27,10) if tangent else R(53,20)
             a=R(1,3)
             h0=comb(N,2)*c
             h1=R(sum(comb(N-i,2) for i in ds)*c,3)
@@ -230,10 +232,10 @@ def replay(ks,raw,w):
         scores[tag]=Q(score)
     return scores
 
-def run(ks,raw,cert):
+def run(ks,raw,cert,*,tangent=False):
     from verifycross import verify
-    y=replay(ks,raw,unpack(cert))
-    r,z,values,maxima=verify(ks,raw,cert)
+    y=replay(ks,raw,unpack(cert),tangent=tangent)
+    r,z,values,maxima=verify(ks,raw,cert,tangent=tangent)
     assert set(y)==set(values)|{None}
     shift=0
     for b,mx in maxima.items():

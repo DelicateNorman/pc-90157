@@ -1,4 +1,4 @@
-# Yang pairing through 52 orbitals, 60 sharp triples in 54 and balanced cuts through 72
+# Yang pairing through 54 orbitals and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -6,7 +6,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 | Half-degrees (in any order) | Orbitals | Sharp value | Proof |
 |---|---|---|---|
-| All $i,j,k>0$, $i+j+k=27$ except permutations of $(8,9,10)$ | 54 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{27}{i}$ | [Reciprocal trace](cross54.pdf) · [source](cross54.md) · [data](cross54.json) · [Variance](variance54.pdf) · [source](variance54.md) · [data](variance54.json) |
+| All $i,j,k>0$, $i+j+k=27$ | 54 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{27}{i}$ | [Reciprocal trace](cross54.pdf) · [source](cross54.md) · [data](cross54.json) · [Variance](variance54.pdf) · [source](variance54.md) · [data](variance54.json) · [Tangent tests](tangent54.pdf) |
 | All $i,j,k>0$, $i+j+k=m\in\{25,26\}$ | 50, 52 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Mean spectrum criterion](cross52.pdf) · [source](cross52.md) · [50 data](cross50.json) · [52 data](cross52.json) |
 | All $i,j,k>0$, $i+j+k=24$ | 48 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{24}{i}$ | [Averaging unequal degrees](cross48.pdf) · [source](cross48.md) · [data](cross48.json) |
 | All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
@@ -81,6 +81,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(6,10,11)$ | 54 | $346528/1035$ | [Reciprocal trace](cross54.pdf) |
 | $(7,10,10)$ | 54 | $1322464/3105$ | [Reciprocal trace](cross54.pdf) |
 | $(8,8,11)$ | 54 | $50388/115$ | [Reciprocal trace](cross54.pdf) |
+| $(8,9,10)$ | 54 | $165308/345$ | [Tangent tests](tangent54.pdf) |
 | $(9,9,9)$ | 54 | $661232/1311$ | [Balanced 54](balanced54.pdf) · [source](balanced54.md) |
 | $(9,10,10)$ | 58 | $59676188/70035$ | [One-orbital descent](descent.pdf) |
 | $(10,10,10)$ | 60 | $238704752/210105$ | [Balanced 60](balanced60.pdf) · [source](balanced60.md) |
@@ -89,11 +90,13 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(11,12,12)$ | 70 | $295429043/67425$ | [One-orbital descent](descent.pdf) |
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
-Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 52 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 54 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
 
-## 54 orbitals: 60 sharp triples and one strict bound
+## All even cuts in 54 orbitals
 
-[Variance argument](variance54.pdf) · [source](variance54.md) · [new certificate](variance54.json). At $(5,11,11)$, the sharp value is $81536/345$ with only paired equality. A signed overlap estimate on the repeated input and the variance of conditional means strengthen the mean spectrum test. No transfer in this list needs the remaining case $(8,9,10)$, for which $1\le R<101/100$ relative to the paired value $165308/345$.
+[Simultaneous tangent bound](tangent54.pdf) · [source](tangent54.md) · [dyadic tree](tangent54.json) · [sign certificate](last54.json). The last case $(8,9,10)$ is sharp at $165308/345$ with only paired equality. At a hypothetical nonpaired maximum we bound the sum of squared paired overlaps by $2/5$, using the common tangent constraint and all three complex slot equations. Estimates on five subsets of the paired basis then give the spectral bound needed for the last comparison. This supersedes the earlier weighted ratio bound of $101/100$.
+
+[Variance argument](variance54.pdf) · [source](variance54.md) · [new certificate](variance54.json). At $(5,11,11)$, the sharp value is $81536/345$ with only paired equality. A signed overlap estimate on the repeated input and the variance of conditional means strengthen the mean spectrum test. No transfer in this list needs $(8,9,10)$, so this argument precedes the tangent tests.
 
 [Earlier weighted proof](cross54.pdf) · [source](cross54.md) · [required certificates](cross54.json). Of 61 sorted positive triples, 15 follow from the two-particle, two four-form and [balanced](balanced54.pdf) results. The weighted comparison proves 44 further sharp values with paired equality and bounds the two remaining ratios. Its bound $R<1003/1000$ at $(5,11,11)$ is superseded above. Summing the slot maps in a direct sum gives a reciprocal trace estimate for the [mean creation operator](cross52.pdf). The proof also uses the [rectangular projections](cross42.pdf) and the [zero row](cross46.pdf).
 
@@ -283,6 +286,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **all even cuts in 54 orbitals**, use the weighted comparison and variance tests below, then:
+
+```sh
+python3 -B tangent54.py
+python3 -B checktangent54.py
+```
+
+The first verifies both required JSON files with the standard library. Expect 36 direct and 206 quadratic leaves, then 203 terms, 35 cubics, 83 weight columns and floor 646. The independent checks require SymPy 1.14.0 and include the phase intervals, 1,854 quadratic forms, 630 strings, direct inversion of 57 systems, complementary reconstruction and 266 damaged inputs or rows.
 
 For the **variance argument at (5,11,11)**, after the weighted comparison:
 

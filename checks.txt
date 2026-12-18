@@ -1133,3 +1133,26 @@ prior list: (83, 10, 29)
 four row errors; signs or pivots, cubic and final errors: 83 10 1
 
 61 triples, value, both traces, overlap and variance constants, recursions, parameters and counts matched in source and three-page PDF
+
+direct and quadratic leaves: 36 206
+prefix: 229128569/37500000
+linear margins x1000, floors: [20, 506, 932, 1330, 1712, 2085, 2451, 2813, 3171, 3528, 3882, 4235, 4587, 4938, 5288, 5638, 5987, 6336, 2531]
+terms, cubics, weights, floor: 203 35 83 646
+B = -1202246493956514276416172063360222023766155493852379698912852737566/1859404083395713732434375
+
+last54 (203, 35, 83)
+cross54 (203, 35, 83)
+
+leaves, quadratic forms, phase quadratics: 36 206 1854 11124
+active strings and last five increments: 630 2367/5000 59/125 321/1000 11/100 9/250
+57 linear systems and reciprocal estimate checked
+
+new and prior lists: (203, 35, 83) (203, 35, 83)
+tree errors, damaged multipliers and sector errors: 3 16 5
+wrong scope, parameters, required rows, centers or order: 8
+
+sign or pivot, cubic and final errors: 198 35 1
+
+real and imaginary tangent signs and all common levels checked
+
+61 triples, trial, all three traces, five active tests, increments, three linear rows and sign parameters matched in source and five-page PDF
