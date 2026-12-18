@@ -1,6 +1,14 @@
-# Yang pairing: all even cuts through twenty-two fermions and results at higher orders
+# Yang pairing: all even cuts through 22 fermions, the 24-particle bound and higher orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Every even cut of 24 fermions through 60,000 orbitals
+
+[Five-page proof](middle66.pdf) · [source](middle66.md) · [integer polynomials](middle66.json.gz) · [symbolic verifier](verifymiddle66.py) · [transfer replay](replaymiddle66.py) · [controls](checkmiddle66.py)
+
+For arbitrary complex 24-fermion states in $2m$ orbitals ($m>12$), at an even cut $2r$ ($1\le r\le11$), the sharp maximum at trace $\binom{24}{2r}$ is $\binom{12}r\binom{m-12+r}r/\binom mr$ for $m\le30000$ or $r\ne6$. All maximizers in those ranges are normalized pairing powers up to phase and change of orthonormal basis.
+
+Beyond 60,000 orbitals the middle cut still has maximum strictly less than 1.001201 times the paired value. Its exact value there remains open. Seven polynomial identities in the dimension parameter give the new finite result. The estimate above the last interval uses projection to successive hyperplanes.
 
 ## All even cuts except the middle one for 24 fermions
 
@@ -446,6 +454,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **the middle cut of 24 fermions**, keep middle66.json.gz compressed and run:
+
+```sh
+python3 -B verifymiddle66.py
+python3 -B replaymiddle66.py
+python3 -B checkmiddle66.py
+```
+
+Python 3.12, python-flint 0.9.0 and optional gmpy2 2.3.2 for faster replay. Seven intervals use 812 multiplier polynomials. Expect 17,447 positive coefficient matrices, 231 zero polynomial coordinates, 31,416 replay coefficients, 385 rejections of altered inputs, paired spectrum and projection tests. The controls check the sharper displayed decimal by integer comparison.
 
 For **ten or fourteen out of 24**, keep steps57.jsonl.gz compressed and run:
 

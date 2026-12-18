@@ -1461,3 +1461,30 @@ threshold 42 from 32
 threshold 41 from 49
 1869 moves; 6853 decimal tests; minimum 1.00253860980117211062069940238408143968717125343257556662675779443051165E-9
 12677 rejections; paired 12..14; complex commutator at 22 and 24 particles
+
+Middle cut of 24 fermions: intervals, transfer replay and controls
+denominator degree 44 cleared degree 48
+28 49 73 2591
+denominator degree 44 cleared degree 48
+49 100 75 2674
+100 300 68 2379
+300 1500 69 2420
+1500 5000 70 2461
+5000 15000 70 2461
+15000 30000 70 2461
+17447 coefficient matrices; factor 1.0012009606322585
+28 49 4488 2591
+49 100 8976 5265
+100 300 13464 7644
+300 1500 17952 10064
+1500 5000 22440 12525
+5000 15000 26928 14986
+15000 30000 31416 17447
+28 49 55 rejections
+49 100 110 rejections
+100 300 165 rejections
+300 1500 220 rejections
+1500 5000 275 rejections
+5000 15000 330 rejections
+15000 30000 385 rejections
+21 paired and endpoint/interior checks; 624 spectral tests; 200 projection steps
