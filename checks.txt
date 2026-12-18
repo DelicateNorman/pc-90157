@@ -1260,3 +1260,20 @@ stationary (3, 6, 1) four-index cross 0
 trial (3, 6, 1) four-index cross 882000
 
 3 pages, trace 18564, pairing formula, 57 polynomial and 2 x 79 integer multipliers checked.
+
+45 rows 61 coordinates 40 D 34 row 38 multiplier 105 minors 5453
+
+292 finite certificates; 42 coordinates and 92 multipliers each
+
+292 finite cases and 292 rejected changes
+
+154 nodes; 61 rejections; 5457 Newton coefficients
+
+3212 threshold margins, minimum 0.0000010009632389151825550842090524410887675821804542410305349490631714298908231
+complement 12 pairs, d = 507671/786192 p = 73993/98274
+complement 28 pairs, d = 100804/357927 p = 476527/1431708
+complement 75 pairs, d = 57832/579099 p = 480994/4053693
+order-six controls 7 192212 581615 1910
+order-six controls 35 285699 901510 2765
+
+Five-page proof; trace 43,758; 61 tail polynomials and 292 lists of 92 integer multipliers; all endpoints present.
