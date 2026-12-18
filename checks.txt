@@ -478,3 +478,30 @@ scalar contact, endpoint interpolation and curvature verified
 16 7 orders 3 wrong cross signs rejected 3
 
 All result, cap, recursion and coefficient rows in the PDF matched.
+
+trial 661232/1311 trace 9075135300
+recursion 2 8160 7091 6243 5441 4638 3813 3772
+recursion 3 9900 8351 7332 6498 5753 5048 3900
+recursion 4 12000 9886 8627 7724 7023 6436 4098
+identity 1 1028609 78361 2699 1352 105028 1088698 2895 2299 54851
+identity 2 160926 94284 796 7778 115250 1221919 4842 1147 3255
+identity 3 223405 75026 3097 6 102887 1060796 2487 2540 65658
+identity 4 44666872 16398029 261550 1678056 20845546 160998922 350564 56587 1411480
+36 altered weights rejected
+
+curvature, secant residual and interpolation verified
+2 directions: five direct steps verified
+3 directions: five direct steps verified
+4 directions: five direct steps verified
+row 1 9/9 agree; smallest 314692514077065193151135745/2327056678573617685321242024448
+row 2 9/9 agree; smallest 489311802494719280707371936903/6139470643761233606150709322832896
+row 3 9/9 agree; smallest 2662294631181743128362324447/4130525604468171391445204593395200
+row 4 9/9 agree; smallest 1363820792101858127788520299133717622449199302184217/241010499359786341715660781963239493108845035493760000
+
+Both result numbers, three assumptions, three recursion rows and four coefficient rows match the PDF.
+
+9 paired F, S 661232/1311 44662332/2185 spectrum 19/3 4/39
+complex norming input 75 primitive norm squared (scaled) 192000 order zero 960000/7 crossed norm squared 380375
+sphere moments at three orders 2 directions
+sphere moments at three orders 3 directions
+sphere moments at three orders 4 directions

@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 48
+# Yang pairing through 26 orbitals, seven sharp cases in 28, and balanced cuts through 54
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -41,8 +41,13 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(6,6,6)$ | 36 | $10164/221$ | [Balanced results](balanced36.pdf) |
 | $(7,7,7)$ | 42 | $163592/1615$ | [Two leading eigenvalues](balanced48.pdf) · [source](balanced48.md) |
 | $(8,8,8)$ | 48 | $1673100/7429$ | [Two leading eigenvalues](balanced48.pdf) |
+| $(9,9,9)$ | 54 | $661232/1311$ | [Balanced 54](balanced54.pdf) · [source](balanced54.md) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Balanced cuts through 54 orbitals
+
+[Proof](balanced54.pdf) · [source](balanced54.md). For eighteen particles out of thirty-six in 54 orbitals, the largest possible eigenvalue at trace $9075135300$ is $661232/1311$. Equality requires the paired state up to a common unitary and phase. To prove this, use subspaces of two, three and four directions to control the spectrum of a hypothetical nonpaired maximum. The new step couples the errors in the two-particle and three-particle contraction estimates. Four rational identities then exclude the remaining range. This is a balanced result only.
 
 ## Balanced cuts through 48 orbitals
 
@@ -187,7 +192,15 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced cases in 42 and 48 orbitals**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **balanced case in 54 orbitals**:
+
+    python3 -B verifybalanced54.py
+    python3 -B replaybalanced54.py
+    python3 -B checkbalanced54.py
+
+The first checks the recursions, four exact identities and thirty-six perturbations. The second uses SymPy 1.14.0 to reconstruct the coefficients in different coordinates and verify the interpolation and sphere factors. The third tests the operator identities on complex forms, including a nonzero projection onto the first lift space, and independently integrates the sphere averages by collecting monomials. The first and third require only the standard library.
+
+For the **balanced cases in 42 and 48 orbitals**:
 
     python3 -B verifybalanced48.py
     python3 -B replaybalanced48.py
