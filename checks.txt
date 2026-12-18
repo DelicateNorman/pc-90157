@@ -1777,3 +1777,16 @@ gap and missing-interval rejections 72
 Cauchy boundary and complement checks 96
 paired rows, determinant checks, cap differences, total corruptions 9896 336 132 192
 tangent signs and all common levels checked
+
+30 fermions, m=35 or 44..47
+python3 -B verifyprefix30.py
+records 34 multipliers, signs, cancellations, null, tangent, sector tests [28011, 12883, 3710, 96, 751, 38195]
+minimum margins, floors times 10^6: [145, 2381]
+python3 -B replayprefix30.py
+34 transfer records; multipliers, signs, coordinates, null and tangent leaves [28011, 12883, 3710, 96, 751]
+minimum margins, floors times 10^6: [145, 2381]
+python3 -B checkprefix30.py
+gap and missing-interval rejections 204
+Cauchy boundary and complement checks 651
+paired rows, determinant checks, cap differences, total corruptions 27992 952 374 616
+tangent signs and all common levels checked
