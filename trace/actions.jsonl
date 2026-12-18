@@ -8791,3 +8791,110 @@
 {"step": 12586, "utc": "2026-12-18T22:36:31.510Z", "event": "operation", "text": "Typeset the interval proof."}
 {"step": 12587, "utc": "2026-12-18T22:36:36.517Z", "event": "operation", "text": "Match both printed tables against the verifier outputs, including exact minima and all five sign counts."}
 {"step": 12588, "utc": "2026-12-18T22:36:41.065Z", "event": "operation", "text": "Read back the theorem, spectrum, both recursions and endpoint formulas."}
+{"step": 12589, "utc": "2026-12-18T22:38:00.982Z", "event": "operation", "text": "Probe the boundary of the earlier certificates and the effects of retaining finite removal bounds."}
+{"step": 12590, "utc": "2026-12-18T22:38:07.712Z", "event": "operation", "text": "Four cuts fail one step below the previous interval. Compare estimates on the residual mass."}
+{"step": 12591, "utc": "2026-12-18T22:38:18.043Z", "event": "operation", "text": "Inspect the scaling used for the earlier limiting equations."}
+{"step": 12592, "utc": "2026-12-18T22:38:20.921Z", "event": "operation", "text": "Compare finite and limiting search methods."}
+{"step": 12593, "utc": "2026-12-18T22:38:47.956Z", "event": "operation", "text": "Probe the earlier system at dimensions down to 70."}
+{"step": 12594, "utc": "2026-12-18T22:38:58.215Z", "event": "operation", "text": "The limiting simplification also fails at a known point. Compare the mass splits."}
+{"step": 12595, "utc": "2026-12-18T22:39:02.826Z", "event": "operation", "text": "Prepare a probe retaining every mixed-parity entry."}
+{"step": 12596, "utc": "2026-12-18T22:39:17.659Z", "event": "operation", "text": "Test this matrix in finite dimensions."}
+{"step": 12597, "utc": "2026-12-18T22:39:25.803Z", "event": "operation", "text": "The central test still fails at 1600."}
+{"step": 12598, "utc": "2026-12-18T22:39:29.586Z", "event": "operation", "text": "Inspect the scaling at the pivot and the diagonal congruences."}
+{"step": 12599, "utc": "2026-12-18T22:39:34.783Z", "event": "operation", "text": "Include the parity square root on the mixed entries."}
+{"step": 12600, "utc": "2026-12-18T22:39:50.317Z", "event": "operation", "text": "Test the corrected rescaling."}
+{"step": 12601, "utc": "2026-12-18T22:39:55.778Z", "event": "operation", "text": "The corrected middle cut now passes at 1600."}
+{"step": 12602, "utc": "2026-12-18T22:40:02.236Z", "event": "operation", "text": "Inspect the two contributions to the last cubic inequality."}
+{"step": 12603, "utc": "2026-12-18T22:40:09.005Z", "event": "operation", "text": "Prepare comparisons at different cutoffs and purity coefficients."}
+{"step": 12604, "utc": "2026-12-18T22:40:20.818Z", "event": "operation", "text": "Estimate the viable coefficients at the central cut."}
+{"step": 12605, "utc": "2026-12-18T22:40:31.108Z", "event": "operation", "text": "Check the linear dependence of the last row on the two parameters."}
+{"step": 12606, "utc": "2026-12-18T22:40:54.159Z", "event": "operation", "text": "Compare the estimates at half-dimensions 700 through 1600."}
+{"step": 12607, "utc": "2026-12-18T22:40:59.627Z", "event": "operation", "text": "Prepare a probe of the first mass in two cases at several proposed costs."}
+{"step": 12608, "utc": "2026-12-18T22:41:22.249Z", "event": "operation", "text": "Test several cutoffs, costs and starting dimensions."}
+{"step": 12609, "utc": "2026-12-18T22:41:28.410Z", "event": "operation", "text": "Compare trial results. Smaller costs need tighter controls."}
+{"step": 12610, "utc": "2026-12-18T22:41:45.764Z", "event": "operation", "text": "Probe close to the pair cap."}
+{"step": 12611, "utc": "2026-12-18T22:42:00.276Z", "event": "operation", "text": "Implement rational bounds on the residual trace and the finite single mode."}
+{"step": 12612, "utc": "2026-12-18T22:42:09.862Z", "event": "operation", "text": "Test four ranges of the rational estimate at cost 265."}
+{"step": 12612, "utc": "2026-12-18T22:42:11.080Z", "event": "result", "text": ["passed 800 311 91 12 0.009635173", "passed 1000 200 40 11 0.021953466"]}
+{"step": 12612, "utc": "2026-12-18T22:42:14.252Z", "event": "result", "text": ["passed 1200 173 18 11 0.000528338", "passed 1400 141 21 10 0.010872163"]}
+{"step": 12613, "utc": "2026-12-18T22:42:19.075Z", "event": "operation", "text": "Test the three intervening ranges at 265, then the interval 800 to 845 at 260 and 255, respectively. Both lower costs fail the attempted cover."}
+{"step": 12613, "utc": "2026-12-18T22:42:20.256Z", "event": "result", "text": ["passed 840 301 79 12 0.001449197"]}
+{"step": 12614, "utc": "2026-12-18T22:42:25.917Z", "event": "operation", "text": "Adapt the polynomial fit to the changed cost."}
+{"step": 12614, "utc": "2026-12-18T22:42:26.026Z", "event": "result", "text": ["passed 900 272 72 12 0.008195951", "passed 1100 174 16 11 0.00705615", "fail 800 845 15.69867711871083 15.700360823106683 3.5328643798828123 3.534793701171875", "fail 800 845 15.696993414314974 15.69867711871083 2.7804290771484377 2.7823583984375"]}
+{"step": 12615, "utc": "2026-12-18T22:42:29.030Z", "event": "operation", "text": "Fit the middle cut on the entire interval 800 to 1600."}
+{"step": 12616, "utc": "2026-12-18T22:42:44.058Z", "event": "operation", "text": "Check its off-grid margin."}
+{"step": 12616, "utc": "2026-12-18T22:42:46.115Z", "event": "result", "text": ["800 1600 2 AlmostSolved 0.02771309639511504 0.03617622152146076", "floor 8 0.027669115115101835 (859, 85)"]}
+{"step": 12617, "utc": "2026-12-18T22:42:56.745Z", "event": "operation", "text": "Assemble the five exact elimination jobs."}
+{"step": 12618, "utc": "2026-12-18T22:43:00.085Z", "event": "operation", "text": "Start recovering the integer certificates in sequence."}
+{"step": 12619, "utc": "2026-12-18T22:43:21.703Z", "event": "operation", "text": "Check both coordinate representations of the previous cost row."}
+{"step": 12620, "utc": "2026-12-18T22:43:39.352Z", "event": "operation", "text": "Implement the two corrections, data writer and initial controls."}
+{"step": 12621, "utc": "2026-12-18T22:43:53.344Z", "event": "operation", "text": "Implement the recursive cover and mass subcases."}
+{"step": 12622, "utc": "2026-12-18T22:44:35.992Z", "event": "operation", "text": "Implement an independent quadratic maximum test for the cost and collect the central signs."}
+{"step": 12622, "utc": "2026-12-18T22:44:36.049Z", "event": "result", "text": ["degree 275 292 1", "test 8 278 131 36539"]}
+{"step": 12623, "utc": "2026-12-18T22:44:46.937Z", "event": "operation", "text": "Complete the product replay with different intervals and rounding."}
+{"step": 12624, "utc": "2026-12-18T22:45:02.869Z", "event": "operation", "text": "Add corruption tests for the first mass, cover, and purity cost."}
+{"step": 12624, "utc": "2026-12-18T22:45:11.214Z", "event": "result", "text": ["800 1600 2 AlmostSolved 0.039840125067449605 0.13495304463821875", "floor 7 0.039840153461099266 (1600, 178)"]}
+{"step": 12625, "utc": "2026-12-18T22:45:29.370Z", "event": "operation", "text": "State the claim and derive the odd norm by fixing singles."}
+{"step": 12626, "utc": "2026-12-18T22:45:46.057Z", "event": "operation", "text": "Include the finite norm and the first-mode weight in the two recursions."}
+{"step": 12627, "utc": "2026-12-18T22:45:52.705Z", "event": "operation", "text": "Apply centering also in the low-purity case."}
+{"step": 12628, "utc": "2026-12-18T22:46:17.267Z", "event": "operation", "text": "Bound the remaining trace after excluding the first mode."}
+{"step": 12629, "utc": "2026-12-18T22:46:38.764Z", "event": "operation", "text": "Specify the mass splits, rounding directions and quadratic replay."}
+{"step": 12630, "utc": "2026-12-18T22:47:23.692Z", "event": "operation", "text": "Construct exact tests on coherent sectors and disjoint paired branches."}
+{"step": 12631, "utc": "2026-12-18T22:47:29.176Z", "event": "operation", "text": "Apply the interval signs to the changed row."}
+{"step": 12632, "utc": "2026-12-18T22:47:33.222Z", "event": "operation", "text": "Collect the 14/18 fit and signs."}
+{"step": 12632, "utc": "2026-12-18T22:47:38.738Z", "event": "result", "text": ["degree 303 322 1", "test 7 271 126 38672"]}
+{"step": 12633, "utc": "2026-12-18T22:47:58.666Z", "event": "operation", "text": "Write the reproduction and corruption tests into the draft."}
+{"step": 12634, "utc": "2026-12-18T22:48:03.034Z", "event": "operation", "text": "Compare all cutoffs, subdivisions and constants with the primary recursion."}
+{"step": 12635, "utc": "2026-12-18T22:48:15.950Z", "event": "operation", "text": "Prepare a cross-check of the printed proof data."}
+{"step": 12635, "utc": "2026-12-18T22:48:25.925Z", "event": "result", "text": ["800 1600 2 AlmostSolved 0.02151663244850585 0.3802188413576782", "floor 6 0.021516636056528163 (1600, 207)"]}
+{"step": 12636, "utc": "2026-12-18T22:49:03.972Z", "event": "operation", "text": "Collect the 12/20 signs."}
+{"step": 12636, "utc": "2026-12-18T22:49:04.080Z", "event": "result", "text": ["degree 241 262 1", "test 6 263 120 29403"]}
+{"step": 12637, "utc": "2026-12-18T22:49:37.817Z", "event": "operation", "text": "Check the original proposal and the two-particle theorem."}
+{"step": 12638, "utc": "2026-12-18T22:49:43.988Z", "event": "operation", "text": "Recheck the finite conjecture, the asymptotic theorem and all-state discussion matches."}
+{"step": 12639, "utc": "2026-12-18T22:49:49.612Z", "event": "operation", "text": "Check the acceptance of the problem proposal."}
+{"step": 12640, "utc": "2026-12-18T22:49:59.386Z", "event": "operation", "text": "Inspect the 10/22 signs."}
+{"step": 12640, "utc": "2026-12-18T22:49:59.583Z", "event": "result", "text": ["800 1600 2 AlmostSolved 0.028585177917048434 0.4038113130949828", "floor 5 0.028587173060996725 (800, np.int64(36))", "degree 195 218 1", "test 5 255 114 22706"]}
+{"step": 12641, "utc": "2026-12-18T22:50:24.513Z", "event": "operation", "text": "Check the catalogue entry and the submission form."}
+{"step": 12642, "utc": "2026-12-18T22:50:30.152Z", "event": "operation", "text": "Confirm the problem identifier and community reference."}
+{"step": 12643, "utc": "2026-12-18T22:50:35.110Z", "event": "operation", "text": "Check the community data and the last numerical fit."}
+{"step": 12643, "utc": "2026-12-18T22:50:40.124Z", "event": "result", "text": ["800 1600 2 Solved 0.020402165081648105 0.22220899252274898", "floor 4 0.020372951857636823 (976, 185)"]}
+{"step": 12644, "utc": "2026-12-18T22:50:50.699Z", "event": "operation", "text": "Collect the 8/24 polynomial check."}
+{"step": 12644, "utc": "2026-12-18T22:50:50.738Z", "event": "result", "text": ["degree 210 235 1", "test 4 241 102 21875"]}
+{"step": 12645, "utc": "2026-12-18T22:50:57.645Z", "event": "operation", "text": "Run both complete calculations from the two archives and the control routines."}
+{"step": 12645, "utc": "2026-12-18T22:50:58.325Z", "event": "result", "text": ["4 241 235"]}
+{"step": 12646, "utc": "2026-12-18T22:51:02.408Z", "event": "operation", "text": "Compare all five recovered degrees and sign counts."}
+{"step": 12647, "utc": "2026-12-18T22:51:07.757Z", "event": "operation", "text": "Collect the sector controls, the seven ranges and the 1909 high-purity cases."}
+{"step": 12647, "utc": "2026-12-18T22:51:12.773Z", "event": "result", "text": ["5 255 218", "6 263 262", "7 271 322", "8 278 292", "sectors, smaller bounds refuted, two active branches, Young tests 3157 319 132 396", "band 800 840 103 low 1854912658 boxes 311 splits 91 high 9635173", "band 840 900 100 low 1849913921 boxes 301 splits 79 high 1449197", "band 900 1000 98 low 1798288084 boxes 272 splits 72 high 8195951", "band 1000 1100 97 low 1776260117 boxes 200 splits 40 high 21953466", "band 1100 1200 95 low 1780506201 boxes 174 splits 16 high 7056150", "band 1200 1400 94 low 1701303412 boxes 173 splits 18 high 528338", "band 1400 1600 90 low 1748140793 boxes 141 splits 21 high 10872163", "weighted spectrum (1274, 1701303412, 1572, 1909, 528338)"]}
+{"step": 12648, "utc": "2026-12-18T22:51:22.094Z", "event": "operation", "text": "Assemble the two tables for the paper."}
+{"step": 12648, "utc": "2026-12-18T22:51:22.168Z", "event": "result", "text": ["4 (241, 102, 92, 49, 21875) degree 235 cleared degree bound 293", "5 (255, 114, 97, 49, 22706) degree 218 cleared degree bound 279"]}
+{"step": 12648, "utc": "2026-12-18T22:51:32.469Z", "event": "result", "text": ["6 (263, 120, 100, 49, 29403) degree 262 cleared degree bound 322", "7 (271, 126, 102, 49, 38672) degree 322 cleared degree bound 379"]}
+{"step": 12649, "utc": "2026-12-18T22:51:37.004Z", "event": "operation", "text": "Collect the raw identities and the independent quadratic verification."}
+{"step": 12649, "utc": "2026-12-18T22:51:45.517Z", "event": "result", "text": ["8 (278, 131, 104, 49, 36539) degree 292 cleared degree bound 346", "polynomials, blocks, zero coordinates, scalar tests, sign matrices [1308, 593, 495, 245, 149195]", "quadratic 800 820 102 339 3270083944", "quadratic 820 860 101 345 5322241670", "quadratic 860 910 99 306 15854081807", "quadratic 910 980 98 321 4916662533", "quadratic 980 1060 96 281 24779581390", "quadratic 1060 1160 95 247 311924046", "quadratic 1160 1290 93 218 14071011816", "quadratic 1290 1440 91 191 30250705919", "quadratic 1440 1600 90 166 6423549159", "independent moment test (1638, 1761699358283, 2414, 311924046)"]}
+{"step": 12650, "utc": "2026-12-18T22:51:51.317Z", "event": "operation", "text": "Record the independent minima and the nine ranges."}
+{"step": 12651, "utc": "2026-12-18T22:52:01.229Z", "event": "operation", "text": "Recheck the subcase boundaries and endpoint formulas in the proof."}
+{"step": 12652, "utc": "2026-12-18T22:52:30.436Z", "event": "operation", "text": "Collect the 8/24 check in transfer coordinates."}
+{"step": 12652, "utc": "2026-12-18T22:52:30.786Z", "event": "result", "text": ["4 21875 37260"]}
+{"step": 12653, "utc": "2026-12-18T22:53:23.591Z", "event": "operation", "text": "Inspect the 10/22 check in transfer coordinates."}
+{"step": 12653, "utc": "2026-12-18T22:53:23.641Z", "event": "result", "text": ["5 22706 39285"]}
+{"step": 12654, "utc": "2026-12-18T22:54:22.560Z", "event": "operation", "text": "Collect the 12/20 checks and prepare a separate note on a possible projection bound not used here."}
+{"step": 12654, "utc": "2026-12-18T22:54:22.649Z", "event": "result", "text": ["6 29403 40500"]}
+{"step": 12655, "utc": "2026-12-18T22:54:35.007Z", "event": "operation", "text": "Prepare a probe for smaller dimensions."}
+{"step": 12656, "utc": "2026-12-18T22:54:48.365Z", "event": "operation", "text": "Write separate controls for the proposed projection bound."}
+{"step": 12657, "utc": "2026-12-18T22:55:22.961Z", "event": "operation", "text": "Confirm the preceding proofs at the referenced commits and collect 14/18 signs and transfer checks."}
+{"step": 12657, "utc": "2026-12-18T22:55:23.050Z", "event": "result", "text": ["7 38672 41310"]}
+{"step": 12658, "utc": "2026-12-18T22:55:32.790Z", "event": "operation", "text": "Review both tables, all constants, and the quadratic minimum test."}
+{"step": 12659, "utc": "2026-12-18T22:55:42.265Z", "event": "operation", "text": "Clarify the restricted two-form in the odd case and the Hilbert-Schmidt trace estimate."}
+{"step": 12660, "utc": "2026-12-18T22:56:05.244Z", "event": "operation", "text": "Check the middle cut and 200475 independent transfer coordinates. Check the mass-partition controls."}
+{"step": 12660, "utc": "2026-12-18T22:56:23.259Z", "event": "result", "text": ["8 36539 42120", "405 nodes per cut; coefficient matrices, transfer checks 149195 200475", "range and partition rejections 18", "4 trial 2410"]}
+{"step": 12661, "utc": "2026-12-18T22:56:32.245Z", "event": "operation", "text": "Confirm the first 41 polynomial rejections."}
+{"step": 12661, "utc": "2026-12-18T22:56:32.411Z", "event": "result", "text": ["cap [40, 980] rejections 41"]}
+{"step": 12661, "utc": "2026-12-18T22:56:39.492Z", "event": "result", "text": ["5 trial 2550"]}
+{"step": 12662, "utc": "2026-12-18T22:56:44.141Z", "event": "operation", "text": "Collect paired and corruption checks at 8/24 and 10/22."}
+{"step": 12662, "utc": "2026-12-18T22:56:51.655Z", "event": "result", "text": ["6 trial 2630"]}
+{"step": 12663, "utc": "2026-12-18T22:56:57.615Z", "event": "operation", "text": "Inspect paired and negative controls for 12/20."}
+{"step": 12663, "utc": "2026-12-18T22:57:07.128Z", "event": "result", "text": ["7 trial 2710"]}
+{"step": 12664, "utc": "2026-12-18T22:57:11.453Z", "event": "operation", "text": "Confirm all five groups of 41 rejections."}
+{"step": 12664, "utc": "2026-12-18T22:57:24.790Z", "event": "result", "text": ["8 trial 2780"]}
+{"step": 12665, "utc": "2026-12-18T22:57:28.508Z", "event": "operation", "text": "Typeset the interval proof."}
+{"step": 12666, "utc": "2026-12-18T22:57:35.542Z", "event": "operation", "text": "Check eight pages, both printed tables and exact minima against the independent outputs."}
+{"step": 12667, "utc": "2026-12-18T22:57:39.560Z", "event": "operation", "text": "Reconcile the cap tests, paired counts and 223 rejections."}

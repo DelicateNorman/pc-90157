@@ -1932,3 +1932,51 @@ cap [40, 980] rejections 38
 cap [40, 980] rejections 38
 python3 -B checkfinite32.py
 sharp step tests, stronger factors refuted, active subsets, normalizations 341 319 154 165
+
+32 fermions in every even dimension from 1600 onward
+python3 -B verifybridge32.py
+band 800 840 103 low 1854912658 boxes 311 splits 91 high 9635173
+band 840 900 100 low 1849913921 boxes 301 splits 79 high 1449197
+band 900 1000 98 low 1798288084 boxes 272 splits 72 high 8195951
+band 1000 1100 97 low 1776260117 boxes 200 splits 40 high 21953466
+band 1100 1200 95 low 1780506201 boxes 174 splits 16 high 7056150
+band 1200 1400 94 low 1701303412 boxes 173 splits 18 high 528338
+band 1400 1600 90 low 1748140793 boxes 141 splits 21 high 10872163
+weighted spectrum (1274, 1701303412, 1572, 1909, 528338)
+4 (241, 102, 92, 49, 21875) degree 235 cleared degree bound 293
+5 (255, 114, 97, 49, 22706) degree 218 cleared degree bound 279
+6 (263, 120, 100, 49, 29403) degree 262 cleared degree bound 322
+7 (271, 126, 102, 49, 38672) degree 322 cleared degree bound 379
+8 (278, 131, 104, 49, 36539) degree 292 cleared degree bound 346
+polynomials, blocks, zero coordinates, scalar tests, sign matrices [1308, 593, 495, 245, 149195]
+python3 -B replaybridge32.py
+quadratic 800 820 102 339 3270083944
+quadratic 820 860 101 345 5322241670
+quadratic 860 910 99 306 15854081807
+quadratic 910 980 98 321 4916662533
+quadratic 980 1060 96 281 24779581390
+quadratic 1060 1160 95 247 311924046
+quadratic 1160 1290 93 218 14071011816
+quadratic 1290 1440 91 191 30250705919
+quadratic 1440 1600 90 166 6423549159
+independent moment test (1638, 1761699358283, 2414, 311924046)
+4 21875 37260
+5 22706 39285
+6 29403 40500
+7 38672 41310
+8 36539 42120
+405 nodes per cut; coefficient matrices, transfer checks 149195 200475
+python3 -B checkbridge32.py
+range and partition rejections 18
+4 trial 2410
+cap [40, 980] rejections 41
+5 trial 2550
+cap [40, 980] rejections 41
+6 trial 2630
+cap [40, 980] rejections 41
+7 trial 2710
+cap [40, 980] rejections 41
+8 trial 2780
+cap [40, 980] rejections 41
+python3 -B checkbridgebounds.py
+sectors, smaller bounds refuted, two active branches, Young tests 3157 319 132 396
