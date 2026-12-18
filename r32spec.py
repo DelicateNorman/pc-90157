@@ -34,9 +34,8 @@ def test_signs(d,vec):
 
 
 
-def blocks(cut,m,ordinary=False):
+def blocks(cut,m,ordinary=False,*,edge=R(27,10),price=300):
     k=16-cut
-    edge=R(27,10)
     caps=[R(j*(m-j+1),m) for j in (m-cut,m-k,16,cut,k,m-16)]
     if not ordinary:caps[2]-=R(330,m*m)
     c=(cut,k,m-16)
@@ -220,7 +219,7 @@ def blocks(cut,m,ordinary=False):
     p=R(240,m*(m-1))
     yield 1,[unit*((caps[2]-p)**2*(caps[2]-edge)+p*p*edge*C(n,2)-(2*edge*p+p*p)*496)
              +times(d[2],d[2])*(edge+2*p)-sandwich(d[2],d[2])
-             +(T(2,2,1)+unit*(32-b[2]-R(512,m)))*300]
+             +(T(2,2,1)+unit*(32-b[2]-R(512,m)))*price]
 
 def value(p,x):
     y=Z(0)

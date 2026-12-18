@@ -1980,3 +1980,34 @@ cap [40, 980] rejections 41
 cap [40, 980] rejections 41
 python3 -B checkbridgebounds.py
 sectors, smaller bounds refuted, two active branches, Young tests 3157 319 132 396
+
+32 fermions in every even dimension from 700 onward
+python3 -B verifysplit32.py
+conditional excess (309, 2, 717642893)
+4 plain (241, 102, 92, 49, 22283) degree 239 cleared degree bound 297
+5 plain (255, 114, 97, 49, 23960) degree 229 cleared degree bound 290
+6 plain (263, 120, 100, 49, 26283) degree 236 cleared degree bound 296
+7 plain (271, 126, 102, 49, 37286) degree 311 cleared degree bound 368
+8 high (278, 131, 104, 49, 31823) degree 256 cleared degree bound 310
+8 low (278, 131, 104, 49, 40862) degree 325 cleared degree bound 379
+polynomials, blocks, zero coordinates, scalar tests, sign matrices [1586, 724, 599, 294, 182497]
+python3 -B replaysplit32.py
+independent moment test (309, 2, 3158649913481)
+4 plain 22283 41492
+5 plain 23960 43747
+6 plain 26283 45100
+7 plain 37286 46002
+8 high 31823 46904
+8 low 40862 46904
+451 dimensions per system; coefficient matrices, transfer checks 182497 270149
+python3 -B checksplit32.py
+count rejections 2
+4 plain trial 2410 cap [40, 980] rejections 40
+5 plain trial 2550 cap [40, 980] rejections 40
+6 plain trial 2630 cap [40, 980] rejections 40
+7 plain trial 2710 cap [40, 980] rejections 40
+8 high trial 2780 cap [40, 980] rejections 46
+8 low trial 2780 cap [40, 980] rejections 43
+paired entries, corruptions including counts 15860 251
+python3 -B checksplitstates.py
+threshold equalities, perturbations, ordinary cap controls, subsets 7 14 10 13

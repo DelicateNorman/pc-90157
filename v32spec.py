@@ -9,7 +9,7 @@ from pathlib import Path
 from verifymiddle66 import K, P, R, m, C, Row, one, positive
 
 
-def system(r,ordinary=False):
+def system(r,ordinary=False,*,edge=K(27,10),price=300):
     k=16-r
     N=2*m
     j=(r,k,m-16)
@@ -187,10 +187,9 @@ def system(r,ordinary=False):
                 sub(lambda i,l:D(a,i,l)*ratio-L3(i,l,u+1))
 
     cap=limits[2]
-    edge=K(27,10)
     z=cols[3]
     row=sum((gram(i,l)*edge-D(2,i,l))*(x*y) for i,x in z.items() for l,y in z.items())
-    row=row+(T(2,2,1)-one*K(2*j[2]**2,m))*300
+    row=row+(T(2,2,1)-one*K(2*j[2]**2,m))*price
     block(1,lambda i,l:row+one*((cap-K(240,m*(m-1)))**2*(cap-edge)))
     return rows,sizes
 

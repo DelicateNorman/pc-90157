@@ -2,11 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 1,600 orbitals onward
+## 32 fermions from 700 orbitals onward
+
+[Proof](split32.pdf) · [source](split32.md) · [data 4–6](split32a.json.gz) · [data 7 and 8](split32b.json.gz) · [symbolic check](verifysplit32.py) · [independent replay](replaysplit32.py) · [controls](checksplit32.py) · [boundary states](checksplitstates.py)
+
+For 32 fermions, every even cut satisfies the sharp Yang bound in **every even dimension from 700 on**, with the normalized pairing powers as the only maximizers up to phase and orbital unitaries. The result applies to arbitrary complex unit states. The new proof covers $350\le m\le800$, overlapping [the preceding result](bridge32.pdf) at the right endpoint. With earlier work this covers $17\le m\le27$, $56\le m\le69$ and $m\ge350$. The gaps at 32 particles are $28\le m\le55$ and $70\le m\le349$.
+
+For the central cut we separate the cases above and below a threshold of 1/100 in centered one-body purity, including the boundary in the low case. At low purity a [conditional excess estimate](splitmoment32.py) brings the spectral cutoff down to 8/5. A [second calculation](replaysplitmoment32.py) uses centered projections and products of earlier bounds. The six systems use 1,586 polynomials. Both checks cover 182,497 coefficient matrices, with 599 identities checked symbolically and 270,149 coordinates checked independently in all 451 dimensions.
+
+Run in this directory with assertions enabled, Python 3.10+, python-flint and preferably gmpy2. Keep the earlier files for imports and the data compressed.
+
+~~~sh
+python3 -B verifysplit32.py
+python3 -B replaysplit32.py
+python3 -B checksplit32.py
+python3 -B checksplitstates.py
+~~~
+
+## Earlier threshold of 1,600 orbitals
 
 [Proof](bridge32.pdf) · [source](bridge32.md) · [data 4–6](bridge32a.json.gz) · [data 7–8](bridge32b.json.gz) · [polynomial check](verifybridge32.py) · [transfer replay](replaybridge32.py) · [controls](checkbridge32.py) · [sector tests](checkbridgebounds.py)
 
-For 32 fermions the sharp Yang bound and all equality cases hold at every even cut in **every even dimension from 1,600 on**. The proof applies to complex unit states with no pairing assumption. It covers $800\le m\le1600$, overlapping the [preceding result](window32.pdf) at the right endpoint and adding 800 dimensions. The combined all-cut result at 32 particles covers $17\le m\le27$, $56\le m\le69$ and $m\ge800$. The gaps are $28\le m\le55$ and $70\le m\le799$.
+For 32 fermions the sharp Yang bound and all equality cases hold at every even cut in **every even dimension from 1,600 on**. The proof applies to complex unit states with no pairing assumption. It covers $800\le m\le1600$, overlapping the [preceding result](window32.pdf) at the right endpoint and adding 800 dimensions. The new proof above extends this range.
 
 The [moment calculation](bridgemoment32.py) retains finite norm bounds for single removals and subtracts the leading contribution from the initial mass budget, lowering the purity correction to 265. The [independent calculation](replaybridgemoment32.py) tests a quadratic at its minimum over each interval. The polynomial argument checks 495 symbolic identities in the raw traces and 149,195 coefficient matrices for positive definiteness. It also reconstructs 200,475 transfer coordinates at 405 points per cut.
 

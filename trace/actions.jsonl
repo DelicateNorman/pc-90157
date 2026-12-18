@@ -8898,3 +8898,117 @@
 {"step": 12665, "utc": "2026-12-18T22:57:28.508Z", "event": "operation", "text": "Typeset the interval proof."}
 {"step": 12666, "utc": "2026-12-18T22:57:35.542Z", "event": "operation", "text": "Check eight pages, both printed tables and exact minima against the independent outputs."}
 {"step": 12667, "utc": "2026-12-18T22:57:39.560Z", "event": "operation", "text": "Reconcile the cap tests, paired counts and 223 rejections."}
+{"step": 12668, "utc": "2026-12-18T22:59:00.014Z", "event": "operation", "text": "Check projection inequalities on disjoint branches and probe smaller dimensions."}
+{"step": 12668, "utc": "2026-12-18T22:59:02.195Z", "event": "result", "text": ["states, projections 279 3348"]}
+{"step": 12669, "utc": "2026-12-18T22:59:06.701Z", "event": "operation", "text": "Collect remaining diagnostic points."}
+{"step": 12670, "utc": "2026-12-18T23:00:02.530Z", "event": "operation", "text": "Review the current interval, open ranges and the proposed subspace restriction."}
+{"step": 12671, "utc": "2026-12-18T23:00:09.999Z", "event": "operation", "text": "Inspect the earlier finite proofs, purity split and moment tests."}
+{"step": 12672, "utc": "2026-12-18T23:00:15.679Z", "event": "operation", "text": "Review the diagonal reduction and earlier experiments with repeated inputs."}
+{"step": 12673, "utc": "2026-12-18T23:00:28.222Z", "event": "operation", "text": "Review the order-two and higher rows."}
+{"step": 12674, "utc": "2026-12-18T23:00:42.819Z", "event": "operation", "text": "Look for existing restrictions relating purity and pair eigenvalues."}
+{"step": 12675, "utc": "2026-12-18T23:00:54.424Z", "event": "operation", "text": "Inspect the source on the leading-order result, the topic status and the current form."}
+{"step": 12676, "utc": "2026-12-18T23:01:07.903Z", "event": "operation", "text": "Check the scope of the correlational estimate for a pair eigenvector."}
+{"step": 12677, "utc": "2026-12-18T23:01:27.074Z", "event": "operation", "text": "Examine the unresolved cases of the projection probe."}
+{"step": 12678, "utc": "2026-12-18T23:02:07.544Z", "event": "operation", "text": "Test two modes with different weights."}
+{"step": 12679, "utc": "2026-12-18T23:02:44.478Z", "event": "operation", "text": "Compare successive costs in selected unresolved cases."}
+{"step": 12680, "utc": "2026-12-18T23:03:00.466Z", "event": "operation", "text": "Test separating the remaining spectrum at another threshold."}
+{"step": 12681, "utc": "2026-12-18T23:03:21.021Z", "event": "operation", "text": "Use this separation for the action at each degree."}
+{"step": 12682, "utc": "2026-12-18T23:03:55.396Z", "event": "operation", "text": "Test successive intervals of the initial removal mass."}
+{"step": 12683, "utc": "2026-12-18T23:04:15.767Z", "event": "operation", "text": "Compare the moment bounds with the last cubic row and finite search."}
+{"step": 12684, "utc": "2026-12-18T23:04:28.720Z", "event": "operation", "text": "Inspect the trial coordinates at the central cut."}
+{"step": 12685, "utc": "2026-12-18T23:04:38.473Z", "event": "operation", "text": "Check how the one-body traces were eliminated."}
+{"step": 12686, "utc": "2026-12-18T23:04:47.870Z", "event": "operation", "text": "Recover the centered purity from the two mixed traces."}
+{"step": 12687, "utc": "2026-12-18T23:04:54.224Z", "event": "operation", "text": "Examine the corrected diagnostic output."}
+{"step": 12688, "utc": "2026-12-18T23:05:06.669Z", "event": "operation", "text": "Try optimizing the centered purity subject to the existing constraints at cutoff five."}
+{"step": 12689, "utc": "2026-12-18T23:05:12.765Z", "event": "operation", "text": "Compare those estimates with the original search."}
+{"step": 12690, "utc": "2026-12-18T23:05:21.359Z", "event": "operation", "text": "Test a conditional excess bound near zero centered purity."}
+{"step": 12691, "utc": "2026-12-18T23:05:30.748Z", "event": "operation", "text": "Check the matrix system at cutoff 8/5 and zero additive cost."}
+{"step": 12692, "utc": "2026-12-18T23:05:48.147Z", "event": "operation", "text": "Check the solved cases, transfer conventions and cap signs."}
+{"step": 12693, "utc": "2026-12-18T23:06:04.539Z", "event": "operation", "text": "Test the opposite branch by using a lower purity bound at cutoff five."}
+{"step": 12694, "utc": "2026-12-18T23:06:11.770Z", "event": "operation", "text": "Check the normalization of the constant row under rescaling."}
+{"step": 12695, "utc": "2026-12-18T23:06:18.682Z", "event": "operation", "text": "Compare the central and adjacent cases."}
+{"step": 12696, "utc": "2026-12-18T23:06:26.475Z", "event": "operation", "text": "Implement the two conditional systems alongside the four plain ones."}
+{"step": 12697, "utc": "2026-12-18T23:06:44.253Z", "event": "operation", "text": "Test the low-purity calculation by rational arithmetic on 350 to 800."}
+{"step": 12698, "utc": "2026-12-18T23:06:53.570Z", "event": "operation", "text": "Start recovery of the six polynomial systems."}
+{"step": 12699, "utc": "2026-12-18T23:07:06.596Z", "event": "operation", "text": "Review the paired spectrum control, including the exceptional high-purity row."}
+{"step": 12700, "utc": "2026-12-18T23:07:17.193Z", "event": "operation", "text": "Inspect the central low-purity fit."}
+{"step": 12700, "utc": "2026-12-18T23:07:22.206Z", "event": "result", "text": ["350 800 2 AlmostSolved 0.030718929318940404 0.038933729988507165", "floor 8 0.03071893400932615 (350, np.int64(28))"]}
+{"step": 12701, "utc": "2026-12-18T23:07:31.589Z", "event": "operation", "text": "Compare last-row constructions in raw and complementary coordinates."}
+{"step": 12702, "utc": "2026-12-18T23:07:36.795Z", "event": "operation", "text": "Check centering and the two-body lift in both systems."}
+{"step": 12703, "utc": "2026-12-18T23:08:08.318Z", "event": "operation", "text": "Prepare optional edge and price parameters, keeping the earlier defaults."}
+{"step": 12704, "utc": "2026-12-18T23:08:37.845Z", "event": "operation", "text": "Implement the six-system data format and symbolic verification."}
+{"step": 12705, "utc": "2026-12-18T23:08:53.592Z", "event": "operation", "text": "Set up reversed homogeneous Horner and a transfer replay on all 451 dimensions."}
+{"step": 12705, "utc": "2026-12-18T23:09:10.773Z", "event": "result", "text": ["degree 308 325 1"]}
+{"step": 12706, "utc": "2026-12-18T23:09:24.826Z", "event": "operation", "text": "Implement the conditional recursion and inspect the 40862 low-case signs."}
+{"step": 12706, "utc": "2026-12-18T23:09:24.911Z", "event": "result", "text": ["test 8 278 131 40862"]}
+{"step": 12707, "utc": "2026-12-18T23:09:39.181Z", "event": "operation", "text": "Implement a second calculation with centered projections and a dyadic grid."}
+{"step": 12707, "utc": "2026-12-18T23:09:39.264Z", "event": "result", "text": ["350 800 2 AlmostSolved 0.027061030130429303 1.9130985287127504", "floor 8 0.026999812785905297 (668, 142)"]}
+{"step": 12708, "utc": "2026-12-18T23:09:45.138Z", "event": "operation", "text": "Inspect the high-purity fit."}
+{"step": 12709, "utc": "2026-12-18T23:10:13.703Z", "event": "operation", "text": "Add wrong branch and boundary checks and a corruption preserving both endpoint signs."}
+{"step": 12710, "utc": "2026-12-18T23:10:24.203Z", "event": "operation", "text": "Check that each branch test changes the intended row."}
+{"step": 12711, "utc": "2026-12-18T23:10:36.929Z", "event": "operation", "text": "Prepare a comparison with the previous default formulas."}
+{"step": 12712, "utc": "2026-12-18T23:10:52.618Z", "event": "operation", "text": "State the theorem and the two conditional systems. Inspect the high-case signs."}
+{"step": 12712, "utc": "2026-12-18T23:10:52.703Z", "event": "result", "text": ["degree 239 256 1", "test 8 278 131 31823"]}
+{"step": 12713, "utc": "2026-12-18T23:11:07.061Z", "event": "operation", "text": "Derive the conditional chord and centered cost bounds."}
+{"step": 12714, "utc": "2026-12-18T23:11:13.532Z", "event": "operation", "text": "Check the high-case recovery and next fit."}
+{"step": 12714, "utc": "2026-12-18T23:11:18.546Z", "event": "result", "text": ["350 800 2 AlmostSolved 0.027811345455306568 0.1411607713976417", "floor 7 0.027737815117859617 (679, 178)"]}
+{"step": 12715, "utc": "2026-12-18T23:11:25.622Z", "event": "operation", "text": "Look for paired examples near the boundary."}
+{"step": 12716, "utc": "2026-12-18T23:11:49.544Z", "event": "operation", "text": "Implement exact boundary states and perturbations on either side."}
+{"step": 12717, "utc": "2026-12-18T23:12:04.369Z", "event": "operation", "text": "State the ordered-word calculation and both recursions."}
+{"step": 12718, "utc": "2026-12-18T23:12:14.792Z", "event": "operation", "text": "Check the rounding rules and independent product expansion."}
+{"step": 12719, "utc": "2026-12-18T23:12:37.335Z", "event": "operation", "text": "Specify all row changes and interval sign conventions."}
+{"step": 12720, "utc": "2026-12-18T23:12:52.087Z", "event": "operation", "text": "Document reproduction, controls and the exact purity at the boundary."}
+{"step": 12720, "utc": "2026-12-18T23:13:10.105Z", "event": "result", "text": ["degree 292 311 1"]}
+{"step": 12721, "utc": "2026-12-18T23:13:24.075Z", "event": "operation", "text": "Collect the 14/18 certificate and signs."}
+{"step": 12721, "utc": "2026-12-18T23:13:29.090Z", "event": "result", "text": ["test 7 271 126 37286"]}
+{"step": 12721, "utc": "2026-12-18T23:13:50.814Z", "event": "result", "text": ["350 800 2 AlmostSolved 0.043849661029863055 0.44913351534090035", "floor 6 0.043849770221199895 (800, 256)"]}
+{"step": 12722, "utc": "2026-12-18T23:14:21.442Z", "event": "operation", "text": "Compare the 12/20 signs and prepare an audit of the printed tables."}
+{"step": 12722, "utc": "2026-12-18T23:14:21.679Z", "event": "result", "text": ["degree 215 236 1", "test 6 263 120 26283"]}
+{"step": 12723, "utc": "2026-12-18T23:14:34.030Z", "event": "operation", "text": "Check the official question, submission and finite versus asymptotic statements."}
+{"step": 12724, "utc": "2026-12-18T23:14:40.604Z", "event": "operation", "text": "Check community data and alternate problem numbering."}
+{"step": 12724, "utc": "2026-12-18T23:14:41.203Z", "event": "result", "text": ["350 800 2 AlmostSolved 0.04730221335678781 0.4448717046074264", "floor 5 0.04730142035374904 (778, 248)"]}
+{"step": 12725, "utc": "2026-12-18T23:15:10.829Z", "event": "operation", "text": "Collect the 10/22 signs and prepare the main result statement."}
+{"step": 12725, "utc": "2026-12-18T23:15:10.916Z", "event": "result", "text": ["degree 206 229 1", "test 5 255 114 23960"]}
+{"step": 12725, "utc": "2026-12-18T23:15:21.364Z", "event": "result", "text": ["350 800 2 AlmostSolved 0.013138279475923616 0.14386136194104499", "floor 4 0.013119930245229353 (438, np.int64(30))"]}
+{"step": 12726, "utc": "2026-12-18T23:15:28.719Z", "event": "operation", "text": "Inspect the last numerical fit."}
+{"step": 12727, "utc": "2026-12-18T23:15:50.665Z", "event": "operation", "text": "Collect the 8/24 polynomial recovery."}
+{"step": 12727, "utc": "2026-12-18T23:15:56.740Z", "event": "result", "text": ["degree 214 239 1", "test 4 241 102 22283"]}
+{"step": 12728, "utc": "2026-12-18T23:16:01.153Z", "event": "operation", "text": "Confirm all six sign counts and check replies."}
+{"step": 12729, "utc": "2026-12-18T23:16:06.319Z", "event": "operation", "text": "Check defaults, assemble both archives and start the full verification."}
+{"step": 12729, "utc": "2026-12-18T23:16:07.497Z", "event": "result", "text": ["4 plain 241 239"]}
+{"step": 12729, "utc": "2026-12-18T23:16:14.680Z", "event": "result", "text": ["5 plain 255 229", "6 plain 263 236", "7 plain 271 311", "8 high 278 256"]}
+{"step": 12730, "utc": "2026-12-18T23:16:19.421Z", "event": "operation", "text": "Collect the boundary examples and the primary count minimum."}
+{"step": 12730, "utc": "2026-12-18T23:16:24.442Z", "event": "result", "text": ["8 low 278 325", "threshold equalities, perturbations, ordinary cap controls, subsets 7 14 10 13", "conditional excess (309, 2, 717642893)", "4 plain (241, 102, 92, 49, 22283) degree 239 cleared degree bound 297"]}
+{"step": 12730, "utc": "2026-12-18T23:16:30.336Z", "event": "result", "text": ["5 plain (255, 114, 97, 49, 23960) degree 229 cleared degree bound 290"]}
+{"step": 12730, "utc": "2026-12-18T23:16:37.359Z", "event": "result", "text": ["6 plain (263, 120, 100, 49, 26283) degree 236 cleared degree bound 296", "7 plain (271, 126, 102, 49, 37286) degree 311 cleared degree bound 368"]}
+{"step": 12731, "utc": "2026-12-18T23:16:52.219Z", "event": "operation", "text": "Collect 599 symbolic identities and 182497 sign matrices."}
+{"step": 12731, "utc": "2026-12-18T23:16:52.275Z", "event": "result", "text": ["8 high (278, 131, 104, 49, 31823) degree 256 cleared degree bound 310", "8 low (278, 131, 104, 49, 40862) degree 325 cleared degree bound 379", "polynomials, blocks, zero coordinates, scalar tests, sign matrices [1586, 724, 599, 294, 182497]"]}
+{"step": 12731, "utc": "2026-12-18T23:16:58.021Z", "event": "result", "text": ["count rejections 2"]}
+{"step": 12732, "utc": "2026-12-18T23:17:03.409Z", "event": "operation", "text": "Inspect the first two groups of paired and corruption checks."}
+{"step": 12732, "utc": "2026-12-18T23:17:15.422Z", "event": "result", "text": ["4 plain trial 2410 cap [40, 980] rejections 40", "5 plain trial 2550 cap [40, 980] rejections 40"]}
+{"step": 12732, "utc": "2026-12-18T23:17:40.891Z", "event": "result", "text": ["6 plain trial 2630 cap [40, 980] rejections 40"]}
+{"step": 12732, "utc": "2026-12-18T23:17:57.506Z", "event": "result", "text": ["7 plain trial 2710 cap [40, 980] rejections 40"]}
+{"step": 12733, "utc": "2026-12-18T23:18:05.082Z", "event": "operation", "text": "Confirm the 46 high-case rejections."}
+{"step": 12733, "utc": "2026-12-18T23:18:13.096Z", "event": "result", "text": ["8 high trial 2780 cap [40, 980] rejections 46"]}
+{"step": 12734, "utc": "2026-12-18T23:18:32.178Z", "event": "operation", "text": "Check all 251 rejections and the dyadic recursion."}
+{"step": 12734, "utc": "2026-12-18T23:18:32.245Z", "event": "result", "text": ["8 low trial 2780 cap [40, 980] rejections 43", "paired entries, corruptions including counts 15860 251", "independent moment test (309, 2, 3158649913481)"]}
+{"step": 12735, "utc": "2026-12-18T23:18:39.493Z", "event": "operation", "text": "Record the count minima and prepare a separate probe of stronger caps for future work."}
+{"step": 12736, "utc": "2026-12-18T23:19:32.389Z", "event": "operation", "text": "Collect 451 checks for 8/24."}
+{"step": 12736, "utc": "2026-12-18T23:19:32.596Z", "event": "result", "text": ["4 plain 22283 41492"]}
+{"step": 12737, "utc": "2026-12-18T23:19:51.864Z", "event": "operation", "text": "Clarify selection of the maximal cut before imposing a purity condition."}
+{"step": 12738, "utc": "2026-12-18T23:20:18.361Z", "event": "operation", "text": "Inspect 10/22 and earlier repeated-input experiments."}
+{"step": 12738, "utc": "2026-12-18T23:20:18.416Z", "event": "result", "text": ["5 plain 23960 43747"]}
+{"step": 12739, "utc": "2026-12-18T23:21:01.401Z", "event": "operation", "text": "Collect 12/20 checks and revisit the overlap inequalities."}
+{"step": 12739, "utc": "2026-12-18T23:21:01.456Z", "event": "result", "text": ["6 plain 26283 45100"]}
+{"step": 12740, "utc": "2026-12-18T23:21:10.752Z", "event": "operation", "text": "Explore cap choices beyond this result."}
+{"step": 12741, "utc": "2026-12-18T23:22:16.358Z", "event": "operation", "text": "Collect 14/18 checks."}
+{"step": 12741, "utc": "2026-12-18T23:22:16.410Z", "event": "result", "text": ["7 plain 37286 46002"]}
+{"step": 12742, "utc": "2026-12-18T23:23:10.154Z", "event": "operation", "text": "Collect the 16/16 high-purity calculation."}
+{"step": 12742, "utc": "2026-12-18T23:23:10.204Z", "event": "result", "text": ["8 high 31823 46904"]}
+{"step": 12743, "utc": "2026-12-18T23:23:17.645Z", "event": "operation", "text": "Restrict a separate exploratory projection argument to commuting inputs. This is not used in the proof."}
+{"step": 12744, "utc": "2026-12-18T23:24:07.855Z", "event": "operation", "text": "Prepare an alternative estimate for future testing."}
+{"step": 12745, "utc": "2026-12-18T23:24:14.180Z", "event": "operation", "text": "Verify the 16/16 low case, all 270149 coordinates and 182497 coefficient matrices."}
+{"step": 12745, "utc": "2026-12-18T23:24:20.177Z", "event": "result", "text": ["8 low 40862 46904", "451 dimensions per system; coefficient matrices, transfer checks 182497 270149"]}
+{"step": 12746, "utc": "2026-12-18T23:24:30.114Z", "event": "operation", "text": "Typeset the interval proof."}
+{"step": 12747, "utc": "2026-12-18T23:24:37.529Z", "event": "operation", "text": "Check six PDF pages and reconcile the printed counts with the independent outputs."}
+{"step": 12748, "utc": "2026-12-18T23:24:43.310Z", "event": "operation", "text": "Check the strict row and cutoff assignments at the threshold and the two scaled minima."}
