@@ -757,3 +757,16 @@ rotated partner 2 9/5
 rotated partner 3 25/7
 
 All eight balanced inputs, even and odd dimensions, values and both traces checked against the PDF. Deficit and endpoints agree.
+
+terms, cubic zeros, weight columns: 88 35 42
+maximum in each block: [714836184292571145328, 8584717506138664335725, 3075593324128741793503, 639219616525513622659, -924759710185443003559, -371673846493125370286]
+upper bound: -10553282892932978596166322/928625
+
+Independent polynomial division, six block offsets and final result: -10553282892932978596166322/928625
+
+Noncommuting triple: real trace invariant; ordered trace pair (19990237, 208302)
+All six orders: nonreal norming, 378 columns each, including zero creation.
+Paired trial: 168/13 traces: [8008, 18564, 646646]
+Rejected: 83 sign or diagonal failures, 35 cubic failures and a false final bound.
+
+Four pages: traces, both orders, dimensions and exact sign checked. -10553282892932978596166322/928625

@@ -1,4 +1,4 @@
-# Yang pairing through 26 orbitals, eight sharp cases in 28, and balanced cuts through 72
+# Yang pairing through 28 orbitals and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -36,6 +36,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(2,6,6)$ | 28 | $112/13$ | [Seven sharp cases](upper28.pdf) |
 | $(3,3,8)$ | 28 | $825/91$ | [Seven sharp cases](upper28.pdf) |
 | $(3,4,7)$ | 28 | $150/13$ | [Seven sharp cases](upper28.pdf) |
+| $(3,5,6)$ | 28 | $168/13$ | [Joint cubic traces](joint28.pdf) · [source](joint28.md) · [certificate](joint28.json) |
 | $(4,4,6)$ | 28 | $2100/143$ | [Seven sharp cases](upper28.pdf) |
 | $(4,5,5)$ | 28 | $2268/143$ | [One-orbital descent](descent.pdf) |
 | $(5,5,5)$ | 30 | $3024/143$ | [Balanced results](balanced36.pdf) · [source](balanced36.md) |
@@ -54,11 +55,17 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(11,12,12)$ | 70 | $295429043/67425$ | [One-orbital descent](descent.pdf) |
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
-Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 26 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 28 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## All cuts in 28 orbitals
+
+[Joint cubic traces](joint28.pdf) · [source](joint28.md) · [required integer certificate](joint28.json). This settles the last case, $(3,5,6)$, at $168/13$ with paired equality. The corresponding traces are $8008$, $18564$ and $646646$. Three slots share 35 cubic moments, using real parts of ordered traces without a commutativity assumption. A positive combination of inequalities cancels all 35 and rules out a nonpaired maximum.
+
+For the logical dependencies, the [earlier reduction](reduction28.pdf) places the largest ratio at $(3,5,6)$ or $(4,5,5)$, the [descent result](descent.pdf) gives ratio one in the latter, and the [overlap estimates](upper28.pdf) give creation bounds under nonpairing. This proof does not need the earlier numerical upper ratio for $(3,5,6)$.
 
 ## One-orbital descent and the eighth sharp case in 28 orbitals
 
-[Proof](descent.pdf) · [source](descent.md) · [checks](checkdescent.py). For every $k$ the maximum squared product norm of two unit $2k$-forms in $6k-1$ orbitals is exactly three quarters of the maximum in $6k$. A sharp balanced bound therefore descends to $6k-2$ orbitals. This settles $(k-1,k,k)$ through $k=12$ including equality. In particular $(4,5,5)$ is sharp at $2268/143$. Only $(3,5,6)$ is unresolved here in 28 orbitals.
+[Proof](descent.pdf) · [source](descent.md) · [checks](checkdescent.py). For every $k$ the maximum squared product norm of two unit $2k$-forms in $6k-1$ orbitals is exactly three quarters of the maximum in $6k$. A sharp balanced bound therefore descends to $6k-2$ orbitals. This settles $(k-1,k,k)$ through $k=12$ including equality. In particular $(4,5,5)$ is sharp at $2268/143$.
 
 ## Balanced cuts through 72 orbitals
 
@@ -86,17 +93,13 @@ Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) 
 
 ## Earlier bounds in 28 orbitals
 
-[Proof](upper28.pdf) · [source](upper28.md) · [integer certificates](upper28.json). This gives seven sharp values and bounds the two other ratios. The $(4,5,5)$ bound is superseded by the descent theorem. For $(3,5,6)$ we still have
-
-$$
-1\le F_{356}/(168/13)<511/500.
-$$
+[Proof](upper28.pdf) · [source](upper28.md) · [integer certificates](upper28.json). This gives seven sharp values and bounds the two other ratios. Both bounds are superseded: $(4,5,5)$ by descent and $(3,5,6)$ by joint cubic traces.
 
 The proof first bounds the largest ratio by the earlier reduction, then uses only estimates from completed stages in later transfers.
 
 ## Earlier reduction to two inequalities in 28 orbitals
 
-[Proof](reduction28.pdf) · [source](reduction28.md) · [integer certificates](reduction28.json). Divide each maximum by the corresponding paired trial value. The largest ratio over all positive triples of sum fourteen equals the larger of the ratios for $(3,5,6)$ and $(4,5,5)$. If the largest ratio exceeds one, only these two triples can attain it. Thus proving the squared maxima are at most $168/13$ and $2268/143$ respectively would settle all 28-orbital inequalities. The second bound is now proved by descent.
+[Proof](reduction28.pdf) · [source](reduction28.md) · [integer certificates](reduction28.json). Divide each maximum by the corresponding paired trial value. The largest ratio over all positive triples of sum fourteen equals the larger of the ratios for $(3,5,6)$ and $(4,5,5)$. If the largest ratio exceeds one, only these two triples can attain it. Thus proving the squared maxima are at most $168/13$ and $2268/143$ respectively would settle all 28-orbital inequalities. Both are now proved above.
 
 The proof tests seven candidate triples. For $(3,4,7)$ it can use three separate eigenbases on the same six blocks of weights. Only one of the bases enters the eigenvalue-count split.
 
@@ -219,7 +222,17 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **one-orbital descent**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For the **last 28-orbital cut**:
+
+```sh
+python3 -B verifyjoint28.py
+python3 -B replayjoint28.py
+python3 -B checkjoint28.py
+```
+
+The first uses only the standard library. It checks the overlap constants, the signs and matrices in the 88-term certificate, cancellation of all 35 cubics and a strict negative upper bound on six blocks of 42 weights in total. The second (SymPy 1.14.0) uses formal polynomial division, string inversion and alternating kernel projection; it compares all columns up to normalization of each block. The third (standard library) tests noncommuting complex products, all six norming orders, paired values and 119 deliberate errors. Clarabel 0.11.1 was used in discovery only.
+
+For the **one-orbital descent**:
 
     python3 -B checkdescent.py
 
