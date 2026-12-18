@@ -1,4 +1,4 @@
-# Yang pairing through 42 orbitals and balanced cuts through 72
+# Yang pairing through 46 orbitals and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -6,6 +6,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 
 | Half-degrees (in any order) | Orbitals | Sharp value | Proof |
 |---|---|---|---|
+| All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
 | All $i,j,k>0$, $15\le i+j+k=m\le21$ | 30–42 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Rectangular projections](cross42.pdf) · [source](cross42.md) · [data](cross42.json) |
 | $(2,2,m-4)$ | $2m$, $m\ge5$ | $6(m-2)(m-3)/(m(m-1))$ | [General PDF](extension.pdf) · [source](extension.md); at $m=6$ see [twelve orbitals PDF](proof.pdf) · [source](proof.md) |
 | $(2,3,3)$ | 16 | $25/7$ | [Sixteen orbitals PDF](six.pdf) · [source](six.md) |
@@ -55,6 +56,9 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(6,6,6)$ | 36 | $10164/221$ | [Balanced results](balanced36.pdf) |
 | $(6,7,7)$ | 40 | $122694/1615$ | [One-orbital descent](descent.pdf) |
 | $(7,7,7)$ | 42 | $163592/1615$ | [Two leading eigenvalues](balanced48.pdf) · [source](balanced48.md) |
+| $(7,7,8)$ | 44 | $83655/646$ | [Vanishing projection](cross46.pdf) |
+| $(6,7,10)$ | 46 | $59488/437$ | [Cubic bound](cross46.pdf) |
+| $(7,7,9)$ | 46 | $1189760/7429$ | [Cubic bound](cross46.pdf) |
 | $(7,8,8)$ | 46 | $1254825/7429$ | [One-orbital descent](descent.pdf) |
 | $(8,8,8)$ | 48 | $1673100/7429$ | [Two leading eigenvalues](balanced48.pdf) |
 | $(8,9,9)$ | 52 | $165308/437$ | [One-orbital descent](descent.pdf) |
@@ -66,7 +70,11 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(11,12,12)$ | 70 | $295429043/67425$ | [One-orbital descent](descent.pdf) |
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
-Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 42 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 46 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Every cut in 44 and 46 orbitals
+
+[Proof](cross46.pdf) · [source](cross46.md) · [required certificates](cross46.json). Read the [rectangular projection argument](cross42.pdf) first for the row definitions. For two equal smaller degrees, differentiating an exterior cube makes one of the rectangular projections vanish. For $(7,7,9)$ and $(6,7,10)$ a cubic spectral inequality bounds the contribution from the largest eigenvalues of pair creation, without assuming uniform orbital occupations. The [descent theorem](descent.pdf) supplies $(7,8,8)$ from the balanced result in 48 orbitals.
 
 ## Every cut from 30 through 42 orbitals
 
@@ -241,7 +249,24 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 
 ## Verification
 
-No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For **all cuts from 30 through 42 orbitals**:
+No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory. For **44 and 46 orbitals**:
+
+```sh
+python3 -B verify46.py
+python3 -B replay46.py
+python3 -B check46.py
+```
+
+The first uses standard-library fractions and cross46.json. The next two also use SymPy 1.14.0. The independent reconstruction checks all 2,713 weight columns up to block constants. The last script checks the polynomial inequalities on whole intervals, exterior cubes, paired controls and damaged certificates. For the 60 lists with 6,519 terms and 1,725 cubic cancellations, the first script reports:
+
+```text
+22 29 3071 815 1270 733435
+23 31 3448 910 1443 43550
+```
+
+The columns have the same meanings as below. Keep assertions enabled.
+
+For **all cuts from 30 through 42 orbitals**:
 
 ```sh
 python3 -B verifycross.py

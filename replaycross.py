@@ -28,7 +28,7 @@ def unpack(rows):
                 A[i,j]=A[j,i]=a
             assert all(A[:k,:k].det(method='bareiss')>0 for k in range(1,n+1))
             v=A
-        elif name[0] not in ('one','f'):assert v>0
+        elif name[0] not in ('one','f','zero'):assert v>0
         w[tuple(name)]=v
     return w
 
@@ -58,6 +58,11 @@ def polynomial(w,raw,ds,slots):
                 K=(a-2,b+2,N-b-a)
                 B+=w['move',b,a]*(trial(*K)*d/trial(*ds)-u[a])
         p+=(X.T*B*X)[0]
+        if ('lost',b) in w:
+            assert b==14 and N==46
+            H=R(661,125) if ds==[14,14,18] else R(1337,250)
+            eta=R(47,100)
+            p+=w['lost',b]*((d-eta*t)**2*(3*t-d)+(H-eta)**2*(H-3)*t**3/comb(N,2))
     p=Poly(expand(p),*x)
     q,r=p.div(Poly(t,*x))
     assert r.is_zero
@@ -117,6 +122,10 @@ def replay(ks,raw,w):
                 a,b,r,i=args
                 dest=(a-r,b+r,N-a-b)
                 score+=a0*f*(trial(*dest)*Z(-b,i,r)/target-T(a,i,r))
+            if op=='zero':
+                a,=args
+                assert ds[:2]==[a,a] and ds[2]>a
+                score+=a0*(T(a,ds[2],a-1)-R(a,3)*T(a,ds[2],a))
             if op=='trans':
                 a,b,r=args
                 score+=a0*sum((-1)**j*R(comb(r+j,j)**2,comb(N+1-a-b+2*r+j,j))*T(a,b,r+j)

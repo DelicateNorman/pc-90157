@@ -85,12 +85,12 @@ def parse(ks,cert):
     for name,*args,w in cert:
         ix=(name,*args)
         assert ix not in rows and all(type(a)==int for a in args)
-        if name in ('one','f','tr','F','trans'):
-            assert type(w)==int and (name in ('one','f') or w>=0)
+        if name in ('one','f','zero','lost','tr','F','trans'):
+            assert type(w)==int and (name in ('one','f','zero') or w>=0)
             rows[ix]=w
         elif name=='M':
             i,=args
-            assert 1<=i<=14 and active(v,i,sum(d))
+            assert 1<=i<=16 and active(v,i,sum(d))
             rows[ix]=positive(len(active(v,i,sum(d))),w)
         else:
             rows[ix]=positive({'P':3,'inv':size+2,'pos':size,'dc':size,'us':size,
@@ -204,6 +204,16 @@ def evaluate(ks,raw,rows,label=None,cube=None):
         return out
 
     matrices={key:B for b in degrees for key,B in local(b).items()}
+    def loss(i):
+        assert ks in ((7,7,9),(6,7,10)) and i==14 and overlap_bound()
+        v=[1,1,0,-2] if ks==(7,7,9) else [1,0,1,0,0,-2]
+        B=v.copy();B[0]-=Q(47,100)
+        L=[-a for a in v];L[0]+=3
+        H=Q(5288,1000) if ks==(7,7,9) else Q(5348,1000)
+        if ks==(6,7,10):assert caps[14]<=H
+        return sum(B[t]*B[u]*L[w]*moment(t,u,w)
+                   for t in range(size) for u in range(size) for w in range(size))+(H-Q(47,100))**2*(H-3)*e
+
     score=Q(0)
     for (name,*arg),w in rows.items():
         if name=='one':
@@ -217,6 +227,13 @@ def evaluate(ks,raw,rows,label=None,cube=None):
         elif name=='F':
             assert not arg
             score+=w*(F-f*e)
+        elif name=='lost':
+            score+=w*loss(*arg)
+        elif name=='zero':
+            a,=arg
+            b=dseq[2]
+            assert dseq[0]==dseq[1]==a<b
+            score+=w*transition(a,b,a-1)
         elif name=='trans':
             a,b,i=arg
             assert a in degrees and b in degrees and a<b and 0<=i<=a
@@ -248,6 +265,48 @@ def verify(ks,raw,cert):
     total=evaluate(ks,raw,rows)+sum(maxima.values())
     assert total<0,total
     return total,coeff,values,maxima
+
+@cache
+def overlap_bound():
+    # Stronger exclusion at the doubled position.
+    def gap(w):
+        b=(1-w)*Q(7,40)-w*Q(7,16)
+        v=Q(9,32)*(w+(1-w)*Q(48,195))
+        return Q(9,50)*(1-b)*(1-v)-v*(1+b)
+    z=gap(0);a=(gap(2)-2*gap(1)+z)/2;b=gap(1)-a-z
+    assert z>0 and 4*a*z>b*b
+    H=Q(5288,1000)
+    L2=23*(Q(128,23)-1+Q(9,50))/H
+    J2=7*(1-H/8)
+    assert 4*64*J2<=49*L2 and L2*J2<49
+    # Coordinate inequality at d=3 and all larger d.
+    assert 4*212*198>234**2
+    # Expand the constant cubic at 3/5 with squared remainder on [0,1].
+    x=Q(3,5)
+    p=400*x**3+280*x*x-801*x+297
+    q=1200*x*x+560*x-801
+    assert p>0 and q*q<4*(280+800*x)*p
+    for D in (2,4):
+        e=Q(11*D,100)
+        def c(i):return 1-Q(2*(i+1),i*(17+i))
+        def B(n):
+            v=[Q(0)]*(n//2+2)
+            for i in range(n//2,0,-1):
+                assert c(i)>0
+                v[i]=1+c(i)*v[i+1]+(n-2*i)*e/i
+            return v
+        A=B(13);U=B(14)
+        for j in range(16):
+            y=4+D+Q(j*D,8)
+            t=Q((j+1)*D,8)
+            for i in (1,2):
+                assert y>0
+                t*=A[i]/y
+                y=(y-1-t/i)/c(i)
+            assert y>U[3]
+    def cost(x):return (x-Q(47,100))**2*(x-3)
+    assert 3*cost(4)<cost(H) and cost(5)<cost(H)
+    return True
 
 def run():
     data=json.loads(Path(__file__).with_name('cross42.json').read_text())
