@@ -2,6 +2,14 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Ten out of 28 fermions through 630 orbitals
+
+[Four-page proof](ten28.pdf) · [source](ten28.md) · [certificates](ten28.jsonl.gz) · [trace verifier](verifyten28.py) · [transfer replay](replayten28.py) · [controls](checkten28.py)
+
+For arbitrary complex unit 28-fermion states in $2m$ orbitals, $14<m\le315$, the maximum at the ten-particle cut with trace 13123110 is $2002\binom{m-9}5/\binom m5$. The only maximizers are the normalized pairing powers up to phase and unitary change of basis. For larger $m$ the maximum is strictly below $21/20$ times the same expression. Exact optimality above 630 orbitals remains open here.
+
+The proof tests moving several pairs at once. It uses the preceding eight-particle comparison at three auxiliary dimensions. For 28 fermions through 630 orbitals this leaves only the splits into twelve and sixteen and into fourteen and fourteen.
+
 ## Eight out of 28 fermions through 710 orbitals
 
 [Five-page proof](eight28.pdf) · [source](eight28.md) · [certificates](band410.jsonl.gz) · [trace verifier](verifyband410.py) · [transfer replay](replayband410.py) · [controls](checkband410.py) · [scalar identities](pivot410.py) · [independent determinants](replaypivot410.py)
@@ -486,6 +494,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **ten out of 28**, leave ten28.jsonl.gz compressed:
+
+```sh
+python3 -B verifyten28.py
+python3 -B replayten28.py
+python3 -B checkten28.py
+```
+
+Python 3.10 or later with assertions enabled and optional gmpy2 for replayten28.py. Expect 291 records, 182,958 multipliers, 67,647 positivity checks, 26,501 zero coefficients and 6,075 rejections of altered inputs.
 
 For **eight out of 28**, leave band410.jsonl.gz compressed and retain the earlier wide8.json:
 

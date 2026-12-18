@@ -1535,3 +1535,10 @@ Eight out of 28: finite and unbounded checks
 strict signs 225 degrees [10, 10, 17, 10, 16, 10, 13, 10, 11, 10, 10, 10, 10, 10, 10, 10, 10, 10, 9]
 319 trace identities; 144 determinants and upper envelopes; 5 boundary controls
 nonzero forward differences [24, 24, 31, 30, 27, 25, 24, 24, 24, 24, 23] total 280
+
+Ten out of 28: finite checks and projection comparison
+291 records, multipliers, minors, cancellations [182958, 67647, 26501] cap counts [18, 6, 860, 862]
+[(420, 250), (650, 500), (1000, 347)]
+291 identities in transfer coordinates: [182958, 67647, 26501] last half-dimension 1000
+873 pair moves; 5298 higher traces; 3168 decimal tests; minimum 1.00499793842884678887626843564780553289460877610437421398255672661835375E-9
+6075 rejections; paired 14..16; complex commutator at 26 and 28 particles; order 4, 6 and 8 Grams
