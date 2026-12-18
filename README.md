@@ -1,6 +1,14 @@
-# Yang pairing: the ten-particle middle cut, lower cuts and arbitrary-order bounds
+# Yang pairing: even cuts of twenty fermions, equality results and bounds at arbitrary order
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
+
+## Twenty fermions, all even cuts
+
+[Four-page proof](twenty46.pdf) · [source](twenty46.md) · [integer certificates](twenty46.jsonl.gz) · [rational verifier](verifytwenty46.py) · [transfer replay](replaytwenty46.py) · [controls](checktwenty46.py)
+
+For twenty fermions in $2m$ orbitals ($m>10$), the largest eigenvalue for every even cut is maximized by Yang pairing through **1,500 orbitals**. All maximizers are paired up to phase and change of basis. In every higher even dimension the same holds except possibly for the equivalent cuts at 8 and 12 particles. There the maximum at trace 125,970 is at least the pairing value $210\binom{m-6}4/\binom m4$ and **strictly less than 1.0084 times** that value. The exact comparison in this last range remains open.
+
+The new argument for $(4,6,m-10)$ uses the middle cut below in an operator comparison. Nine additional certificates and a projection from $N$ to $N-1$ orbitals give the uniform estimate, including an explicit check of the transition between every two successive tested dimensions.
 
 ## Middle cut of twenty fermions, all even dimensions
 
@@ -8,7 +16,7 @@ Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#common
 
 For $m>10$, the maximum of the largest eigenvalue of the ten-particle reduction of a twenty-fermion pure state in $2m$ orbitals, at trace 184,756, is $252\binom{m-5}5/\binom m5$. All complex inputs are allowed. The only maximizing states are normalized pairing powers up to phase and a unitary change of basis. This also gives every permutation of the half-degrees $(5,5,m-10)$.
 
-The proof uses polarization at a fixed third input, a 20-row scalar identity on the unbounded interval and integer certificates with shared cubic traces on the intermediate interval. For twenty fermions the remaining family for the full conjecture is $(4,6,m-10)$ in the ranges not settled below.
+The proof uses polarization at a fixed third input, a 20-row scalar identity on the unbounded interval and integer certificates with shared cubic traces on the intermediate interval. For twenty fermions the remaining family for the full conjecture is $(4,6,m-10)$ with $m>750$.
 
 ## Equality at six and eight particles and a larger range at every cut order
 
@@ -400,6 +408,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **all cuts of twenty fermions**, keep the data compressed and run:
+
+```sh
+python3 -B verifytwenty46.py
+python3 -B replaytwenty46.py
+python3 -B checktwenty46.py
+```
+
+Use Python 3.12, standard library (optional gmpy2 to accelerate the replay). Expect 709 records, 407,675 integer multipliers, 133,292 strict signs and 53,884 zero coefficients. The second verifier iterates the one-orbital bound directly through 41,136 orbitals and checks the limit. Supplementary checks include 7,700 high precision tests and 14,228 rejections. The four-page proof specifies the prior results used.
 
 For **ten particles out of twenty**, keep the data compressed:
 

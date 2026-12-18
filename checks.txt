@@ -1401,3 +1401,8 @@ paired spectral contact 1250 20
 paired spectral contact 10000 20
 thresholds 3608 minimum positive margin 2.2812936427714942078555053077722414486869419962417819313649544075293530870612E-8
 rejections 3317 and a negative multiplier one step below the ray
+
+709 cases; 407675 multipliers; 133292 positive minors; 53884 coordinates; caps [54, 0, 2100, 2100]
+anchors [(1012, 220), (1364, 320), (1927, 570), (2453, 620), (3155, 660), (4120, 660), (5938, 690), (9393, 700), (20568, 715)]
+709 identities in transfer coordinates: [407675, 133292, 53884] last half-dimension 20568
+709 records; 2836 moves; 7700 decimal tests; minimum 1.0003670414438316087104133432835335985091207750502567107055832332800048E-9 ; 14228 rejections; orbitals 21..24; paired 10..12
