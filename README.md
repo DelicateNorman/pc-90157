@@ -1,4 +1,4 @@
-# Yang pairing through 54 orbitals and balanced cuts through 72
+# Yang pairing for ten fermions in arbitrary even dimension, all cuts through 54 orbitals and balanced cuts through 72
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
@@ -11,6 +11,7 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | All $i,j,k>0$, $i+j+k=24$ | 48 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{24}{i}$ | [Averaging unequal degrees](cross48.pdf) · [source](cross48.md) · [data](cross48.json) |
 | All $i,j,k>0$, $i+j+k=m\in\{22,23\}$ | 44, 46 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Vanishing projection and cubic bound](cross46.pdf) · [source](cross46.md) · [data](cross46.json) |
 | All $i,j,k>0$, $15\le i+j+k=m\le21$ | 30–42 | $\binom{i+j}{i}\binom{i+k}{i}/\binom{m}{i}$ | [Rectangular projections](cross42.pdf) · [source](cross42.md) · [data](cross42.json) |
+| $(2,3,m-5)$ | $2m$, $m\ge6$ | $10(m-3)(m-4)/(m(m-1))$ | [General PDF](four6.pdf) · [source](four6.md) · [certificate](four6.json) |
 | $(2,2,m-4)$ | $2m$, $m\ge5$ | $6(m-2)(m-3)/(m(m-1))$ | [General PDF](extension.pdf) · [source](extension.md); at $m=6$ see [twelve orbitals PDF](proof.pdf) · [source](proof.md) |
 | $(2,3,3)$ | 16 | $25/7$ | [Sixteen orbitals PDF](six.pdf) · [source](six.md) |
 | $(3,3,3)$ | 18 | $100/21$ | [Balanced PDF](balanced.pdf) · [source](balanced.md) |
@@ -91,6 +92,10 @@ Write $(a,b,c)=(k,n-k,m-n)$ for the three half-degrees. The table gives the shar
 | $(12,12,12)$ | 72 | $1181716172/202275$ | [Balanced 72](balanced72.pdf) · [source](balanced72.md) · [data](balanced72.json) |
 
 Together with [Yang's two-particle theorem](https://arxiv.org/pdf/1711.07943v3) (Theorem 5.5 and permutation of the slots), this covers **every even cut through 54 orbitals**. All maximizers in these cases are simultaneous pairing powers up to a common unitary and separate phases. The general dimension question remains open here.
+
+## Every cut of ten fermions in any even number of orbitals
+
+[Proof](four6.pdf) · [source](four6.md) · [polynomial certificate](four6.json). For arbitrary unit complex forms of degrees four and six on $2m$ orbitals with $m\ge6$, the sharp squared norm of their exterior product is $10(m-3)(m-4)/(m(m-1))$. The maximizers are the paired powers in a common orthonormal basis, up to phases. This gives the sharp four-particle reduction at trace 210, and the permutations of $(2,3,m-5)$. Together with the two-particle theorem and transposition, it covers all even cuts of ten fermions. The proof uses the known two-particle result at the endpoint and a polynomial identity for every $m\ge7$. It does not require the separate dimension-by-dimension comparisons.
 
 ## All even cuts in 54 orbitals
 
@@ -286,6 +291,16 @@ The last two twenty-orbital papers both use the $(3,3,4)$ theorem in the [preced
 ## Verification
 
 No official checker. Use CPython 3.12.3 with assertions enabled, working in this directory.
+
+For **four and six-forms in every even dimension**:
+
+```sh
+python3 -B verifyfour6.py
+python3 -B replayfour6.py
+python3 -B checkfour6.py
+```
+
+The first uses SymPy 1.14.0 to verify 276 positive scalar coefficients, 620 positive leading minors, the exceptional zero entries and all 32 identities in the dimension variable. The second uses standard-library fractions and alternate transfer coordinates at all 123 integers from 7 through 129, and checks 909 altered inputs. The third uses the included integer and split modules for direct tests of complex exterior products, projections and the paired spectrum.
 
 For **all even cuts in 54 orbitals**, use the weighted comparison and variance tests below, then:
 

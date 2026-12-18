@@ -1156,3 +1156,23 @@ sign or pivot, cubic and final errors: 198 35 1
 real and imaginary tangent signs and all common levels checked
 
 61 triples, trial, all three traces, five active tests, increments, three linear rows and sign parameters matched in source and five-page PDF
+
+rows, coefficients: (65, 32)
+scalar signs: 276
+positive leading minors: 620
+32 polynomial identities verified, degree at most 38
+
+damaged scalar signs, diagonal entries and off-diagonal: 898
+damaged identities: 11
+
+alternate reconstruction at all m from 7 to 129
+
+6 paired trace 210, value 2
+7 paired trace 210, value 20/7
+
+8 paired trace 210, value 25/7
+7 complex cross term 116315
+8 complex cross term 83523
+28 complex cross term 10562
+
+five pages, block sizes, degree and sign counts, trace normalization, boundary and trial checks passed
