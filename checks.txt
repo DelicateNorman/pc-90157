@@ -1804,3 +1804,18 @@ Cauchy boundary and complement checks 363
 occupation supports and paired examples 2052
 paired rows, determinant checks, cap differences, total corruptions 28995 980 385 724
 tangent signs and all common levels checked
+
+30 fermions, m=37..41
+python3 -B verifycomplete30.py
+records 33 multipliers, signs, cancellations, null, tangent, sector tests [27153, 12492, 3600, 187, 1218, 31869]
+minimum margins, floors times 10^6: [145, 979]
+python3 -B replaycomplete30.py
+33 transfer records; multipliers, signs, coordinates, null and tangent leaves [27153, 12492, 3600, 187, 1218]
+minimum margins, floors times 10^6: [145, 979]
+python3 -B checkcomplete30.py
+gap and missing-interval rejections 198
+Cauchy boundary and complement checks 585
+occupation supports and paired examples 1368
+sector counts and ladder checks 46665
+paired rows, determinant checks, cap differences, total corruptions 27135 924 363 762
+tangent signs and all common levels checked

@@ -1,26 +1,34 @@
-# Yang pairing: all even cuts through 28 fermions and results at higher orders
+# Yang pairing: all even cuts through 30 fermions and results at higher orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Every even cut for 30 fermions in 32 to 72 and at least 84 orbitals
+## Every even cut through 30 fermions in every allowed even dimension
 
-[Proof](joint30.pdf) · [source](joint30.md) · [data](joint30.jsonl.gz) · [raw check](verifyjoint30.py) · [transfer check](replayjoint30.py) · [controls](checkjoint30.py)
+[Last five dimensions](complete30.pdf) · [source](complete30.md) · [data](complete30.jsonl.gz) · [raw check](verifycomplete30.py) · [transfer check](replaycomplete30.py) · [controls](checkcomplete30.py)
 
-The three new dimensions are 72, 84 and 86. For any $1\le r<15<m$, with $m\le36$ or $m\ge42$, the maximum largest eigenvalue of the $2r$-particle reduction of a pure 30-fermion state on $2m$ orbitals at trace $\binom{30}{2r}$ is
+For arbitrary pure states of $2n$ fermions in $2m$ orbitals, $1\le r<n<m$ and $n\le15$, the maximum largest eigenvalue of the $2r$-particle reduction at trace $\binom{2n}{2r}$ is exactly
 
 $$
- \binom{15}r\binom{m-15+r}r\bigg/\binom mr .
+ \binom nr\binom{m-n+r}r\bigg/\binom mr .
 $$
 
-Equality requires and is attained by a normalized pairing power up to phase and unitary change of orbitals. For an all-cut theorem at 30 fermions the remaining gap is $37\le m\le41$. Through 28 fermions the result holds in every allowed even dimension.
+Equality holds precisely for normalized pairing powers up to phase and unitary change of orbitals. The general conjecture for unbounded particle number is open.
 
-Use Python 3.10 or later with assertions enabled. Keep the earlier programs in this directory and the proof data compressed. Optional gmpy2 speeds up the transfer calculation.
+The new proof covers 30 fermions in 74, 76, 78, 80 and 82 orbitals. It gives a table of earlier results on page 1. For the other dimensions at 30 see [joint30](joint30.pdf) and its predecessors below. For fewer particles see [complete28](complete28.pdf) and the earlier parts of this index.
+
+Use Python 3.10 or later with assertions enabled. Keep the earlier programs in this directory for imports and the proof data compressed. Optional gmpy2 speeds up the transfer calculation.
 
 ~~~sh
-python3 -B verifyjoint30.py
-python3 -B replayjoint30.py
-python3 -B checkjoint30.py
+python3 -B verifycomplete30.py
+python3 -B replaycomplete30.py
+python3 -B checkcomplete30.py
 ~~~
+
+The proof combines a weighted overlap estimate with complementary outside sectors and two comparisons between neighboring cuts. Both exact calculations give 3,600 cancellations and 12,492 sign checks across 33 records. The first tests endpoints of affine bounds; the second enumerates every active primitive degree. The controls include 762 rejected corruptions.
+
+## Previous result: 72, 84 and 86 orbitals
+
+[Proof](joint30.pdf) · [source](joint30.md) · [data](joint30.jsonl.gz) · [raw check](verifyjoint30.py) · [transfer check](replayjoint30.py) · [controls](checkjoint30.py)
 
 The proof controls a leading pair direction using the mean occupation of the two orbitals at each position. The same centered diagonal then enters all partial sums. Two exact calculations give 3,832 cancellations and 13,339 sign tests. The controls include 2,052 occupation and pairing tests and 724 rejections.
 
