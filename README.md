@@ -2,11 +2,30 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: all even splits from 84 orbitals
+## 32 fermions: all even splits from 82 orbitals
+
+[Proof](middle82.pdf) · [source](middle82.md) · [39 terminal records](middle82.jsonl.gz) · [four sector trees](sectors82.jsonl.gz) · [direct verification](verifymiddle82.py) · [independent replay](replaymiddle82.py)
+
+The new case is 16/16 in 82 orbitals. At trace 601080390 the exact maximum is 916354296/489991, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. The remaining cases for 32 particles in this series are 16/16 in even dimensions 56–80. The general conjecture remains open.
+
+The proof combines two opposite phases at different frequencies. The active estimates keep the relative phase in the four-particle sector by a disk derivative inequality and opposite shifts of two contributions. See the [two-column test](sine82.py) and [replay](replaysine82.py), [mixed test](mixed82.py), [coefficients](phasecoeff82.py) and [independent calculation](replaymixed82.py), [sector trees](sectors82.py) and [positive-vector check](replaysectors82.py), [pooled profiles](prefix82.py) and [closed-cell profiles](replayprefix82.py). Controls: [terminal](checkmiddle82.py), [sectors](checksectors82.py), [direct exterior algebra](checkprimitive82.py) and [mixed phases and products](checkmixed82.py).
+
+Keep the earlier programs for imports and leave the data compressed. Use Python 3.10+ with assertions enabled. gmpy2 is optional for speed. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifymiddle82.py
+python3 -B replaymiddle82.py
+python3 -B checkmiddle82.py
+python3 -B checksectors82.py
+python3 -B checkprimitive82.py
+python3 -B checkmixed82.py
+~~~
+
+## Earlier result: all even splits of 32 fermions from 84 orbitals
 
 [Proof](middle84.pdf) · [source](middle84.md) · [56 terminal records](middle84.jsonl.gz) · [five sector trees](sectors84.jsonl.gz) · [direct verification](verifymiddle84.py) · [independent replay](replaymiddle84.py)
 
-The additional case is the 16/16 split in 84 orbitals. At trace 601080390 the sharp eigenvalue bound is 399436488/201761, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. In this series the remaining cases for 32 particles are 16/16 in even dimensions 56–82. The general conjecture is open.
+The additional case is the 16/16 split in 84 orbitals. At trace 601080390 the sharp eigenvalue bound is 399436488/201761, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. At that point the remaining cases were 16/16 in even dimensions 56–82. The general conjecture is open.
 
 The argument tests a tangent at a frame maximizing the paired coefficient of the last input, bounds the square of a projected outside two-form and shares the occupation budget across two groups of orbitals. Compare [the tangent calculation](sine84.py) and [its replay](replaysine84.py), [grouped sector estimates](sectors84.py) and [positive-vector verification](replaysectors84.py), [pooled profiles](prefix84.py) and [closed-cell profiles](replayprefix84.py). The independent controls cover [terminal comparisons](checkmiddle84.py), [sector records](checksectors84.py) and [direct determinant calculations](checkprimitive84.py).
 
