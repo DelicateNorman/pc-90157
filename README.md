@@ -2,6 +2,20 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Two additional cases in 56 orbitals
+
+[Four-page proof](two56.pdf) · [source](two56.md) · [two certificates](two56.jsonl.gz) · [raw comparison](verifytwo56.py) · [transfer replay](replaytwo56.py) · [controls](checktwo56.py)
+
+The half-degrees (6,11,11) yield both 12/22 at 34 particles and 22/22 at 44 particles. In 56 orbitals the sharp maximum in each case is 420784/1035 at traces 548354040 and 2104098963720 respectively. Equality requires normalized pairing powers up to phase and orbital unitaries. The common repeated input gives a paired overlap below .304 and a variance bound of 33/14. The proof uses the through-32 result for the transfers.
+
+Run Python 3.10+ with assertions enabled and keep the earlier modules in place. The archive stays compressed. See [outputs](checks.txt) and [log](log.md).
+
+~~~sh
+python3 -B verifytwo56.py
+python3 -B replaytwo56.py
+python3 -B checktwo56.py
+~~~
+
 ## Yang pairing through 32 fermions
 
 [Proof](full32.pdf) · [source](full32.md) · [20 terminal records](full32.jsonl.gz) · [five sector trees](sectorsfull32.jsonl.gz) · [direct verification](verifyfull32.py) · [independent replay](replayfull32.py)

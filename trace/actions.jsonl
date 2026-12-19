@@ -11863,3 +11863,32 @@
 {"step": 15030, "utc": "2026-12-19T13:33:51Z", "event": "operation", "text": "Inspect page bounds and the two parameter tables."}
 {"step": 15031, "utc": "2026-12-19T13:34:13Z", "event": "operation", "text": "Match paired trial counts, all records, captions and thirteen references in the PDF."}
 {"step": 15032, "utc": "2026-12-19T13:34:19Z", "event": "operation", "text": "Check the proposal, all matching issues, catalog, contributions, source papers and current form."}
+{"step": 15033, "utc": "2026-12-19T13:37:04Z", "event": "operation", "text": "Review the remaining 34-particle comparisons after the through-32 result."}
+{"step": 15034, "utc": "2026-12-19T13:37:26Z", "event": "operation", "text": "List unordered half-degrees in 56 orbitals and check earlier dimension-specific results."}
+{"step": 15035, "utc": "2026-12-19T13:38:23Z", "event": "operation", "text": "Test several 34-particle cuts numerically with the 17-pair normalization."}
+{"step": 15036, "utc": "2026-12-19T13:38:49Z", "event": "operation", "text": "Restrict the transfers for the first two cases to remove dependence on larger unproved cuts."}
+{"step": 15037, "utc": "2026-12-19T13:39:00Z", "event": "operation", "text": "Compare terminal tolerances and leading-mode caps."}
+{"step": 15038, "utc": "2026-12-19T13:39:24Z", "event": "operation", "text": "Test estimates of the required gain with and without active planes."}
+{"step": 15039, "utc": "2026-12-19T13:39:57Z", "event": "operation", "text": "Check the repeated-position sign and derivative argument in variance54."}
+{"step": 15040, "utc": "2026-12-19T13:40:21Z", "event": "operation", "text": "Estimate overlap and terminal margins with a smaller bound at the repeated input."}
+{"step": 15041, "utc": "2026-12-19T13:40:50Z", "event": "operation", "text": "Check two cutoff branches with the initial caps alone."}
+{"step": 15042, "utc": "2026-12-19T13:41:08Z", "event": "operation", "text": "Estimate the two-mode test with the variance bounded from the repeated input."}
+{"step": 15043, "utc": "2026-12-19T13:41:14Z", "event": "operation", "text": "Obtain the two terminal records at thresholds 82 and 2.5."}
+{"step": 15044, "utc": "2026-12-19T13:41:58Z", "event": "operation", "text": "Verify positive multipliers and coefficient cancellation in raw coordinates."}
+{"step": 15045, "utc": "2026-12-19T13:42:20Z", "event": "operation", "text": "Reconstruct in transfer coordinates and check the two 110-coordinate cancellations."}
+{"step": 15046, "utc": "2026-12-19T13:42:36Z", "event": "operation", "text": "Verify the discriminant, spectral endpoint and slope with exact signs."}
+{"step": 15047, "utc": "2026-12-19T13:42:51Z", "event": "operation", "text": "Check the overlap quadratic by subdivision and the spectral test with the larger rational slope."}
+{"step": 15048, "utc": "2026-12-19T13:43:22Z", "event": "operation", "text": "The first spectrum control cuts off the 44-particle top term. Remove the unnecessary restriction on the paired count."}
+{"step": 15049, "utc": "2026-12-19T13:43:37Z", "event": "operation", "text": "Verify the paired trace and disjoint determinant checks, rejecting changed data."}
+{"step": 15050, "utc": "2026-12-19T13:43:49Z", "event": "operation", "text": "Check the spectra independently by counting pairs outside primitive positions."}
+{"step": 15051, "utc": "2026-12-19T13:44:14Z", "event": "operation", "text": "Check other half-degrees; do not draw a conclusion about the two neighboring cuts."}
+{"step": 15052, "utc": "2026-12-19T13:44:33Z", "event": "operation", "text": "Match the scope against the previous finite results in 56 and 66 orbitals."}
+{"step": 15053, "utc": "2026-12-19T13:45:49Z", "event": "operation", "text": "Complete the four-page proof including permitted destinations of the three moves."}
+{"step": 15054, "utc": "2026-12-19T13:46:10Z", "event": "operation", "text": "Check raw rows and spectral constants in the prepared directory."}
+{"step": 15054, "utc": "2026-12-19T13:46:10Z", "event": "result", "text": ["direct [0, 8200] (787, 204, 363, 110) 554115239/1793010187500 391095002336831365601282754276077156881/147076256250000000000000000000000000000 284649798092044262701/114742031250000000000", "direct [250, 0] (787, 204, 363, 110) 554115239/1793010187500 391095002336831365601282754276077156881/147076256250000000000000000000000000000 284649798092044262701/114742031250000000000"]}
+{"step": 15055, "utc": "2026-12-19T13:46:11Z", "event": "operation", "text": "Verify by transfer expansion and reverse pivots."}
+{"step": 15055, "utc": "2026-12-19T13:46:11Z", "event": "result", "text": ["transfer [0, 8200] (787, 204, 363, 110) 5", "transfer [250, 0] (787, 204, 363, 110) 5"]}
+{"step": 15056, "utc": "2026-12-19T13:46:17Z", "event": "operation", "text": "Collect the paired, determinant, altered-record and scalar controls."}
+{"step": 15056, "utc": "2026-12-19T13:46:17Z", "event": "result", "text": ["paired 787", "moves 21", "moves 21", "rejected 44"]}
+{"step": 15057, "utc": "2026-12-19T13:46:46Z", "event": "operation", "text": "Match all caps, maxima, traces, citations and imports in the PDF and programs."}
+{"step": 15058, "utc": "2026-12-19T13:46:56Z", "event": "operation", "text": "Recheck the issue, cited sources, contributions, matching proposals and form."}
