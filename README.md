@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 102 orbitals onward
+## 32 fermions from 100 orbitals onward
+
+[Proof](outer32.pdf) · [source](outer32.md) · [data](outer32.jsonl.gz) · [integer verification](verifyouter32.py) · [independent replay](replayouter32.py) · [controls](checkouter32.py)
+
+The sharp bound holds at every even cut in **every even dimension from 100 onward**, and from 34 to 54 even, with all equality cases. At 32 particles, half-dimensions $28\le m\le49$ remain for the all-cut assertion. This is a partial result on the general question.
+
+This extends [the partial-sum argument](major32.pdf) to 100 orbitals. A two-form outside the active pairs can be put in paired coordinates while keeping the active basis fixed. Sign averaging improves the resulting bound. The [full enumeration](outerbound32.py) and [independent calculation](replayouterbound32.py) verify the needed bounds for the six purity cases. Two matrix calculations give 2,245 positive definite blocks and 1,140 zero coordinates.
+
+Keep the earlier scripts for imports and the data compressed. Run with assertions enabled in Python 3.10+; gmpy2 is optional.
+
+~~~sh
+python3 -B verifyouter32.py
+python3 -B replayouter32.py
+python3 -B checkouter32.py
+~~~
+
+## Earlier threshold of 102 orbitals
 
 [Proof](major32.pdf) · [source](major32.md) · [data](major32.jsonl.gz) · [integer verification](verifymajor32.py) · [independent replay](replaymajor32.py) · [controls](checkmajor32.py)
 
-The sharp bound holds at every even cut in **every even dimension from 102 onward**, and from 34 to 54 even, with all equality cases. At 32 particles, half-dimensions $28\le m\le50$ remain for the all-cut assertion. This is a partial result on the general question.
+The sharp bound holds at every even cut in **every even dimension from 102 onward**, and from 34 to 54 even, with all equality cases. The new proof above extends this range.
 
 This proof adds 102 orbitals. It uses the [paired overlap estimate](frame32.pdf) and two bounds on sums of the leading coefficients of an eigenvector. The middle cut splits into four intervals of one-body purity. The [tangent calculation](majorbound32.py) and [concavity check](replaymajorbound32.py) use different methods of producing an upper profile. The matrix checks give 1,787 positive definite blocks and 908 zero coordinates.
 

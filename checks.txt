@@ -2391,3 +2391,43 @@ transfer records, multipliers, positive blocks, pivots, coordinates 8 [6591, 178
 python3 -B checkmajor32.py
 complex tests, boundary checks 10 9
 ordinary entries, determinant checks, cap differences, corruptions 6588 224 68 170
+
+32 fermions in every even dimension from 100 onward
+python3 -B verifyouter32.py
+bound 910 700 997572232
+bound 990 520 997366291
+bound 1060 405 997975880
+bound 1100 330 998293676
+bound 1140 245 998622284
+- 4 50 49 807 212 374 108
+- 5 50 49 813 216 378 110
+- 6 50 49 819 220 382 112
+- 7 50 49 825 224 386 114
+A 8 50 50 832 229 391 116
+B 8 50 50 832 229 391 116
+C 8 50 50 832 229 391 116
+D 8 50 51 832 229 391 116
+E 8 50 51 832 229 391 116
+F 8 50 51 831 228 390 116
+records, multipliers, positive blocks, pivots, coordinates 10 [8255, 2245, 3865, 1140]
+python3 -B replayouter32.py
+bound 910 700 997572231
+bound 990 520 997366291
+bound 1060 405 997975879
+bound 1100 330 998293675
+bound 1140 245 998622283
+- 4 50 49 807 212 374 108
+- 5 50 49 813 216 378 110
+- 6 50 49 819 220 382 112
+- 7 50 49 825 224 386 114
+A 8 50 50 832 229 391 116
+B 8 50 50 832 229 391 116
+C 8 50 50 832 229 391 116
+D 8 50 51 832 229 391 116
+E 8 50 51 832 229 391 116
+F 8 50 51 831 228 390 116
+transfer records, multipliers, positive blocks, pivots, coordinates 10 [8255, 2245, 3865, 1140]
+python3 -B checkouter32.py
+sign patterns 31
+complex tests, boundary checks 10 15
+ordinary entries, determinant checks, cap differences, corruptions 8250 280 80 218

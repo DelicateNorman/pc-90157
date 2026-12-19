@@ -701,3 +701,9 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 01:27–01:30. Explored additional short-input conditions and centered one-body purity. Used the coefficient equation for the top pair mode and its partial sums. Weighted the active-space spectral gap by the mass off the leading line.
 * 01:30–01:33. Found four purity cases at 102 orbitals. The first attempts at 100 did not close the gap. Checked rational tangents and an independent concavity proof. Obtained strict upper bounds below one with two decreasing profiles. Recovered eight integer certificates at 102 orbitals.
 * 01:33–01:36. Verified both sets of 908 zero coordinates and 1787 positive definite blocks. Tested 6588 ordinary entries, 224 determinant moves, 68 cap differences, 170 rejections, ten complex examples and nine boundary checks. Compared both upper-bound columns and all table counts to the six-page proof.
+
+## 32 fermions from 100 orbitals (19 December 2026 UTC)
+
+* 01:38–01:40. Used the active paired line with exactly two outside particles. Estimated costs first by a search over slopes and then with fixed rational penalties. Recovered exact certificates in ten cases.
+* 01:40–01:42. The first replay had the old local coefficient 17/18; the discrepancy with direct enumeration led to replacing it by 33/35 at this dimension. Verified the corrected calculation using even and odd sector maxima. Checked 31 sign patterns, including repeated outside degrees, and 15 purity boundary tests.
+* 01:42–01:43. Confirmed both sets of five bounds and the 2245 positive definite blocks, 1140 zero coordinates and 218 rejections. Checked the six-page proof. The general problem is open.
