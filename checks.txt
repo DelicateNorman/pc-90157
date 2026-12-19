@@ -2685,3 +2685,28 @@ phase averages, even and odd cross terms, rejected cutoffs and omissions 40 6 6 
 python3 -B checkpowerkernel32.py
 terms, contrasts, count tuples, fully nonzero 254 8 1645 4
 polynomial rejections 8
+
+32 fermions at the unequal cuts 10/22 and 12/20
+python3 -B verifyasym32.py
+17 [13386, 6238, 1878]
+python3 -B replayasym32.py
+17 [13386, 6238, 1878]
+python3 -B checkasym32.py
+5 33 786 21 11 26
+5 34 1572 42 22 50
+5 35 2358 63 33 74
+5 36 3144 84 44 98
+5 37 3930 105 55 122
+5 38 4716 126 66 146
+5 39 5502 147 77 170
+5 40 6288 168 88 194
+5 41 7074 189 99 218
+5 42 7860 210 110 242
+6 42 8652 231 121 266
+5 43 9438 252 132 290
+6 43 10230 273 143 314
+5 44 11016 294 154 338
+6 44 11808 315 165 362
+5 45 12594 336 176 386
+6 45 13386 357 187 410
+paired entries, moves, cap differences, rejections 13386 357 187 410

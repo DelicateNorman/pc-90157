@@ -2,6 +2,20 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## 32 fermions: 10/22 from 66 orbitals and 12/20 from 84
+
+[Proof](asym32.pdf) · [source](asym32.md) · [data](asym32.jsonl.gz) · [integer verification](verifyasym32.py) · [independent replay](replayasym32.py) · [controls](checkasym32.py)
+
+For arbitrary complex 32-fermion states, the sharp maximum and all equality cases hold for the **10/22 split in even dimensions 34–54 and from 66 onward**, and for the **12/20 split in even dimensions 34–54 and from 84 onward**. The additional 17 cases use only moves to smaller cuts or smaller particle numbers. Neither 14/18 nor 16/16 is needed. These additional cases do not change the all-cut threshold.
+
+Run in this directory with assertions enabled in Python 3.10+ and the data compressed. The transfer replay optionally uses gmpy2.
+
+~~~sh
+python3 -B verifyasym32.py
+python3 -B replayasym32.py
+python3 -B checkasym32.py
+~~~
+
 ## 32 fermions from 92 orbitals onward
 
 [Proof](kernel32.pdf) · [source](kernel32.md) · [data](kernel32.jsonl.gz) · [integer verification](verifykernel32.py) · [independent replay](replaykernel32.py) · [controls](checkkernel32.py)
