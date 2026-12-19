@@ -9608,3 +9608,66 @@
 {"step": 13190, "utc": "2026-12-19T01:10:44.215Z", "event": "operation", "text": "Review the theorem and tabulated counts in the typeset output."}
 {"step": 13191, "utc": "2026-12-19T01:11:10.242Z", "event": "operation", "text": "Check all thirty paired factors and compare every row of the table to both calculation logs."}
 {"step": 13192, "utc": "2026-12-19T01:11:16.030Z", "event": "operation", "text": "Verify the open problem statement, original literature, public contributions and submission form."}
+{"step": 13193, "utc": "2026-12-19T01:13:54.380Z", "event": "operation", "text": "Inspect the existing thresholds, work log and current open status."}
+{"step": 13194, "utc": "2026-12-19T01:14:03.210Z", "event": "operation", "text": "Read the finite matrix construction for the repeated cut."}
+{"step": 13195, "utc": "2026-12-19T01:14:25.890Z", "event": "operation", "text": "Test extra removal matrices and higher transfers."}
+{"step": 13196, "utc": "2026-12-19T01:14:36.465Z", "event": "operation", "text": "Review the negative margins up to order fourteen."}
+{"step": 13196, "utc": "2026-12-19T01:14:36.499Z", "event": "result", "text": ["extra 53 14 6 0 -7.1475544741142146e-06", "extra 53 6 14 0 -1.5298208395406004e-06", "extra 53 14 14 0 -1.4762680283237176e-06", "extra 53 14 14 1 -1.2098391308942865e-06", "extra 52 14 14 1 -1.995358999113633e-06", "extra 50 14 14 1 -3.3566017329964814e-06"]}
+{"step": 13197, "utc": "2026-12-19T01:14:58.031Z", "event": "operation", "text": "Try second variation estimates at equal inputs."}
+{"step": 13197, "utc": "2026-12-19T01:15:02.591Z", "event": "result", "text": ["extra 53 6 6 0 -6.5427890904068e-08", "extra 53 6 6 1 -6.427583067306566e-08", "extra 52 6 6 1 -7.818773371766323e-08"]}
+{"step": 13198, "utc": "2026-12-19T01:15:07.607Z", "event": "operation", "text": "Inspect the preceding conditional overlap method."}
+{"step": 13199, "utc": "2026-12-19T01:15:13.976Z", "event": "operation", "text": "Compare the orbital recurrence at trial overlap caps."}
+{"step": 13200, "utc": "2026-12-19T01:15:23.158Z", "event": "operation", "text": "Try a case split with a two-mode gap matrix."}
+{"step": 13200, "utc": "2026-12-19T01:15:32.110Z", "event": "result", "text": ["probe 53 0 560 23 0 -5.024253543508789e-06", "probe 53 0 650 23 1 6.371258839102705e-06", "probe 53 650 0 50 1 3.535994410266594e-06", "probe 53 750 0 50 1 1.5691610542551906e-05", "probe 53 850 0 50 1 2.735613627887353e-05", "probe 53 1000 0 51 1 4.3726116263366435e-05", "probe 53 0 600 13 1 1.0369543506843386e-05", "probe 52 0 600 14 1 -5.200538637880784e-06"]}
+{"step": 13201, "utc": "2026-12-19T01:15:36.120Z", "event": "operation", "text": "Estimate paired overlaps by a diagonal majorant."}
+{"step": 13202, "utc": "2026-12-19T01:15:46.100Z", "event": "operation", "text": "Compare nearby spectral thresholds."}
+{"step": 13202, "utc": "2026-12-19T01:15:57.348Z", "event": "result", "text": ["probe 53 0 640 23 1 6.483826641749079e-06", "probe 53 640 0 50 1 2.1070952322385336e-06", "probe 52 0 585 8 1 -1.98413681735248e-06", "probe 52 600 660 31 1 -1.2135406020064783e-05", "probe 52 650 0 50 1 -1.5659548665912305e-05", "probe 52 750 0 50 1 -2.494922605525364e-06", "probe 52 0 583 6 1 -1.084626070300173e-06", "probe 51 0 575 9 1 -1.8726590522505505e-05"]}
+{"step": 13203, "utc": "2026-12-19T01:16:04.831Z", "event": "operation", "text": "Review the role of gap estimates in the orbital proof."}
+{"step": 13204, "utc": "2026-12-19T01:16:16.023Z", "event": "operation", "text": "Try unequal weights in the paired slot tests."}
+{"step": 13205, "utc": "2026-12-19T01:16:26.542Z", "event": "operation", "text": "Recheck the derivative of the paired powers under orbital rotations."}
+{"step": 13206, "utc": "2026-12-19T01:16:44.827Z", "event": "operation", "text": "Estimate the two individual overlap maxima rather than their sum."}
+{"step": 13207, "utc": "2026-12-19T01:16:53.751Z", "event": "operation", "text": "Test central cases assuming individual bounds 0.7 and 0.4."}
+{"step": 13208, "utc": "2026-12-19T01:16:58.061Z", "event": "operation", "text": "Check the signs of the two real parts in the primitive bracket."}
+{"step": 13208, "utc": "2026-12-19T01:17:01.528Z", "event": "result", "text": ["probe 53 0 0 49 400 1.0804330140068854e-05", "probe 52 0 0 49 400 -9.46284358023514e-06", "probe 51 0 0 49 400 -3.19984291918764e-05", "probe 50 0 0 49 400 -5.519981551292854e-05", "probe 52 0 750 26 400 3.2540157098147337e-06", "probe 52 750 0 50 400 -2.570141000693591e-06", "probe 51 0 715 20 400 -1.1259458678048752e-05", "probe 51 750 0 50 400 -2.2714019602323948e-05"]}
+{"step": 13209, "utc": "2026-12-19T01:17:09.587Z", "event": "operation", "text": "Compare two ranges for the middle eigenvalue."}
+{"step": 13209, "utc": "2026-12-19T01:17:18.789Z", "event": "result", "text": ["probe 52 0 750 24 400 4.075945342079114e-06", "probe 52 0 780 31 400 4.4877498798928604e-07", "probe 52 780 0 50 400 1.403673937489433e-06", "probe 52 735 780 31 400 6.557545310568307e-06", "probe 52 0 735 20 400 6.536501211055177e-06", "probe 52 0 700 11 400 1.1730649415277396e-05", "probe 51 0 687 10 385 -2.384503915536876e-06", "probe 51 0 687 8 380 -4.899734651552308e-07"]}
+{"step": 13210, "utc": "2026-12-19T01:17:28.751Z", "event": "operation", "text": "Select quadratic majorants over the candidate overlap domain."}
+{"step": 13211, "utc": "2026-12-19T01:17:37.473Z", "event": "operation", "text": "Check their first and second primitive levels and probe smaller dimensions."}
+{"step": 13211, "utc": "2026-12-19T01:17:44.266Z", "event": "result", "text": ["probe 52 0 730 20 400 6.600168764039627e-06", "probe 52 730 780 35 400 3.829687205588376e-06", "probe 52 0 780 35 400 -1.7534247303692853e-06", "probe 51 0 681 6 380 1.1434707523659743e-06", "probe 51 0 690 10 365 3.098856365828885e-08", "probe 51 0 710 15 350 -2.5820780802143187e-06", "probe 51 0 720 15 320 1.162861952787504e-07"]}
+{"step": 13212, "utc": "2026-12-19T01:17:53.669Z", "event": "operation", "text": "Read back the first-level tangent argument."}
+{"step": 13213, "utc": "2026-12-19T01:18:00.409Z", "event": "operation", "text": "Test whether the extra spectral gap matrix is needed."}
+{"step": 13214, "utc": "2026-12-19T01:18:08.271Z", "event": "operation", "text": "Compare the resulting margins without the extra matrix."}
+{"step": 13214, "utc": "2026-12-19T01:18:08.335Z", "event": "result", "text": ["probe 52 0 0 21 400 3.2445880779302714e-06", "probe 52 730 0 35 400 2.922331109577262e-06", "probe 52 0 730 21 400 5.965484809638672e-06", "probe 53 0 0 50 400 1.0275593567148551e-05", "probe 52 0 0 35 400 -2.349688861235835e-06"]}
+{"step": 13215, "utc": "2026-12-19T01:18:23.193Z", "event": "operation", "text": "Check the dimension-dependent factors at the two endpoints."}
+{"step": 13216, "utc": "2026-12-19T01:18:31.433Z", "event": "operation", "text": "Inspect the dependence of the final row on the spectral cutoff."}
+{"step": 13217, "utc": "2026-12-19T01:18:41.165Z", "event": "operation", "text": "Generate integer identities."}
+{"step": 13218, "utc": "2026-12-19T01:18:54.243Z", "event": "operation", "text": "Verify record counts and parameters."}
+{"step": 13218, "utc": "2026-12-19T01:18:54.278Z", "event": "result", "text": ["recovered 52 4 - 49 108 807 [870809926, 909511927, 770506466, 703622948] [1123422089, 100000000]", "recovered 52 5 - 49 110 813 [848657446, 876330473, 758683579, 665439112] [1121808807, 100000000]", "recovered 52 6 - 49 112 819 [832036818, 843996553, 759251212, 638663527] [1120725107, 100000000]", "recovered 52 7 - 49 114 825 [821696088, 814308146, 770047681, 622764753] [560050231, 50000000]", "recovered 52 8 A 21 116 831 [0, 700000000, 700000000, 400000000] [1112888169, 100000000]", "recovered 52 8 B 35 116 831 [0, 700000000, 700000000, 400000000] [1112888169, 100000000]", "recovered 52 8 C 50 116 831 [0, 700000000, 700000000, 400000000] [1112888169, 100000000]", "recovered 53 4 - 49 108 807 [873493324, 911419305, 774772602, 708015100] [283150287, 25000000]", "recovered 53 5 - 49 110 813 [851883398, 878845492, 763182692, 670271327] [1131027293, 100000000]", "recovered 53 6 - 49 112 819 [835695901, 847083852, 763765543, 643796342] [564984419, 50000000]", "recovered 53 7 - 49 114 825 [825637867, 817909817, 774394995, 628074978] [45174333, 4000000]", "recovered 53 8 - 49 116 831 [0, 700000000, 700000000, 400000000] [561039479, 50000000]"]}
+{"step": 13219, "utc": "2026-12-19T01:19:11.498Z", "event": "operation", "text": "Check count tests at the noncentral cuts."}
+{"step": 13220, "utc": "2026-12-19T01:19:22.093Z", "event": "operation", "text": "Replace the cutoff 4.9 by 5 for the middle cut at 53 and regenerate that record."}
+{"step": 13220, "utc": "2026-12-19T01:19:23.760Z", "event": "result", "text": ["recovered 53 8 - 50 116 831 [0, 700000000, 700000000, 400000000] [561039479, 50000000]"]}
+{"step": 13221, "utc": "2026-12-19T01:19:54.450Z", "event": "operation", "text": "Write the raw trace verifier including the new overlap tests."}
+{"step": 13221, "utc": "2026-12-19T01:19:59.975Z", "event": "result", "text": ["gap 730 198032266", "gap 780 338949685", "- 4 52 49 807 212 374 108", "- 5 52 49 813 216 378 110", "- 6 52 49 819 220 382 112", "- 7 52 49 825 224 386 114"]}
+{"step": 13222, "utc": "2026-12-19T01:20:04.740Z", "event": "operation", "text": "Identify an unintended inexact endpoint in the polynomial identity check."}
+{"step": 13223, "utc": "2026-12-19T01:20:08.700Z", "event": "operation", "text": "Keep the half factor rational for integer endpoints."}
+{"step": 13224, "utc": "2026-12-19T01:20:36.202Z", "event": "operation", "text": "Implement the independent transfer calculation and different overlap multipliers."}
+{"step": 13225, "utc": "2026-12-19T01:20:40.947Z", "event": "operation", "text": "Compare all the exact counts."}
+{"step": 13225, "utc": "2026-12-19T01:20:41.001Z", "event": "result", "text": ["A 8 52 21 831 228 390 116", "B 8 52 35 831 228 390 116", "C 8 52 50 831 228 390 116", "- 4 53 49 807 212 374 108", "- 5 53 49 813 216 378 110", "- 6 53 49 819 220 382 112", "- 7 53 49 825 224 386 114", "- 8 53 50 831 228 390 116", "records, multipliers, positive blocks, pivots, coordinates 12 [9852, 2656, 4600, 1352]", "- 6 53 49 819 220 382 112", "- 7 53 49 825 224 386 114", "- 8 53 50 831 228 390 116", "transfer records, multipliers, positive blocks, pivots, coordinates 12 [9852, 2656, 4600, 1352]"]}
+{"step": 13226, "utc": "2026-12-19T01:21:17.853Z", "event": "operation", "text": "Prepare signed first-level examples, boundary tests and corruptions."}
+{"step": 13227, "utc": "2026-12-19T01:21:23.465Z", "event": "operation", "text": "Recheck the tangent condition for one maximized overlap."}
+{"step": 13227, "utc": "2026-12-19T01:21:23.524Z", "event": "result", "text": ["frame, polarization, invalid count rejections 900 25 2"]}
+{"step": 13228, "utc": "2026-12-19T01:21:54.707Z", "event": "operation", "text": "Detect a missing case-label guard during a wrong-dimension test."}
+{"step": 13229, "utc": "2026-12-19T01:22:02.539Z", "event": "operation", "text": "Reject an unsupported label before looking up the parameters."}
+{"step": 13230, "utc": "2026-12-19T01:22:08.675Z", "event": "operation", "text": "Verify the orbit dimension and primitive bracket."}
+{"step": 13231, "utc": "2026-12-19T01:22:26.706Z", "event": "operation", "text": "Write the overlap lemma using separate maximizing frames."}
+{"step": 13232, "utc": "2026-12-19T01:22:35.264Z", "event": "operation", "text": "Establish the first-level signs by differentiation."}
+{"step": 13233, "utc": "2026-12-19T01:22:40.363Z", "event": "operation", "text": "Check the final control results."}
+{"step": 13234, "utc": "2026-12-19T01:23:03.471Z", "event": "operation", "text": "Extend the domain to m at least six times the repeated half-degree using two intervals."}
+{"step": 13234, "utc": "2026-12-19T01:23:03.533Z", "event": "result", "text": ["paired entries, determinant checks, cap differences, corruptions 9852 336 112 240"]}
+{"step": 13235, "utc": "2026-12-19T01:23:12.989Z", "event": "operation", "text": "Symbolically verify the three endpoint signs and all dimension-dependent identities."}
+{"step": 13235, "utc": "2026-12-19T01:23:13.617Z", "event": "result", "text": ["strict coefficients [3, 36, 112, 32]", "strict coefficients [8, 96, 304, 112]", "strict coefficients [6, 72, 240, 144]"]}
+{"step": 13236, "utc": "2026-12-19T01:23:44.440Z", "event": "operation", "text": "Apply the overlap lemma and the orbital bounds to 104 and 106 orbitals."}
+{"step": 13237, "utc": "2026-12-19T01:24:06.895Z", "event": "operation", "text": "Write the verification instructions and typeset the proof."}
+{"step": 13238, "utc": "2026-12-19T01:24:16.923Z", "event": "operation", "text": "Check both coordinate systems with the final label guard."}
+{"step": 13239, "utc": "2026-12-19T01:24:25.525Z", "event": "operation", "text": "Verify the current question, references, submission form and public contributions."}
+{"step": 13240, "utc": "2026-12-19T01:24:42.551Z", "event": "operation", "text": "Compare the six-page PDF, spectral bounds and all table entries against the exact arithmetic."}

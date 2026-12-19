@@ -688,3 +688,10 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 01:04–01:07. Tested stronger paired overlap constraints. The central cut was the obstacle at half-dimension 54. Polarization suggested fixing the last input and imposing a single full-order overlap on the two short inputs. This also works with the original overlap parameters.
 * 01:07–01:09. Recovered ten certificates at half-dimensions 54 and 55. The finite packing uses indices 3 and 4 as its first exceptions. Verified 8190 multipliers, 2200 positive blocks and 1120 vanishing coordinates by both direct and transfer calculations. Tests at 53 did not give a certificate.
 * 01:09–01:11. Checked 8190 paired entries, 280 determinant expressions, 110 high-precision cap differences, 25 complex polarization tests and 246 rejections. Verified all three pages against the tables and all thirty paired factors. The full conjecture remains open.
+
+## 32 fermions from 104 orbitals (19 December 2026 UTC)
+
+* 01:13–01:16. Higher removal and variation tests did not suffice. Tried spectral intervals, unequal weights and individual paired overlap bounds for equal inputs.
+* 01:16–01:19. Maximized the two overlaps in separate frames and tested two quadratic majorants. Obtained the needed bounds 7/10 and 2/5. Dropped the extra gap matrix. Corrected the spectral count cutoff from 4.9 to 5 at the 106-orbital middle cut.
+* 01:19–01:22. The independent transfer replay uses different overlap multipliers. Checked 9852 entries and 1352 vanishing coordinates. Used 900 tests of the signed first-level contributions and checked failure without the tangent condition. Corrected an inexact half in a test and validated case labels before lookup.
+* 01:22–01:24. Extended the analytic overlap bound to m at least six times the repeated half-degree. Checked the endpoint polynomials symbolically. Confirmed 240 corruptions and two invalid count tests, both spectral estimates, all records and all six pages. General question open.

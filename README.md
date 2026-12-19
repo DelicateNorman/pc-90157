@@ -2,11 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 108 orbitals onward
+## 32 fermions from 104 orbitals onward
+
+[Proof](frame32.pdf) · [source](frame32.md) · [data](frame32.jsonl.gz) · [integer verification](verifyframe32.py) · [independent replay](replayframe32.py) · [controls](checkframe32.py) · [symbolic identities](symbolicframe32.py)
+
+For 32 fermions we prove all even cuts in **every even dimension from 104 onward** and also 34 through 54, with all equality cases. The new contribution adds 104 and 106 to the [previous result](same32.pdf). Half-dimensions $28\le m\le51$ remain for the all-cut assertion at 32 particles. The general question is open.
+
+For a nonpaired maximizing triple with two identical inputs and half-degrees $k,k,m-2k$, $k\ge2$ and $m\ge6k$, maximizing the two paired overlaps in separate bases gives upper bounds $1-2k/m$ and $1-4k/m$. At 104 orbitals we also use the orbital residual estimates in two spectral intervals. Two exact checks verify 12 records containing 2,656 positive definite blocks and 1,352 vanishing coordinates.
+
+Use Python 3.10+ with assertions enabled, the earlier files in this directory, and SymPy for the final check. Keep the data compressed.
+
+~~~sh
+python3 -B verifyframe32.py
+python3 -B replayframe32.py
+python3 -B checkframe32.py
+python3 -B symbolicframe32.py
+~~~
+
+## Earlier threshold of 108 orbitals
 
 [Proof](same32.pdf) · [source](same32.md) · [data](same32.jsonl.gz) · [integer verification](verifysame32.py) · [transfer replay](replaysame32.py) · [controls](checksame32.py)
 
-At 32 particles we prove every even cut in **every even dimension from 108 onward** and also 34 through 54, with equality only for pairing powers up to phase and unitary change of orbitals. This adds 108 and 110 to the [previous range](orbital32.pdf). The all-cut gap at 32 particles is now $28\le m\le53$; the general question remains open.
+At 32 particles we prove every even cut in **every even dimension from 108 onward** and also 34 through 54, with equality only for pairing powers up to phase and unitary change of orbitals. This adds 108 and 110 to the [previous range](orbital32.pdf). The proof above extends this range.
 
 At the middle cut use polarization to keep the original state fixed while taking equal inputs. The additional equality is the vanishing of a sum of odd transfer weights. Two coordinate systems check ten integer certificates with 2,200 positive definite blocks and 1,120 zero coordinates.
 

@@ -2318,3 +2318,45 @@ transfer records, multipliers, positive blocks, pivots, coordinates 10 [8190, 22
 python3 -B checksame32.py
 complex polarization tests 25
 paired entries, determinant checks, cap differences, corruptions 8190 280 110 246
+
+32 fermions in every even dimension from 104 onward
+python3 -B verifyframe32.py
+gap 730 198032266
+gap 780 338949685
+- 4 52 49 807 212 374 108
+- 5 52 49 813 216 378 110
+- 6 52 49 819 220 382 112
+- 7 52 49 825 224 386 114
+A 8 52 21 831 228 390 116
+B 8 52 35 831 228 390 116
+C 8 52 50 831 228 390 116
+- 4 53 49 807 212 374 108
+- 5 53 49 813 216 378 110
+- 6 53 49 819 220 382 112
+- 7 53 49 825 224 386 114
+- 8 53 50 831 228 390 116
+records, multipliers, positive blocks, pivots, coordinates 12 [9852, 2656, 4600, 1352]
+python3 -B replayframe32.py
+gap 730 198032266
+gap 780 338949685
+- 4 52 49 807 212 374 108
+- 5 52 49 813 216 378 110
+- 6 52 49 819 220 382 112
+- 7 52 49 825 224 386 114
+A 8 52 21 831 228 390 116
+B 8 52 35 831 228 390 116
+C 8 52 50 831 228 390 116
+- 4 53 49 807 212 374 108
+- 5 53 49 813 216 378 110
+- 6 53 49 819 220 382 112
+- 7 53 49 825 224 386 114
+- 8 53 50 831 228 390 116
+transfer records, multipliers, positive blocks, pivots, coordinates 12 [9852, 2656, 4600, 1352]
+python3 -B checkframe32.py
+frame, polarization, invalid count rejections 900 25 2
+paired entries, determinant checks, cap differences, corruptions 9852 336 112 240
+python3 -B symbolicframe32.py
+strict coefficients [3, 36, 112, 32]
+strict coefficients [8, 96, 304, 112]
+strict coefficients [6, 72, 240, 144]
+General frame identities checked including d=6
