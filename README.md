@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 112 orbitals onward
+## 32 fermions from 108 orbitals onward
+
+[Proof](same32.pdf) · [source](same32.md) · [data](same32.jsonl.gz) · [integer verification](verifysame32.py) · [transfer replay](replaysame32.py) · [controls](checksame32.py)
+
+At 32 particles we prove every even cut in **every even dimension from 108 onward** and also 34 through 54, with equality only for pairing powers up to phase and unitary change of orbitals. This adds 108 and 110 to the [previous range](orbital32.pdf). The all-cut gap at 32 particles is now $28\le m\le53$; the general question remains open.
+
+At the middle cut use polarization to keep the original state fixed while taking equal inputs. The additional equality is the vanishing of a sum of odd transfer weights. Two coordinate systems check ten integer certificates with 2,200 positive definite blocks and 1,120 zero coordinates.
+
+Run with assertions enabled in this directory, with the earlier verifier files and the data compressed. Python 3.10+; gmpy2 is optional.
+
+~~~sh
+python3 -B verifysame32.py
+python3 -B replaysame32.py
+python3 -B checksame32.py
+~~~
+
+## Earlier threshold of 112 orbitals
 
 [Proof](orbital32.pdf) · [source](orbital32.md) · [data](orbital32.json.gz) · [integer verification](verifyorbital32.py) · [independent replay](replayorbital32.py) · [controls](checkorbital32.py) · [complex recurrence and boundary tests](checkorbitalforms32.py)
 
-At **32 fermions** the sharp Yang bound and its equality classification now hold for every even cut in **all even dimensions from 112 onward**, and also 34 through 54. The new proof covers $70\le m\le100$, adding even dimensions 140 through 198. It joins [the finite range](thirtytwo.pdf) to [the previous threshold](reserve32.pdf). Only $28\le m\le55$ remains for the all-cut statement at 32 particles. The full conjecture is open.
+At **32 fermions** the sharp Yang bound and its equality classification now hold for every even cut in **all even dimensions from 112 onward**, and also 34 through 54. The new proof covers $70\le m\le100$, adding even dimensions 140 through 198. It joins [the finite range](thirtytwo.pdf) to [the previous threshold](reserve32.pdf). The proof above extends this range.
 
 Orbital removals give a projected recursion for arbitrary complex forms. The overlap bound for a nonpaired maximizer restricts the sum of canonical weights. This provides a second lower bound on occupation at each step, reducing the error. Two exact calculations of [the spectral bounds](orbitalbound32.py) use [different tests for the occupations](replayorbitalbound32.py). The two matrix replays verify 341 certificates with 42,935 positive definite blocks and 34,689 zero coordinates.
 

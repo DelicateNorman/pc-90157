@@ -9560,3 +9560,51 @@
 {"step": 13152, "utc": "2026-12-19T01:02:45.354Z", "event": "result", "text": ["degree, cases, three support sizes, negative tests 6 5 [(924, 494, 66), (924, 495, 66), (924, 495, 66), (924, 495, 66), (924, 495, 66)] 20"]}
 {"step": 13153, "utc": "2026-12-19T01:02:57.724Z", "event": "operation", "text": "Check public contributions for the problem."}
 {"step": 13154, "utc": "2026-12-19T01:03:19.830Z", "event": "operation", "text": "Read back the main theorem, occupation bounds, projection and coefficient-sum estimate."}
+{"step": 13155, "utc": "2026-12-19T01:04:47.162Z", "event": "operation", "text": "Return to the earlier finite certificate search."}
+{"step": 13156, "utc": "2026-12-19T01:04:56.643Z", "event": "operation", "text": "Inspect the normalization and the spectral count."}
+{"step": 13157, "utc": "2026-12-19T01:05:13.023Z", "event": "operation", "text": "Test separate majorants for short and long inputs at the first primitive level."}
+{"step": 13158, "utc": "2026-12-19T01:05:51.113Z", "event": "operation", "text": "Compare proposed overlap parameters at smaller half-dimensions."}
+{"step": 13159, "utc": "2026-12-19T01:06:03.171Z", "event": "operation", "text": "The numerical central-cut candidate succeeds at 55 but fails at 54."}
+{"step": 13159, "utc": "2026-12-19T01:06:03.238Z", "event": "result", "text": ["pilot 55 8 cap 11.43771708 cut 4.9 margin 2.2489058409458586e-06", "pilot 55 7 cap 11.46855748 cut 4.9 margin 7.125338548596337e-06", "pilot 55 6 cap 11.47439128 cut 4.9 margin 4.436560861748927e-06", "pilot 55 5 cap 11.48449177 cut 4.9 margin 4.170109403473814e-05", "pilot 55 4 cap 11.49947672 cut 4.9 margin 2.929147652787468e-05", "pilot 54 8 cap 11.35136756 cut 4.9 margin -9.088837432131891e-06"]}
+{"step": 13160, "utc": "2026-12-19T01:06:12.492Z", "event": "operation", "text": "Inspect the finite raw verifier and transfer replay."}
+{"step": 13161, "utc": "2026-12-19T01:06:20.245Z", "event": "operation", "text": "Review all finite matrix rows and their hypotheses."}
+{"step": 13162, "utc": "2026-12-19T01:06:26.452Z", "event": "operation", "text": "Test noncentral cuts at 54 and nearby dimensions."}
+{"step": 13163, "utc": "2026-12-19T01:06:31.983Z", "event": "operation", "text": "Check the numerical margins for the four noncentral cuts."}
+{"step": 13163, "utc": "2026-12-19T01:06:36.755Z", "event": "result", "text": ["pilot 54 7 cap 11.38270492 cut 4.9 margin 7.82135616583448e-06", "pilot 54 6 cap 11.38867253 cut 4.9 margin 4.509368748038015e-06", "pilot 54 5 cap 11.39901161 cut 4.9 margin 4.492562400448341e-05", "pilot 54 4 cap 11.41436762 cut 4.9 margin 3.2851474847931444e-05", "pilot 53 7 cap 11.29358325 cut 4.9 margin 8.260656620528543e-06", "pilot 53 6 cap 11.29968838 cut 4.9 margin 4.509319826673255e-06", "pilot 53 5 cap 11.31027293 cut 4.9 margin 4.8372461204268864e-05", "pilot 53 4 cap 11.32601148 cut 4.9 margin 3.6738199594310704e-05"]}
+{"step": 13164, "utc": "2026-12-19T01:06:42.874Z", "event": "operation", "text": "Identify the full-order overlap coordinate for the middle cut."}
+{"step": 13165, "utc": "2026-12-19T01:06:52.840Z", "event": "operation", "text": "Compare adding a single full-order condition with several trace conditions."}
+{"step": 13166, "utc": "2026-12-19T01:07:01.246Z", "event": "operation", "text": "The single condition already yields a numerical candidate at 54."}
+{"step": 13166, "utc": "2026-12-19T01:07:02.774Z", "event": "result", "text": ["54 factors 1.3228807863666396e-05 1.3382192047068008e-05 1.3462775688821403e-05"]}
+{"step": 13167, "utc": "2026-12-19T01:07:07.138Z", "event": "operation", "text": "Test smaller half-dimensions."}
+{"step": 13168, "utc": "2026-12-19T01:07:14.753Z", "event": "operation", "text": "Inspect the transfer formula and independent determinant controls."}
+{"step": 13169, "utc": "2026-12-19T01:07:22.416Z", "event": "operation", "text": "The trial with that condition at 53 does not succeed."}
+{"step": 13169, "utc": "2026-12-19T01:07:22.456Z", "event": "result", "text": ["53 factors -3.976444304646962e-06 -3.816807282930506e-06 -3.730066862409239e-06"]}
+{"step": 13170, "utc": "2026-12-19T01:07:32.760Z", "event": "operation", "text": "Generate integer candidates and compare the earlier caps."}
+{"step": 13171, "utc": "2026-12-19T01:07:39.079Z", "event": "operation", "text": "Check the proposed stronger overlap parameters with rounding."}
+{"step": 13172, "utc": "2026-12-19T01:07:42.165Z", "event": "operation", "text": "The earlier caps also give positive search margins at 54 and 55."}
+{"step": 13172, "utc": "2026-12-19T01:07:45.545Z", "event": "result", "text": ["candidate 54 4 49 807 108 [876069904, 913247111, 778885448, 712301059]", "candidate 54 5 49 813 110 [854976822, 881259296, 767518798, 674993514]", "candidate 54 6 49 819 112 [839200264, 850050283, 768114331, 648816703]", "candidate 54 7 49 825 114 [829409531, 821373375, 778580686, 633271150]", "old cap trial 54 3.5283340437408308e-06", "candidate 54 8 49 831 116 [826086958, 757000000, 757000000, 546000000]", "candidate 55 4 49 807 108 [878545710, 915000262, 782852907, 716482721]", "candidate 55 5 49 813 110 [857945528, 883577925, 771700449, 679606970]", "candidate 55 6 49 819 112 [842559396, 852902868, 772306456, 653725506]", "candidate 55 7 49 825 114 [833021822, 824706684, 782613622, 638353967]", "old cap trial 55 1.214858660310594e-05", "candidate 55 8 49 831 116 [829787236, 761000000, 761000000, 551000000]"]}
+{"step": 13173, "utc": "2026-12-19T01:07:55.688Z", "event": "operation", "text": "Generate the final ten records using the earlier caps without the extra majorant."}
+{"step": 13174, "utc": "2026-12-19T01:08:15.032Z", "event": "operation", "text": "Check the ten sets of parameters."}
+{"step": 13174, "utc": "2026-12-19T01:08:15.059Z", "event": "result", "text": ["candidate 54 8 49 831 116 [826086958, 796955876, 796955876, 628112927]", "candidate 55 8 49 831 116 [829787236, 800692157, 800692157, 633253461]"]}
+{"step": 13175, "utc": "2026-12-19T01:08:39.667Z", "event": "operation", "text": "Implement raw traces and the odd transfer weight version of the extra scalar."}
+{"step": 13176, "utc": "2026-12-19T01:08:43.305Z", "event": "operation", "text": "Check the packing convention for all ten records."}
+{"step": 13177, "utc": "2026-12-19T01:08:47.699Z", "event": "operation", "text": "Use indices 3 and 4 as the initial exceptions and run both checks."}
+{"step": 13178, "utc": "2026-12-19T01:08:53.024Z", "event": "operation", "text": "Compare totals in the two coordinates."}
+{"step": 13179, "utc": "2026-12-19T01:08:56.646Z", "event": "operation", "text": "Compare positive blocks, strict pivots and cancellations per cut."}
+{"step": 13179, "utc": "2026-12-19T01:08:56.880Z", "event": "result", "text": ["4 54 49 807 212 374 108", "5 54 49 813 216 378 110", "6 54 49 819 220 382 112", "7 54 49 825 224 386 114", "8 54 49 831 228 390 116", "4 55 49 807 212 374 108", "5 55 49 813 216 378 110", "6 55 49 819 220 382 112", "7 55 49 825 224 386 114", "8 55 49 831 228 390 116", "records, multipliers, positive blocks, pivots, coordinates 10 [8190, 2200, 3820, 1120]", "4 54 49 807 212 374 108", "5 54 49 813 216 378 110", "6 54 49 819 220 382 112", "7 54 49 825 224 386 114", "8 54 49 831 228 390 116", "4 55 49 807 212 374 108", "5 55 49 813 216 378 110", "6 55 49 819 220 382 112", "7 55 49 825 224 386 114", "8 55 49 831 228 390 116", "transfer records, multipliers, positive blocks, pivots, coordinates 10 [8190, 2200, 3820, 1120]"]}
+{"step": 13180, "utc": "2026-12-19T01:09:01.096Z", "event": "operation", "text": "Inspect count thresholds near 53."}
+{"step": 13181, "utc": "2026-12-19T01:09:09.392Z", "event": "operation", "text": "Test sensitivity to the spectral cutoff at 53."}
+{"step": 13182, "utc": "2026-12-19T01:09:19.890Z", "event": "operation", "text": "Prepare complex polarization, disjoint inputs, paired trials and corruption checks."}
+{"step": 13182, "utc": "2026-12-19T01:09:19.941Z", "event": "result", "text": ["threshold 53 params 489 -1.4409442362527463e-05", "threshold 53 params 475 -1.3908024940331648e-05", "threshold 53 params 465 -1.3471604192276461e-05", "threshold 53 params 440 -1.2710487413489051e-05", "threshold 53 estimates 489 -3.929839777732271e-06", "threshold 53 estimates 475 -3.2543321939911163e-06", "threshold 53 estimates 465 -2.9556908540265574e-06", "threshold 53 estimates 440 -1.9792990307622834e-06"]}
+{"step": 13183, "utc": "2026-12-19T01:09:23.096Z", "event": "operation", "text": "Run the controls."}
+{"step": 13184, "utc": "2026-12-19T01:09:27.258Z", "event": "operation", "text": "Check the two elimination procedures."}
+{"step": 13184, "utc": "2026-12-19T01:09:27.318Z", "event": "result", "text": ["complex polarization tests 25"]}
+{"step": 13185, "utc": "2026-12-19T01:09:40.251Z", "event": "operation", "text": "Write the fixed-state polarization argument and the extra scalar."}
+{"step": 13186, "utc": "2026-12-19T01:09:53.161Z", "event": "operation", "text": "Verify the reference for finite certificates."}
+{"step": 13187, "utc": "2026-12-19T01:10:20.820Z", "event": "operation", "text": "Explain the cap tests, move bounds, and exact counts."}
+{"step": 13187, "utc": "2026-12-19T01:10:20.872Z", "event": "result", "text": ["paired entries, determinant checks, cap differences, corruptions 8190 280 110 246"]}
+{"step": 13188, "utc": "2026-12-19T01:10:24.426Z", "event": "operation", "text": "Confirm the negative controls and examples."}
+{"step": 13189, "utc": "2026-12-19T01:10:38.971Z", "event": "operation", "text": "Write the paired-factor check and typeset the proof."}
+{"step": 13190, "utc": "2026-12-19T01:10:44.215Z", "event": "operation", "text": "Review the theorem and tabulated counts in the typeset output."}
+{"step": 13191, "utc": "2026-12-19T01:11:10.242Z", "event": "operation", "text": "Check all thirty paired factors and compare every row of the table to both calculation logs."}
+{"step": 13192, "utc": "2026-12-19T01:11:16.030Z", "event": "operation", "text": "Verify the open problem statement, original literature, public contributions and submission form."}

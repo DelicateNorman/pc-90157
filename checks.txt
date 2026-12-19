@@ -2289,3 +2289,32 @@ python3 -B checkorbitalforms32.py
 endpoints, perturbations, complex Grams, gap violations 217 434 186 186
 degree, cases, three support sizes, negative tests 4 5 [(495, 66, 1), (495, 66, 1), (495, 66, 1), (495, 66, 1), (495, 66, 1)] 20
 degree, cases, three support sizes, negative tests 6 5 [(924, 494, 66), (924, 495, 66), (924, 495, 66), (924, 495, 66), (924, 495, 66)] 20
+
+32 fermions in every even dimension from 108 onward
+python3 -B verifysame32.py
+4 54 49 807 212 374 108
+5 54 49 813 216 378 110
+6 54 49 819 220 382 112
+7 54 49 825 224 386 114
+8 54 49 831 228 390 116
+4 55 49 807 212 374 108
+5 55 49 813 216 378 110
+6 55 49 819 220 382 112
+7 55 49 825 224 386 114
+8 55 49 831 228 390 116
+records, multipliers, positive blocks, pivots, coordinates 10 [8190, 2200, 3820, 1120]
+python3 -B replaysame32.py
+4 54 49 807 212 374 108
+5 54 49 813 216 378 110
+6 54 49 819 220 382 112
+7 54 49 825 224 386 114
+8 54 49 831 228 390 116
+4 55 49 807 212 374 108
+5 55 49 813 216 378 110
+6 55 49 819 220 382 112
+7 55 49 825 224 386 114
+8 55 49 831 228 390 116
+transfer records, multipliers, positive blocks, pivots, coordinates 10 [8190, 2200, 3820, 1120]
+python3 -B checksame32.py
+complex polarization tests 25
+paired entries, determinant checks, cap differences, corruptions 8190 280 110 246
