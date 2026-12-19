@@ -2,11 +2,29 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: all even splits from 88 orbitals
+## 32 fermions: all even splits from 86 orbitals
+
+[Proof](active86.pdf) · [source](active86.md) · [46 terminal records](active86.jsonl.gz) · [5 sector trees](sectors86.jsonl.gz) · [direct verification](verifyactive86.py) · [independent replay](replayactive86.py)
+
+The new case is the 16/16 split in 86 orbitals. The sharp value is 2588940200/1239389 at trace 601080390, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. At 32 particles this leaves the middle split in even dimensions 56–84 in this series. The general problem is open.
+
+The argument tests the norming equations on active paired subspaces and retains an orbital matrix in the simultaneous particle and hole comparison. The proof scripts use [marked moments](sine86.py) and [Newton expansion](replaysine86.py), [sector inequalities](sectors86.py) and [direct raising](replaysectors86.py), [pooled slopes](prefix86.py) and [closed-cell secants](replayprefix86.py). There are separate [terminal](checkactive86.py), [sector](checksectors86.py) and [orbital](checkorbit86.py) controls.
+
+Leave both data files compressed and keep previous programs for imports. Use Python 3.10+ with assertions enabled. gmpy2 is optional for speed; the supplemental numerical orbital test uses NumPy. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifyactive86.py
+python3 -B replayactive86.py
+python3 -B checkactive86.py
+python3 -B checksectors86.py
+python3 -B checkorbit86.py
+~~~
+
+## Earlier result: all even splits of 32 fermions from 88 orbitals
 
 [Proof](tilted88.pdf) · [source](tilted88.md) · [41 integer records](tilted88.jsonl.gz) · [252 supporting planes](planes88.jsonl.gz) · [direct verification](verifytilted88.py) · [transfer replay](replaytilted88.py) · [controls](checktilted88.py)
 
-The new case is 16/16 in 88 orbitals. The sharp value is 2723430600/1239389 with trace 601080390; equality characterizes normalized sixteenth pairing powers up to phase and change of orbital basis. At 32 particles this leaves 16/16 in even dimensions 56–86 in this series. The general conjecture remains open.
+The new case is 16/16 in 88 orbitals. The sharp value is 2723430600/1239389 with trace 601080390; equality characterizes normalized sixteenth pairing powers up to phase and change of orbital basis. At that point the remaining cases were 16/16 in even dimensions 56–86. The general conjecture remains open.
 
 The proof conditions on the occupation of the first 38 canonical pairs to control both the leading eigenvalue and a shift in the trace comparison. It uses [marked moments](sine88.py) and a [Newton expansion](replaysine88.py) for the phase bound, and [divided powers and vertex enumeration](prefix88.py) and [reciprocal coordinates and clipping](replayprefix88.py) for the simultaneous partial sums.
 
