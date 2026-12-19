@@ -2048,3 +2048,43 @@ record and count rejections 26
 paired entries, corruptions including counts 15860 283
 python3 -B checkpointstates32.py
 threshold equalities, perturbations, ordinary cap controls, subsets 3 6 10 13
+
+32 fermions in every even dimension from 390 onward
+python3 -B verifymode32.py
+second mode (26, 37, 30, 14719025)
+4 plain scalar tests 49
+4 plain [26, 6266, 2652, 2392]
+5 plain scalar tests 49
+5 plain [26, 6630, 2964, 2522]
+6 plain scalar tests 49
+6 plain [26, 6838, 3120, 2600]
+7 plain scalar tests 49
+7 plain [26, 7046, 3276, 2652]
+8 far scalar tests 82
+8 far [26, 7228, 3406, 2704]
+8 near scalar tests 81
+8 near [26, 7228, 3406, 2704]
+records, multipliers, positive blocks, zero coordinates [156, 41236, 18824, 15574]
+python3 -B replaymode32.py
+independent second mode (1664, 195, 140727296)
+4 plain 2652 2392
+5 plain 2964 2522
+6 plain 3120 2600
+7 plain 3276 2652
+8 far 3406 2704
+8 near 3406 2704
+records, positive matrices, transfer checks 156 18824 15574
+python3 -B checkmode32.py
+range and bound rejections 5
+4 plain trial 2410 cap [104, 2548] rejections 41
+5 plain trial 2550 cap [104, 2548] rejections 41
+6 plain trial 2630 cap [104, 2548] rejections 41
+7 plain trial 2710 cap [104, 2548] rejections 41
+8 far trial 2780 cap [260, 2548] rejections 45
+8 near trial 2780 cap [260, 2548] rejections 45
+paired entries, total rejections 15860 259
+python3 -B checkmodeforms32.py
+boundary and perturbations 78
+degree 4 pure, other, crossing outputs (28, 1792, 8)
+degree 6 pure, other, crossing outputs (56, 7952, 28)
+degree 8 pure, other, crossing outputs (70, 12800, 56)

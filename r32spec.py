@@ -34,12 +34,14 @@ def test_signs(d,vec):
 
 
 
-def blocks(cut,m,ordinary=False,*,edge=R(27,10),price=300,strong=False):
+def blocks(cut,m,ordinary=False,*,edge=R(27,10),price=300,strong=False,far=False):
     k=16-cut
     caps=[R(j*(m-j+1),m) for j in (m-cut,m-k,16,cut,k,m-16)]
+    assert not far or (strong and cut==8)
     if strong and not ordinary:
         assert cut==8
         caps=[v-R(h,m*m) for v,h in zip(caps,(150,150,600,130,130,0),strict=True)]
+        if far:caps[2]-=R(15,1000)
     elif not ordinary:caps[2]-=R(330,m*m)
     c=(cut,k,m-16)
     n=m*2

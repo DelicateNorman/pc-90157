@@ -9110,3 +9110,94 @@
 {"step": 12825, "utc": "2026-12-18T23:43:53.178Z", "event": "operation", "text": "Verify original problem, current submission and contribution form."}
 {"step": 12826, "utc": "2026-12-18T23:44:10.589Z", "event": "operation", "text": "Check the catalogue and posted contributions."}
 {"step": 12827, "utc": "2026-12-18T23:44:17.257Z", "event": "operation", "text": "Compare the finite conjecture with the leading-order theorem."}
+{"step": 12828, "utc": "2026-12-18T23:45:59.918Z", "event": "operation", "text": "Review the previous split and the low-purity diagnostics for smaller dimensions."}
+{"step": 12829, "utc": "2026-12-18T23:46:38.250Z", "event": "operation", "text": "Check the row scaling, odd projections and feasibility tests."}
+{"step": 12830, "utc": "2026-12-18T23:46:44.087Z", "event": "operation", "text": "Probe conditional cutoffs at selected small counts. Inspect the restricted canonical-pair projection."}
+{"step": 12831, "utc": "2026-12-18T23:46:51.763Z", "event": "operation", "text": "Check the matrix search and earlier overlap implementations."}
+{"step": 12832, "utc": "2026-12-18T23:47:00.055Z", "event": "operation", "text": "Review the previous reduction to a repeated input."}
+{"step": 12833, "utc": "2026-12-18T23:47:06.352Z", "event": "operation", "text": "Check which rows used strict caps and which require ordinary move ratios."}
+{"step": 12834, "utc": "2026-12-18T23:47:18.281Z", "event": "operation", "text": "Inspect the paired overlap proof and tangent signs."}
+{"step": 12835, "utc": "2026-12-18T23:47:23.884Z", "event": "operation", "text": "Review the conditional moment bounds at 200."}
+{"step": 12836, "utc": "2026-12-18T23:47:30.340Z", "event": "operation", "text": "Check more eigenvalue counts. The test at two modes is insufficient to certify the full excess bound."}
+{"step": 12837, "utc": "2026-12-18T23:47:42.382Z", "event": "operation", "text": "Inspect the recurrence and central-cut diagnostics."}
+{"step": 12838, "utc": "2026-12-18T23:47:49.445Z", "event": "operation", "text": "Revisit the crossed term for simultaneous removals."}
+{"step": 12839, "utc": "2026-12-18T23:48:13.105Z", "event": "operation", "text": "Compare cutoffs by mode count."}
+{"step": 12840, "utc": "2026-12-18T23:48:36.537Z", "event": "operation", "text": "Inspect the last cubic and cap parameters."}
+{"step": 12841, "utc": "2026-12-18T23:48:44.807Z", "event": "operation", "text": "Set up an upper purity row and a tighter bound on the first eigenvalue."}
+{"step": 12842, "utc": "2026-12-18T23:48:51.238Z", "event": "operation", "text": "Enable alternative branches for fixed-dimension recovery."}
+{"step": 12843, "utc": "2026-12-18T23:48:53.878Z", "event": "operation", "text": "Test a cutoff of 1.5 in the near regime."}
+{"step": 12844, "utc": "2026-12-18T23:49:00.306Z", "event": "operation", "text": "Inspect failures below 200."}
+{"step": 12844, "utc": "2026-12-18T23:49:00.331Z", "event": "result", "text": ["fixed 8 low 210 0.6 1.25 0.030755813298535842 573", "fixed 8 low 200 0.6 1.25 0.0028541317597232277 525"]}
+{"step": 12845, "utc": "2026-12-18T23:49:08.575Z", "event": "operation", "text": "Compare upper purity, far, high, low and plain systems."}
+{"step": 12846, "utc": "2026-12-18T23:49:13.519Z", "event": "operation", "text": "Inspect the effect of the upper purity row."}
+{"step": 12846, "utc": "2026-12-18T23:49:18.733Z", "event": "result", "text": ["fixed 8 upper 210 0.6 1.25 0.02852295840428769 495", "fixed 8 upper 200 0.6 1.25 0.0027678819229464396 495", "fixed 8 upper 195 0.6 1.25 0.004108426164515522 543"]}
+{"step": 12847, "utc": "2026-12-18T23:49:24.764Z", "event": "operation", "text": "Check alternative caps in the earlier finite solution."}
+{"step": 12848, "utc": "2026-12-18T23:49:27.665Z", "event": "operation", "text": "Collect the first far and high cases."}
+{"step": 12848, "utc": "2026-12-18T23:49:33.179Z", "event": "result", "text": ["fixed 8 far 210 0.6 1.25 0.03102792591492647 507", "fixed 8 far 200 0.6 1.25 0.02555711823692358 485", "fixed 8 far 195 0.6 1.25 0.022372434105335157 498", "fixed 8 far 190 0.6 1.25 0.01891294767139263 486", "fixed 8 far 180 0.6 1.25 0.009761922163276713 477", "fixed 8 high 210 0.6 1.25 0.012680766193768374 505", "fixed 8 low 210 0.6 1.25 0.0419800586238298 553", "fixed 8 low 200 0.6 1.25 0.021724566905012902 527", "fixed 8 low 195 0.6 1.25 0.003780773173975998 514"]}
+{"step": 12849, "utc": "2026-12-18T23:49:48.149Z", "event": "operation", "text": "Compare the low and plain systems."}
+{"step": 12849, "utc": "2026-12-18T23:49:48.238Z", "event": "result", "text": ["fixed 8 low 190 0.6 1.25 0.007838306411813328 542", "fixed 7 plain 210 0.6 1.25 0.031214908247187385 443", "fixed 7 plain 200 0.6 1.25 0.031036606542651266 438", "fixed 7 plain 195 0.6 1.25 0.03115878482898965 445", "fixed 7 plain 190 0.6 1.25 0.03167306434140972 437", "fixed 7 plain 180 0.6 1.25 0.03087226176533586 421", "fixed 7 plain 175 0.6 1.25 0.02968565164576023 423", "fixed 7 plain 170 0.6 1.25 0.028305434935612942 427", "fixed 7 plain 160 0.6 1.25 0.02516708020326461 443", "fixed 7 plain 150 0.6 1.25 0.017609199500407572 499", "fixed 4 plain 210 0.6 1.25 0.012155453131309332 319", "fixed 4 plain 200 0.6 1.25 0.012873906530827836 376", "fixed 4 plain 195 0.6 1.25 0.013100669970939926 363", "fixed 4 plain 190 0.6 1.25 0.01342504556733717 357", "fixed 4 plain 180 0.6 1.25 0.013441462592863706 298", "fixed 4 plain 175 0.6 1.25 0.013240387686666686 307", "fixed 4 plain 170 0.6 1.25 0.01442986573554037 319", "fixed 4 plain 160 0.6 1.25 0.013853072910740312 296", "fixed 4 plain 150 0.6 1.25 0.01527277731828289 298"]}
+{"step": 12850, "utc": "2026-12-18T23:49:50.967Z", "event": "operation", "text": "Review two-mode inequalities and occupation estimates."}
+{"step": 12851, "utc": "2026-12-18T23:50:19.558Z", "event": "operation", "text": "Check pair deletion without assuming simultaneous diagonalization."}
+{"step": 12852, "utc": "2026-12-18T23:51:34.187Z", "event": "operation", "text": "Try three decreases in the far cap and two possible near cutoffs."}
+{"step": 12852, "utc": "2026-12-18T23:51:40.696Z", "event": "result", "text": ["fixed 8 far 210 0.6 1.25 0.013525458638517566 505"]}
+{"step": 12853, "utc": "2026-12-18T23:51:44.171Z", "event": "operation", "text": "Inspect the two smaller cap changes."}
+{"step": 12853, "utc": "2026-12-18T23:51:49.185Z", "event": "result", "text": ["fixed 8 far 210 0.6 1.25 0.025157656092683774 511", "fixed 8 far 200 0.6 1.25 0.01724901175421733 465", "fixed 8 far 195 0.6 1.25 0.009341767411040421 487"]}
+{"step": 12854, "utc": "2026-12-18T23:52:02.657Z", "event": "operation", "text": "Compare 1.6 and 1.8 at 195."}
+{"step": 12854, "utc": "2026-12-18T23:52:07.671Z", "event": "result", "text": ["fixed 8 far 210 0.6 1.25 0.029530909084428923 499", "fixed 8 far 200 0.6 1.25 0.02312853516134454 488", "fixed 8 far 195 0.6 1.25 0.019279936281444685 491", "fixed 8 far 190 0.6 1.25 0.015173960371177806 487", "fixed 8 low 210 0.6 1.25 0.028351676137274812 569", "fixed 8 low 200 0.6 1.25 0.0022260551986056716 527", "fixed 8 low 195 0.6 1.25 0.0016659171558151187 543", "fixed 8 low 210 0.6 1.25 0.022963222172027523 574", "fixed 8 low 200 0.6 1.25 0.0050205651430508935 533"]}
+{"step": 12855, "utc": "2026-12-18T23:52:19.967Z", "event": "operation", "text": "Evaluate the two-by-two bound using whole-pair residuals and single occupations."}
+{"step": 12856, "utc": "2026-12-18T23:52:24.302Z", "event": "operation", "text": "Compare the resulting norms across the single-occupation mass range."}
+{"step": 12857, "utc": "2026-12-18T23:52:30.939Z", "event": "operation", "text": "Test uniform constants across this range."}
+{"step": 12858, "utc": "2026-12-18T23:52:36.381Z", "event": "operation", "text": "Check the overlap and cap tests at 195."}
+{"step": 12859, "utc": "2026-12-18T23:52:40.360Z", "event": "operation", "text": "Enable further scaling choices in pointwise correction."}
+{"step": 12860, "utc": "2026-12-18T23:52:48.092Z", "event": "operation", "text": "Start the six systems over 195 to 220."}
+{"step": 12861, "utc": "2026-12-18T23:52:55.262Z", "event": "operation", "text": "Verify the one-mode weight bound with singles."}
+{"step": 12862, "utc": "2026-12-18T23:52:58.840Z", "event": "operation", "text": "Review earlier equality and maximum comparisons."}
+{"step": 12863, "utc": "2026-12-18T23:53:14.002Z", "event": "operation", "text": "Inspect both middle branches and the 14/18 cut."}
+{"step": 12863, "utc": "2026-12-18T23:53:19.016Z", "event": "result", "text": ["fixed 8 low 196 0.6 1.25 0.003347726779527052 546", "fixed 8 low 197 0.6 1.25 0.00507845010246038 574", "fixed 8 low 198 0.6 1.25 0.0066496952805876145 521", "fixed 8 low 199 0.6 1.25 0.001980906350507385 561", "fixed 8 low 201 0.6 1.25 0.002627622109297381 575", "fixed 8 low 202 0.6 1.25 0.003019144808688296 548", "fixed 8 low 203 0.6 1.25 0.003407230960324043 567", "fixed 8 low 204 0.6 1.25 0.0038257646407122816 533", "fixed 8 low 205 0.6 1.25 0.01778191348885566 527", "fixed 8 low 206 0.6 1.25 0.018578639040695462 549", "fixed 8 low 207 0.6 1.25 0.021852699507679024 570", "fixed 8 low 208 0.6 1.25 0.024090163089584594 579", "fixed 8 low 209 0.6 1.25 0.02619040561370374 602", "fixed 8 low 211 0.6 1.25 0.03051733987880495 586", "fixed 7 plain 207 0.6 1.25 0.031110655246602028 447", "fixed 7 plain 208 0.6 1.25 0.031142432936946306 448", "fixed 7 plain 209 0.6 1.25 0.031173399286937103 453", "fixed 7 plain 211 0.6 1.25 0.031268053685858124 457", "fixed 7 plain 212 0.6 1.25 0.03131878209260285 457", "fixed 7 plain 213 0.6 1.25 0.03138045630855359 452", "fixed 7 plain 214 0.6 1.25 0.0314317674929097 470", "fixed 7 plain 215 0.6 1.25 0.031488571290581344 459", "fixed 7 plain 216 0.6 1.25 0.03157335218440011 434", "fixed 7 plain 217 0.6 1.25 0.03163800982725784 460", "fixed 7 plain 218 0.6 1.25 0.031758598139522885 454", "fixed 7 plain 219 0.6 1.25 0.03185703776076201 462", "fixed 7 plain 220 0.6 1.25 0.032220337222558876 425"]}
+{"step": 12864, "utc": "2026-12-18T23:53:26.123Z", "event": "operation", "text": "Check for missing records."}
+{"step": 12865, "utc": "2026-12-18T23:53:43.132Z", "event": "operation", "text": "Inspect the last groups."}
+{"step": 12865, "utc": "2026-12-18T23:53:44.576Z", "event": "result", "text": ["fixed 6 plain 195 0.6 1.25 0.08906600096549123 399", "fixed 6 plain 196 0.6 1.25 0.08884745201428883 392", "fixed 6 plain 197 0.6 1.25 0.08861421269150656 412", "fixed 6 plain 198 0.6 1.25 0.08938098561379366 382", "fixed 6 plain 199 0.6 1.25 0.08843269666036507 399", "fixed 6 plain 200 0.6 1.25 0.08825371166474591 390", "fixed 6 plain 201 0.6 1.25 0.08785236319828464 402", "fixed 6 plain 202 0.6 1.25 0.0874417433043573 410", "fixed 6 plain 203 0.6 1.25 0.08850952233559493 420", "fixed 4 plain 212 0.6 1.25 0.008261661108532792 318", "fixed 4 plain 213 0.6 1.25 0.011842177147470075 323", "fixed 4 plain 214 0.6 1.25 0.011396347935563747 336", "fixed 4 plain 215 0.6 1.25 0.011357142042146206 325", "fixed 4 plain 216 0.6 1.25 0.011441982278970449 318", "fixed 4 plain 217 0.6 1.25 0.011234861683546272 329", "fixed 4 plain 218 0.6 1.25 0.011175059727472856 347", "fixed 4 plain 219 0.6 1.25 0.011300263595435272 345", "fixed 4 plain 220 0.6 1.25 0.01107263542094196 348"]}
+{"step": 12866, "utc": "2026-12-18T23:53:54.607Z", "event": "operation", "text": "Implement the reduced far cap and data packing."}
+{"step": 12867, "utc": "2026-12-18T23:54:07.534Z", "event": "operation", "text": "Implement the two exact replays."}
+{"step": 12868, "utc": "2026-12-18T23:54:18.560Z", "event": "operation", "text": "Inspect cap assignments and cancellation checks."}
+{"step": 12869, "utc": "2026-12-18T23:54:25.745Z", "event": "operation", "text": "Pack the 156 records."}
+{"step": 12870, "utc": "2026-12-18T23:54:36.226Z", "event": "operation", "text": "Implement uniform scalar bounds and 37 determinant tests."}
+{"step": 12871, "utc": "2026-12-18T23:54:39.458Z", "event": "operation", "text": "Start the raw check and collect the least determinant."}
+{"step": 12871, "utc": "2026-12-18T23:54:40.536Z", "event": "result", "text": ["second mode (26, 37, 30, 14719025)"]}
+{"step": 12872, "utc": "2026-12-18T23:54:48.596Z", "event": "operation", "text": "Implement independent dyadic row-Gram checks by dimension."}
+{"step": 12873, "utc": "2026-12-18T23:54:51.612Z", "event": "operation", "text": "Collect all 18824 positive matrices in raw traces."}
+{"step": 12873, "utc": "2026-12-18T23:54:55.885Z", "event": "result", "text": ["4 plain scalar tests 49", "4 plain [26, 6266, 2652, 2392]", "5 plain scalar tests 49", "5 plain [26, 6630, 2964, 2522]", "6 plain scalar tests 49", "6 plain [26, 6838, 3120, 2600]", "7 plain scalar tests 49", "7 plain [26, 7046, 3276, 2652]", "8 far [26, 7228, 3406, 2704]", "8 near scalar tests 81", "8 near [26, 7228, 3406, 2704]", "records, multipliers, positive blocks, zero coordinates [156, 41236, 18824, 15574]"]}
+{"step": 12874, "utc": "2026-12-18T23:55:01.439Z", "event": "operation", "text": "Start transfer replay and identify a syntax error in the generator."}
+{"step": 12875, "utc": "2026-12-18T23:55:08.026Z", "event": "operation", "text": "Fix indentation of the far-case branch."}
+{"step": 12876, "utc": "2026-12-18T23:55:10.842Z", "event": "operation", "text": "Check 1664 intervals and start the transfer calculations."}
+{"step": 12876, "utc": "2026-12-18T23:55:12.723Z", "event": "result", "text": ["independent second mode (1664, 195, 140727296)"]}
+{"step": 12877, "utc": "2026-12-18T23:55:26.245Z", "event": "operation", "text": "Collect all 15574 transfer coordinates."}
+{"step": 12877, "utc": "2026-12-18T23:55:26.286Z", "event": "result", "text": ["4 plain 2652 2392", "5 plain 2964 2522", "6 plain 3120 2600", "7 plain 3276 2652", "8 far 3406 2704", "8 near 3406 2704", "records, positive matrices, transfer checks 156 18824 15574"]}
+{"step": 12878, "utc": "2026-12-18T23:55:36.156Z", "event": "operation", "text": "Add changed cap, cutoff, wrong interval and sign controls."}
+{"step": 12879, "utc": "2026-12-18T23:55:39.252Z", "event": "operation", "text": "Run paired-state and rejection tests."}
+{"step": 12879, "utc": "2026-12-18T23:55:40.228Z", "event": "result", "text": ["range and bound rejections 5"]}
+{"step": 12880, "utc": "2026-12-18T23:55:44.109Z", "event": "operation", "text": "Inspect the exact exterior-algebra operations."}
+{"step": 12881, "utc": "2026-12-18T23:55:59.819Z", "event": "operation", "text": "Prepare boundary states and complex residual examples."}
+{"step": 12882, "utc": "2026-12-18T23:56:02.661Z", "event": "operation", "text": "Check the first four paired groups."}
+{"step": 12882, "utc": "2026-12-18T23:56:07.674Z", "event": "result", "text": ["4 plain trial 2410 cap [104, 2548] rejections 41", "5 plain trial 2550 cap [104, 2548] rejections 41", "6 plain trial 2630 cap [104, 2548] rejections 41", "7 plain trial 2710 cap [104, 2548] rejections 41"]}
+{"step": 12883, "utc": "2026-12-18T23:56:10.815Z", "event": "operation", "text": "Verify the conjugation convention."}
+{"step": 12884, "utc": "2026-12-18T23:56:22.013Z", "event": "operation", "text": "Implement the four-block action, weighted residual and crossing checks."}
+{"step": 12885, "utc": "2026-12-18T23:56:24.830Z", "event": "operation", "text": "Collect all 259 rejections."}
+{"step": 12885, "utc": "2026-12-18T23:56:24.865Z", "event": "result", "text": ["8 far trial 2780 cap [260, 2548] rejections 45", "8 near trial 2780 cap [260, 2548] rejections 45", "paired entries, total rejections 15860 259"]}
+{"step": 12886, "utc": "2026-12-18T23:56:27.496Z", "event": "operation", "text": "Check the split point, perturbations and complex exterior tests at three degrees."}
+{"step": 12886, "utc": "2026-12-18T23:56:30.311Z", "event": "result", "text": ["boundary and perturbations 78"]}
+{"step": 12887, "utc": "2026-12-18T23:56:46.963Z", "event": "operation", "text": "State the second eigenvalue lemma and canonical-sector reduction."}
+{"step": 12888, "utc": "2026-12-18T23:56:58.200Z", "event": "operation", "text": "Check the references for the one-mode inequality."}
+{"step": 12889, "utc": "2026-12-18T23:57:16.014Z", "event": "operation", "text": "Derive the occupation and centered whole-pair residual bounds."}
+{"step": 12890, "utc": "2026-12-18T23:57:28.620Z", "event": "operation", "text": "Bound the four blocks of the removal map."}
+{"step": 12891, "utc": "2026-12-18T23:57:39.823Z", "event": "operation", "text": "Describe both norm tests with their rounding rules."}
+{"step": 12892, "utc": "2026-12-18T23:57:50.953Z", "event": "operation", "text": "Record the maximum comparison and cap parameters."}
+{"step": 12893, "utc": "2026-12-18T23:58:04.634Z", "event": "operation", "text": "Specify the far and near cases, spectral rows and integer packing."}
+{"step": 12894, "utc": "2026-12-18T23:58:15.086Z", "event": "operation", "text": "Document reproduction and boundary controls."}
+{"step": 12895, "utc": "2026-12-18T23:58:18.173Z", "event": "operation", "text": "Typeset the proof."}
+{"step": 12896, "utc": "2026-12-18T23:58:24.704Z", "event": "operation", "text": "Inspect page boundaries and numerical results."}
+{"step": 12897, "utc": "2026-12-18T23:58:29.727Z", "event": "operation", "text": "Adjust page geometry."}
+{"step": 12898, "utc": "2026-12-18T23:58:34.870Z", "event": "operation", "text": "Read back the canonical-pair bounds and norm tests."}
+{"step": 12899, "utc": "2026-12-18T23:58:39.904Z", "event": "operation", "text": "Check equation numbers and the defaults for earlier cases."}
+{"step": 12900, "utc": "2026-12-18T23:58:49.147Z", "event": "operation", "text": "Prepare the PDF and program output comparison."}
+{"step": 12901, "utc": "2026-12-18T23:58:55.659Z", "event": "operation", "text": "Confirm both defaults, all six groups, the scaled minimum and the upper eigenvalue."}
