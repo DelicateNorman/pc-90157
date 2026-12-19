@@ -2,13 +2,30 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## Sharp bound for a single pair mode; 14/18 in four more dimensions
+## 32 fermions: the 14/18 split from 74 orbitals
+
+[Six-orbital phase inequality and proof](six74.pdf) · [source](six74.md) · [11 certificates](six74.jsonl.gz) · [raw verification](verifysix74.py) · [transfer replay](replaysix74.py) · [comparison controls](checksix74.py) · [phase controls](checkouter74.py)
+
+This adds the 14/18 split at 74 orbitals including equality for unrestricted complex competitors. The covered even dimensions at this split are now 34–58 and from 74 onward. The remaining cases in this series at 32 particles are 14/18 at 60–72 and 16/16 at 56–88 (even). The general conjecture is open.
+
+The new inequality uses the sum and difference of two complementary forms in six orbitals. Bounding the first two canonical coefficients of each gives a joint estimate without assuming a common canonical frame. It replaces the nested matrices in the preceding argument at this dimension.
+
+Keep all preceding scripts here for imports, with the data compressed. Python 3.10+ with assertions; gmpy2 is optional and only the last test needs NumPy. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifysix74.py
+python3 -B replaysix74.py
+python3 -B checksix74.py
+python3 -B checkouter74.py
+~~~
+
+## Earlier result: sharp bound for a single pair mode; 14/18 in four more dimensions
 
 [Proof](sharp14.pdf) · [source](sharp14.md) · [30 certificates](sharp14.jsonl.gz) · [raw traces](verifysharp14.py) · [transfer replay](replaysharp14.py) · [controls](checksharp14.py) · [exact mode tests](checkpairmode.py) · [mixed examples](checkmixedmode.py)
 
 For a normalized two-body eigenmode at eigenvalue y > 1, the largest squared canonical coefficient times (y − 1) is at most (q − 1)/(4q), with q = m − ceil(P/2) + 1 for P particles in 2m orbitals, 4 ≤ P ≤ 2m − 2. This holds for pure and mixed states. For each fixed q both parities have equality examples. The proof of this bound is analytic.
 
-At 32 particles this adds the sharp 14/18 split in **56, 58, 76 and 78 orbitals**, including all equality cases, with unrestricted complex competitors. The covered even dimensions for 14/18 are now 34–58 and 76 onward. The unresolved cases at 32 particles here are 14/18 in 60–74 and 16/16 in 56–88 (even dimensions). The general conjecture remains open.
+At 32 particles this adds the sharp 14/18 split in **56, 58, 76 and 78 orbitals**, including all equality cases, with unrestricted complex competitors. The covered even dimensions for 14/18 are now 34–58 and 76 onward. At that step the unresolved cases at 32 particles were 14/18 in 60–74 and 16/16 in 56–88 (even dimensions). The general conjecture remains open.
 
 The [single](shortprices.json) and [nested](shortnest.json) prices enter the [partial-sum bounds](profile14.py) and their [independent replay](replayprofile14.py). Compare the [explicit nested matrices](shortnest.py) with the direct lowering in the replay; see also the [overlap](sign14.py) and [spectral](excess14.py) checks and the [second overlap](replaysign14.py) and [spectral](replayexcess14.py) computations.
 

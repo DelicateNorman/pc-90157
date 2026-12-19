@@ -784,3 +784,12 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Cl
 * 05:28–05:36. Wrote the proof and checked all ten pages against the compressed data and totals. Matched the ten earlier proofs and 17 imported modules to the preceding revision. Checked 11 directed moves per dimension. Counted 158 nonempty truncated strings at each of 28 and 29 pairs in the nested tests.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. The selected redacted research operations include pilot outputs, including unsuccessful trials. The final claims use the proof and exact computations only.
+
+## 19 December UTC: six outside orbitals at the 14/18 split
+
+* 05:39–05:41. Compared numerical margins in the gap with changes in the cutoff, shift and leading cap. Inspected the extremal profiles and the occupation weights for the last pairs. The estimates with separate projection bounds did not suffice.
+* 05:41–05:44. Tested joint constraints on the two- and four-particle outside components. Worked with fixed volume phase and two signs, then bounded the endpoints using separate phase averages. Checked the resulting quadratic bounds and specialized to the first 34 pairs at 74 orbitals.
+* 05:44–05:47. Removed the nested prices and used the new analytic bound with elementary occupation inequalities. Recovered eleven integer rows. The old derivative test with slope one third failed; changed to two thirds and checked the new derivative, action endpoints and convexity. Reconstructed the rows in two coordinate systems. Tested changes to the data, the polynomials and the last cap; checked complex complementary signs with direct determinants.
+* 05:47 and 05:51–05:54. Wrote the proof, checked all six pages against the data and outputs, verified 11 moves and the odd and even lowering bounds. Matched eight earlier papers and 20 imported scripts to the preceding revision.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. Selected redacted operations include numerical diagnostics. The claim uses the analytic argument and exact checks only.
