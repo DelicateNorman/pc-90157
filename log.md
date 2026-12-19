@@ -707,3 +707,10 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 01:38–01:40. Used the active paired line with exactly two outside particles. Estimated costs first by a search over slopes and then with fixed rational penalties. Recovered exact certificates in ten cases.
 * 01:40–01:42. The first replay had the old local coefficient 17/18; the discrepancy with direct enumeration led to replacing it by 33/35 at this dimension. Verified the corrected calculation using even and odd sector maxima. Checked 31 sign patterns, including repeated outside degrees, and 15 purity boundary tests.
 * 01:42–01:43. Confirmed both sets of five bounds and the 2245 positive definite blocks, 1140 zero coordinates and 218 rejections. Checked the six-page proof. The general problem is open.
+
+## 32 fermions from 98 orbitals (19 December 2026 UTC)
+
+* 01:46–01:51. Expected outside occupation did not close the gap. Used a smaller weight on outside pairs and a rank-one penalty alongside the projection cost. This couples the last partial sums to the total coefficient sum.
+* 01:51–01:54. Selected 17 lines and ten middle-cut cases. The 14/18 cut needed a separate split at 0.300. Recovered 15 sets of integer multipliers.
+* 01:54–01:56. Exact crossing tests exposed a missing breakpoint between prefix lengths. At h=1210, gamma=0.415 the original table allowed a squared majorant norm above one. Added two tests with weight 1/20. Verified all nine bounds and all primitive blocks by two exact methods.
+* 01:56–02:00. Checked 511 sign patterns, 39 divided powers, 30 boundary cases, 10 complex examples, 12399 paired entries, 420 determinant moves and 115 high-precision cap differences. Both calculations reject the old table. Verified 114 further price rejections and 344 certificate rejections. Matched the intervals and counts in the seven-page proof. The general problem is open.

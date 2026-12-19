@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 100 orbitals onward
+## 32 fermions from 98 orbitals onward
+
+[Proof](blend32.pdf) · [source](blend32.md) · [data](blend32.jsonl.gz) · [integer verification](verifyblend32.py) · [independent replay](replayblend32.py) · [controls](checkblend32.py)
+
+The sharp bound holds at every even cut in **every even dimension from 98 onward**, and from 34 to 54 even, with all equality cases. At 32 particles, half-dimensions $28\le m\le48$ remain for the all-cut assertion. This is a partial result on the general question.
+
+This extends [the projection argument](outer32.pdf) to 98 orbitals. A two-form with two distinct weights bounds each partial sum by a function of the total. For the [19 weights and prices](price49.json), [the first calculation](blendbound32.py) verifies all line crossings, even those between different indices. The [second calculation](replayblendbound32.py) uses a Gram construction and closed intervals. The two methods both verify 1,602 auxiliary matrices, and the final 15 certificates have 3,386 positive definite blocks and 1,718 zero coordinates.
+
+Keep the earlier scripts for imports and the data compressed. Run with assertions enabled in Python 3.10+; gmpy2 is optional.
+
+~~~sh
+python3 -B verifyblend32.py
+python3 -B replayblend32.py
+python3 -B checkblend32.py
+~~~
+
+## Earlier threshold of 100 orbitals
 
 [Proof](outer32.pdf) · [source](outer32.md) · [data](outer32.jsonl.gz) · [integer verification](verifyouter32.py) · [independent replay](replayouter32.py) · [controls](checkouter32.py)
 
-The sharp bound holds at every even cut in **every even dimension from 100 onward**, and from 34 to 54 even, with all equality cases. At 32 particles, half-dimensions $28\le m\le49$ remain for the all-cut assertion. This is a partial result on the general question.
+The sharp bound holds at every even cut in **every even dimension from 100 onward**, and from 34 to 54 even, with all equality cases. The new proof above extends this range.
 
 This extends [the partial-sum argument](major32.pdf) to 100 orbitals. A two-form outside the active pairs can be put in paired coordinates while keeping the active basis fixed. Sign averaging improves the resulting bound. The [full enumeration](outerbound32.py) and [independent calculation](replayouterbound32.py) verify the needed bounds for the six purity cases. Two matrix calculations give 2,245 positive definite blocks and 1,140 zero coordinates.
 

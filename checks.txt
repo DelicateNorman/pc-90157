@@ -2431,3 +2431,64 @@ python3 -B checkouter32.py
 sign patterns 31
 complex tests, boundary checks 10 15
 ordinary entries, determinant checks, cap differences, corruptions 8250 280 80 218
+
+32 fermions in every even dimension from 98 onward
+python3 -B verifyblend32.py
+prices, primitive blocks, pivots 19 1602 5026
+bound 950 850 279 995047788
+bound 1080 650 279 997304972
+bound 1150 520 278 998418944
+bound 1180 465 277 998928063
+bound 1210 415 277 999587256
+bound 1225 370 277 999743643
+bound 1240 320 277 999876248
+bound 1250 270 277 999966535
+bound 1260 200 277 999736832
+- 4 49 49 807 212 374 108
+- 5 49 49 813 216 378 110
+- 6 49 49 819 220 382 112
+P 7 49 49 826 225 387 114
+Q 7 49 49 825 224 386 114
+A 8 49 50 832 229 391 116
+B 8 49 50 832 229 391 116
+C 8 49 51 832 229 391 116
+D 8 49 51 832 229 391 116
+E 8 49 51 832 229 391 116
+F 8 49 51 832 229 391 116
+G 8 49 51 832 229 391 116
+H 8 49 51 832 229 391 116
+I 8 49 51 832 229 391 116
+J 8 49 51 831 228 390 116
+records, multipliers, positive blocks, pivots, coordinates 15 [12409, 3386, 5816, 1718]
+python3 -B replayblend32.py
+prices, Gram blocks, pivots 19 1602 5026
+bound 950 850 8 999852191
+bound 1080 650 9 999695280
+bound 1150 520 12 999824142
+bound 1180 465 14 999944470
+bound 1210 415 22 999961543
+bound 1225 370 28 999978530
+bound 1240 320 39 999988293
+bound 1250 270 65 999989604
+bound 1260 200 18 999966708
+- 4 49 49 807 212 374 108
+- 5 49 49 813 216 378 110
+- 6 49 49 819 220 382 112
+P 7 49 49 826 225 387 114
+Q 7 49 49 825 224 386 114
+A 8 49 50 832 229 391 116
+B 8 49 50 832 229 391 116
+C 8 49 51 832 229 391 116
+D 8 49 51 832 229 391 116
+E 8 49 51 832 229 391 116
+F 8 49 51 832 229 391 116
+G 8 49 51 832 229 391 116
+H 8 49 51 832 229 391 116
+I 8 49 51 832 229 391 116
+J 8 49 51 831 228 390 116
+transfer records, multipliers, positive blocks, pivots, coordinates 15 [12409, 3386, 5816, 1718]
+python3 -B checkblend32.py
+sign patterns, divided powers, rejected prices 511 39 114
+complex tests, boundary checks 10 30
+rejections without the two light weights 2
+ordinary entries, determinant checks, cap differences, corruptions 12399 420 115 344
