@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: the 14/18 split at half filling (64 orbitals)
+## 32 fermions: every unequal even split
+
+[Proof](joint68.pdf) · [source](joint68.md) · [27 integer records](joint68.jsonl.gz) · [168 supporting planes](planes68.jsonl.gz) · [direct verification](verifyjoint68.py) · [transfer replay](replayjoint68.py) · [controls](checkjoint68.py)
+
+The 14/18 split in 66 and 68 orbitals completes the unequal even splits of 32 particles in every admissible even dimension. The two sharp values are 2499640/2697 and 15622750/15283 in the binomial trace convention. The remaining 32-particle cases in this series are 16/16 at even dimensions 56–88. The general conjecture remains open.
+
+The proof keeps the mean and fluctuation of the one-body terms in the joint particle and hole inequality. The two [marked](slice68.py) and [Newton](replayslice68.py) calculations check the overlap estimates. The partial sums use [divided powers and vertex enumeration](prefix68.py) and [reciprocal coordinates and clipping](replayprefix68.py).
+
+Keep the earlier scripts here for imports and leave both data files compressed. Use Python 3.10+ with assertions enabled. gmpy2 is optional for speed. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifyjoint68.py
+python3 -B replayjoint68.py
+python3 -B checkjoint68.py
+~~~
+
+## Earlier result: the 14/18 split at half filling (64 orbitals)
 
 [Proof](dual64.pdf) · [source](dual64.md) · [seven certificates](dual64.jsonl.gz) · [direct verification](verifydual64.py) · [transfer replay](replaydual64.py) · [controls](checkdual64.py) · [complex identities](checkjoint64.py)
 
-The sharp value at 64 orbitals is 4494545/5394 for the binomial trace, including the characterization of equality. These results cover the 14/18 split in even dimensions 34–64 and from 70 onward. At 32 particles, the remaining gaps in this series are 14/18 at 66 and 68 and 16/16 in even dimensions 56–88. The general conjecture remains open.
+The sharp value at 64 orbitals is 4494545/5394 for the binomial trace, including the characterization of equality. At that point the 14/18 split was covered in even dimensions 34–64 and from 70 onward. The remaining gaps at 32 particles were 14/18 at 66 and 68 and 16/16 in even dimensions 56–88. The general conjecture remains open.
 
 A joint bound on two-body eigenvalues uses orbital contractions on both the state and its Hodge dual. We apply it with two weights to bound the second eigenvalue in terms of the first. The half-filled slice also has a sign symmetry used in the [marked moments](phase64.py) and [Newton calculation](replayphase64.py).
 

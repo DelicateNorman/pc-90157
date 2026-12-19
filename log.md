@@ -834,3 +834,14 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Cl
 * 08:16–08:20. Wrote and inspected seven pages. Matched the table, both outputs, moves, trial and 140 exterior sectors. Checked nine preceding proofs and twelve imported scripts against the preceding revision.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow, Poppler and GitHub CLI. Selected redacted research operations from step 14389 use UTC seconds. Preliminary searches include other dimensions and are not proof certificates.
+
+## 19 December UTC: the last two unequal 32-particle cases
+
+* 08:23–08:25. Tried the half-filling caps, the earlier shift cost and a smaller phase cube. At 33 and 34 pairs the single-coordinate test has a nonzero mean. Charged that term explicitly, optimized the prices and selected five mixed frequencies.
+* 08:25–08:27. Combined the three outside gain constraints with projection and occupation tests. Kept the mean term of the final trace in the joint particle and hole inequality, estimating the centered error and both diagonal terms together. Tested weights and identified admissible spectral thresholds. Generated 168 supporting records.
+* 08:27–08:29. Checked the block comparisons with opposite elimination orders, then the three partial sums by two methods. Probed the large variance and square-trace exceptions. Recovered 10 and 17 terminal records.
+* 08:29–08:32. Checked the sine and mixed tests by marked moments and by Newton recursion, using two covers of the amplitude range. Tested the joint inequality on a triangle and then separately along its boundary with a bound for moving away from it. Checked all integer comparisons in both coordinate systems.
+* 08:33–08:35. Ran the complete direct and transfer checks on the packaged files. Tested each frequency on grouped projections, checked the matrix entries after rescaling, and tested corrupted data and paired and determinant inputs.
+* 08:35–08:38. Documented both spectral proofs, shift estimates and certificate format. Inspected the eight pages and checked the 27 rows, both paired values, 22 moves, 280 exterior sectors and all totals against the data and calculations. Matched ten earlier proofs and twelve imported programs to the preceding revision.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow, Poppler and GitHub CLI. Selected redacted operations since step 14467 use UTC seconds. Use the exact calculations and final parameters for verification.
