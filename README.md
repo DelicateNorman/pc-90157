@@ -2,11 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 260 orbitals onward
+## 32 fermions from 200 orbitals onward
+
+[Proof](reserve32.pdf) · [source](reserve32.md) · [data](reserve32.json.gz) · [integer verification](verifyreserve32.py) · [independent replay](replayreserve32.py) · [controls](checkreserve32.py) · [complex recurrence and boundary tests](checkreserveforms32.py)
+
+For 32 fermions the sharp bound holds at every even cut in **every even dimension from 200 on**, for arbitrary complex unit states. The only maximizers are normalized pairing powers up to orbital unitaries and phase. This adds 30 even dimensions. The proof covers $100\le m\le130$, meeting [the previous interval](chord32.pdf) at the right endpoint. Together the results at 32 particles cover $17\le m\le27$, $56\le m\le69$ and $m\ge100$. The gaps are $28\le m\le55$ and $70\le m\le99$.
+
+We project off the output of the top pair mode after each removal. Combining the resulting recursion with a two-mode estimate on the part with single occupations yields the spectral gaps needed in the 16/16 cut. The [first check](reservebound32.py) tests 23,808 determinant bounds, the [independent calculation](replayreservebound32.py) uses 1,714,176 parameter boxes. Both verify 403 certificates with 51,119 positive definite blocks and 41,137 zero coordinates.
+
+Run in this directory with assertions enabled, Python 3.10+, python-flint and preferably gmpy2. Keep the earlier files for imports and the data compressed.
+
+~~~sh
+python3 -B verifyreserve32.py
+python3 -B replayreserve32.py
+python3 -B checkreserve32.py
+python3 -B checkreserveforms32.py
+~~~
+
+## Earlier threshold of 260 orbitals
 
 [Proof](chord32.pdf) · [source](chord32.md) · [data through B](chord32a.json.gz) · [data C–G](chord32b.json.gz) · [integer verification](verifychord32.py) · [independent replay](replaychord32.py) · [controls](checkchord32.py) · [complex and endpoint tests](checkchordforms32.py)
 
-We prove every even cut at 32 particles in **every even dimension from 260 onward**, for arbitrary complex unit states. Equality characterizes the normalized pairing powers up to phase and orbital unitaries. This adds 65 even dimensions. The new proof covers $130\le m\le195$, overlapping [the preceding result](mode32.pdf). Along with earlier results, the all-cut coverage at 32 particles is $17\le m\le27$, $56\le m\le69$ and $m\ge130$. The gaps are $28\le m\le55$ and $70\le m\le129$.
+We prove every even cut at 32 particles in **every even dimension from 260 onward**, for arbitrary complex unit states. Equality characterizes the normalized pairing powers up to phase and orbital unitaries. This adds 65 even dimensions. The new proof covers $130\le m\le195$, overlapping [the preceding result](mode32.pdf). The new proof above extends this range.
 
 We use a gap in the two-body spectrum to add a two-by-two matrix inequality on six of seven intervals at the middle cut. The [first norm test](chordbound32.py) uses 52,800 intervals. An [independent calculation](replaychordbound32.py) with a weaker occupation estimate uses 84,480. Both exact replays verify the 726 integer records, including 91,410 positive definite blocks and 73,854 zero coordinates.
 

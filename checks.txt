@@ -2145,3 +2145,72 @@ range and bound rejections 6
 paired entries, total rejections 29940 520
 python3 -B checkchordforms32.py
 endpoints, perturbations, complex Grams, gap violations 462 924 396 396
+
+32 fermions in every even dimension from 200 onward
+python3 -B verifyreserve32.py
+auxiliary checks, zero loss 82
+spectral checks (23808, [(800, 100, 102, 98632806), (1000, 100, 104, 123006896), (1200, 100, 107, 134625122), (1400, 100, 109, 124873134), (1600, 100, 111, 211930089), (1800, 100, 112, 280978704)])
+4 plain scalar tests 50
+4 plain [31, 7471, 3162, 2852]
+5 plain scalar tests 50
+5 plain [31, 7905, 3534, 3007]
+6 plain scalar tests 50
+6 plain [31, 8153, 3720, 3100]
+7 plain scalar tests 82
+7 plain [31, 8401, 3906, 3162]
+8 A scalar tests 82
+8 A [31, 8711, 4092, 3224]
+8 B scalar tests 82
+8 B [31, 8711, 4092, 3224]
+8 C scalar tests 82
+8 C [31, 8711, 4092, 3224]
+8 D scalar tests 82
+8 D [31, 8711, 4092, 3224]
+8 E scalar tests 82
+8 E [31, 8711, 4092, 3224]
+8 F scalar tests 82
+8 F [31, 8711, 4092, 3224]
+8 G scalar tests 82
+8 G [31, 8711, 4092, 3224]
+8 H scalar tests 82
+8 H [31, 8711, 4092, 3224]
+8 I scalar tests 82
+8 I [31, 8618, 4061, 3224]
+records, multipliers, positive blocks, zero coordinates [403, 110236, 51119, 41137]
+python3 -B replayreserve32.py
+independent spectral checks (1714176, [(800, 100, 186569441), (1000, 100, 226071658), (1200, 100, 266997782), (1400, 100, 309721330), (1600, 100, 354592270), (1800, 100, 401943808)])
+4 plain 3162 2852
+5 plain 3534 3007
+6 plain 3720 3100
+7 plain 3906 3162
+8 A 4092 3224
+8 B 4092 3224
+8 C 4092 3224
+8 D 4092 3224
+8 E 4092 3224
+8 F 4092 3224
+8 G 4092 3224
+8 H 4092 3224
+8 I 4061 3224
+records, positive matrices, transfer checks 403 51119 41137
+python3 -B checkreserve32.py
+range and bound rejections 6
+4 plain trial 2410 cap [124, 3038] rejections 41
+5 plain trial 2550 cap [124, 3038] rejections 41
+6 plain trial 2630 cap [124, 3038] rejections 41
+7 plain trial 2710 cap [310, 3038] rejections 41
+8 A trial 2810 cap [310, 3038] rejections 51
+8 B trial 2810 cap [310, 3038] rejections 51
+8 C trial 2810 cap [310, 3038] rejections 51
+8 D trial 2810 cap [310, 3038] rejections 51
+8 E trial 2810 cap [310, 3038] rejections 51
+8 F trial 2810 cap [310, 3038] rejections 51
+8 G trial 2810 cap [310, 3038] rejections 51
+8 H trial 2810 cap [310, 3038] rejections 51
+8 I trial 2780 cap [310, 3038] rejections 44
+paired entries, total rejections 35560 622
+python3 -B checkreserveforms32.py
+endpoints, perturbations, complex Grams, gap violations, unrestricted counts 279 558 248 248 3038
+degree, cases, three support sizes 4 6 (36, 9, 1)
+degree, cases, three support sizes 6 6 (84, 36, 9)
+degree, cases, three support sizes 8 6 (126, 84, 36)
