@@ -2,11 +2,33 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: all even splits from 80 orbitals
+## 32 fermions: all even splits from 66 orbitals
+
+[Proof](range66.pdf) · [source](range66.md) · [57 terminal records](range66.jsonl.gz) · [ten sector trees](sectorsrange66.jsonl.gz) · [direct verification](verifyrange66.py) · [independent replay](replayrange66.py)
+
+The new cases are the seven middle splits in even dimensions 66 through 78, at trace 601080390. Equality holds precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. The remaining 32-particle cases here are 16/16 in dimensions 56, 58, 60, 62 and 64. The general conjecture remains open.
+
+**Correction for lower square-trace rows.** See [page 8](range66.pdf#page=8) and the [exact adjustment check](checktrace66.py). For the lower cutoff only, the records in dual64, joint68, harmonic70, tilted88, active86, middle84, middle82 and middle80 use Tr(D²) − 496p in place of Tr((D − pI)²), where p = 240/[m(m−1)]. This adds the positive constant 16p(m−16)/(m−1) to the centered quantity. The row is therefore still nonnegative on the stated branch. The spectral upper bounds and branch selection use the centered quantity throughout. The proof gives the exact conversion between the two multiplier conventions.
+
+The common argument uses one sorting position per dimension, unrestricted outside means and slope 7/5 for the second mode. See the [two-column check](sinerange66.py) and [replay](replaysinerange66.py), [mixed test](mixedrange66.py), [coefficients](rangeparams66.py) and [Newton calculation](replaymixedrange66.py), [sector comparison](sectorsrange66.py) and [positive-vector check](replaysectorsrange66.py), [pooled profiles](prefixrange66.py) and [closed cells](replayprefixrange66.py). Controls: [terminal](checkrange66.py), [sectors](checksectorsrange66.py), [exterior algebra](checkprimitiverange66.py) and [mixed phases](checkmixedrange66.py).
+
+Keep earlier programs for imports and leave the data compressed. Use Python 3.10+ with assertions enabled. gmpy2 is optional for speed. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifyrange66.py
+python3 -B replayrange66.py
+python3 -B checkrange66.py
+python3 -B checksectorsrange66.py
+python3 -B checkprimitiverange66.py
+python3 -B checkmixedrange66.py
+python3 -B checktrace66.py
+~~~
+
+## Earlier result: all even splits of 32 fermions from 80 orbitals
 
 [Proof](middle80.pdf) · [source](middle80.md) · [43 terminal records](middle80.jsonl.gz) · [four sector trees](sectors80.jsonl.gz) · [direct verification](verifymiddle80.py) · [independent replay](replaymiddle80.py)
 
-The new case is 16/16 in 80 orbitals. At trace 601080390 the exact maximum is 21036600/11951, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. The remaining cases for 32 particles in this series are 16/16 in even dimensions 56–78. The general conjecture remains open.
+The new case is 16/16 in 80 orbitals. At trace 601080390 the exact maximum is 21036600/11951, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. At that stage the remaining cases were 16/16 in even dimensions 56–78. The general conjecture remains open.
 
 The new signed comparison uses a self-adjoint operator on the second primitive level. It gives an overlap cap of 231/1079 for a hypothetical nonpaired maximizer. The two spectral checks treat the singular endpoint by leading minors and separately by a change of scale. See the [two-column test](sine80.py) and [replay](replaysine80.py), [mixed test](mixed80.py), [coefficients](phasecoeff80.py) and [independent calculation](replaymixed80.py), [sector trees](sectors80.py) and [positive-vector check](replaysectors80.py), [pooled profiles](prefix80.py) and [closed-cell profiles](replayprefix80.py). Controls: [terminal](checkmiddle80.py), [sectors](checksectors80.py), [direct exterior algebra](checkprimitive80.py) and [mixed phases and products](checkmixed80.py).
 
