@@ -823,3 +823,14 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Cl
 * 07:50–07:54. Documented the polytope, shift, spectral cutoff and integer comparison. Clarified the antiunitary map and single-cutoff case. Inspected all 13 pages. Checked the parameter table against all 28 bands, outputs and records, and audited the 11 earlier proofs and 15 imported scripts against the preceding revision.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow, Poppler and GitHub CLI. Selected redacted operations from step 14260 use UTC seconds; results are listed at their inspection times. Exploratory searches are separate from the exact proof checks.
+
+## 19 December UTC: 14/18 at 64 orbitals
+
+* 07:58–08:01. Tested the 70-orbital strategy near half filling. The 68-orbital profiles did not suffice for the earlier spectral threshold. Changing the initial caps of the short inputs had little effect. A lower threshold significantly improved the margin.
+* 08:02–08:05. Compared compression, occupation, high moments and orbital residuals. Combined particle and hole orbital tests, normal ordering their mixed terms. Checked on complex exterior powers at 6, 8 and 10 orbitals. Unequal weights improve the estimate near the leading cap.
+* 08:06–08:09. Probed three dimensions and specialized to half filling. The earlier phase certificate on the full cube lost too much. Used a one-coordinate paired test outside the smaller cube, complement symmetry inside, and a decreasing affine bound on the full gain. Averaging over two outside signs supplies a second bound on the 30th partial sum.
+* 08:10–08:12. Split off large square trace and large one-body deviation. Recovered the seven integer records. Checked the two-eigenvalue inequality with weights 1 and 5/8. Tested endpoints of the affine tradeoff. Checked both coordinate systems on all records.
+* 08:13–08:16. Verified the phase estimates on adaptive and uniform covers, the prefix by two pooling methods, and the spectral comparison by endpoints and a separate cover of the triangle. Corrected the test for antilinear duality: individual complex entries require transposed indices. Verified the identities by Gaussian integer arithmetic and ran projection, determinant and rejection tests.
+* 08:16–08:20. Wrote and inspected seven pages. Matched the table, both outputs, moves, trial and 140 exterior sectors. Checked nine preceding proofs and twelve imported scripts against the preceding revision.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow, Poppler and GitHub CLI. Selected redacted research operations from step 14389 use UTC seconds. Preliminary searches include other dimensions and are not proof certificates.

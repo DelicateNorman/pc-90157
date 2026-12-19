@@ -3425,3 +3425,29 @@ planes rejected 60
 coverage rejected 220
 paired, moves, caps, shifts, square, purity 51520 2943 1090 109 81 105
 multipliers rejected 26
+
+32 fermions, 14/18 in 64 orbitals (dual64)
+python3 -B verifydual64.py
+errors 8175120 3762 18512
+lower 316782449 926263273 182015055 -10093719
+amplitude cells 32
+prefix 9997053297
+joint clearance 19186985
+direct comparison [5637, 1570, 2669, 798]
+python3 -B replaydual64.py
+Taylor 8175120
+Newton 103 135751
+Newton 7 135751
+Newton 12 135751
+Newton 103 135751
+uniform cells [1869, 406, 1065]
+secants 9997053297
+triangles [9, 20, 33, 37, 43]
+transfer comparison [5637, 1570, 2669, 798]
+python3 -B checkdual64.py
+complex identities 72 36
+grouped projections 8 1495 0 0
+rejected phase bounds 2
+coverage rejected 26
+paired, moves, caps, shifts, square, purity 4025 189 70 5 1 5
+multipliers rejected 42

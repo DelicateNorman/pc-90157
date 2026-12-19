@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: the 14/18 split at 70 orbitals
+## 32 fermions: the 14/18 split at half filling (64 orbitals)
+
+[Proof](dual64.pdf) · [source](dual64.md) · [seven certificates](dual64.jsonl.gz) · [direct verification](verifydual64.py) · [transfer replay](replaydual64.py) · [controls](checkdual64.py) · [complex identities](checkjoint64.py)
+
+The sharp value at 64 orbitals is 4494545/5394 for the binomial trace, including the characterization of equality. These results cover the 14/18 split in even dimensions 34–64 and from 70 onward. At 32 particles, the remaining gaps in this series are 14/18 at 66 and 68 and 16/16 in even dimensions 56–88. The general conjecture remains open.
+
+A joint bound on two-body eigenvalues uses orbital contractions on both the state and its Hodge dual. We apply it with two weights to bound the second eigenvalue in terms of the first. The half-filled slice also has a sign symmetry used in the [marked moments](phase64.py) and [Newton calculation](replayphase64.py).
+
+Keep the earlier scripts here for imports and leave the data compressed. Use Python 3.10+ with assertions enabled; gmpy2 is optional for speed. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifydual64.py
+python3 -B replaydual64.py
+python3 -B checkdual64.py
+~~~
+
+## Earlier result: the 14/18 split at 70 orbitals
 
 [Proof](harmonic70.pdf) · [source](harmonic70.md) · [315 supporting planes](planes70.jsonl.gz) · [109 terminal records](harmonic70.jsonl.gz) · [raw verification](verifyharmonic70.py) · [transfer replay](replayharmonic70.py) · [controls](checkharmonic70.py)
 
-The sharp bound at this split, with all equality cases, now holds in even dimensions 34–62 and from 70 onward. For 32 particles the remaining gaps in this series are 14/18 at 64, 66 and 68 orbitals and 16/16 at even dimensions 56–88. The general conjecture remains open.
+The sharp bound at this split, with all equality cases, then held in even dimensions 34–62 and from 70 onward. The remaining gaps at that step were 14/18 at 64, 66 and 68 orbitals and 16/16 at even dimensions 56–88. The general conjecture remains open.
 
 The proof uses opposite phases and a second harmonic on four outside orbitals. Joint bounds on three partial sums control the loss from a one-body shift. A cutoff depending on the square trace narrows the last spectral comparison. See the two [phase](harmonicphase70.py) [calculations](replayharmonicphase70.py) and the partial-sum checks by [vertex enumeration](prefix70.py) and [half-space clipping](replayprefix70.py).
 

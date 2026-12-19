@@ -11177,3 +11177,84 @@
 {"step": 14386, "utc": "2026-12-19T07:53:12Z", "event": "operation", "text": "Inspect the remaining page groups."}
 {"step": 14387, "utc": "2026-12-19T07:53:37Z", "event": "operation", "text": "Clarify the single-cutoff case and rebuild the PDF."}
 {"step": 14388, "utc": "2026-12-19T07:54:01Z", "event": "operation", "text": "Audit the manuscript against the certificate rows, outputs, trial, earlier sources, moves and sector bounds."}
+{"step": 14389, "utc": "2026-12-19T07:58:12Z", "event": "operation", "text": "Locate the 70-orbital plane search, spectral and prefix programs for the next dimensions."}
+{"step": 14390, "utc": "2026-12-19T07:58:19Z", "event": "operation", "text": "Review subset moments, phase coefficients, interval choices and sector costs."}
+{"step": 14391, "utc": "2026-12-19T07:59:05Z", "event": "operation", "text": "Probe the sine and mixed-phase estimates at 34 pairs."}
+{"step": 14392, "utc": "2026-12-19T07:59:14Z", "event": "operation", "text": "Inspect phase margins and test the terminal comparison at 34, 33 and 32 pairs."}
+{"step": 14393, "utc": "2026-12-19T07:59:35Z", "event": "operation", "text": "Compare charge and shift dependence at 33 and 32 pairs."}
+{"step": 14394, "utc": "2026-12-19T07:59:59Z", "event": "operation", "text": "Estimate the full overlap envelope at 34 pairs."}
+{"step": 14395, "utc": "2026-12-19T08:00:12Z", "event": "operation", "text": "Test the first joint plane search in the next dimension. One branch has no vertices."}
+{"step": 14396, "utc": "2026-12-19T08:00:19Z", "event": "operation", "text": "Compare the three auxiliary programs; one has no finite optimum at this variance."}
+{"step": 14397, "utc": "2026-12-19T08:00:24Z", "event": "operation", "text": "Test the other profiles, including low outside gain."}
+{"step": 14398, "utc": "2026-12-19T08:00:28Z", "event": "operation", "text": "Inspect leading profiles. The cap at 34 pairs is insufficient for the old final comparison."}
+{"step": 14399, "utc": "2026-12-19T08:00:47Z", "event": "operation", "text": "Compare first-group variance and binding projections."}
+{"step": 14400, "utc": "2026-12-19T08:00:59Z", "event": "operation", "text": "Review the paired overlap proof and price limits."}
+{"step": 14401, "utc": "2026-12-19T08:01:12Z", "event": "operation", "text": "Examine dependence of the comparison on six initial caps."}
+{"step": 14402, "utc": "2026-12-19T08:01:23Z", "event": "operation", "text": "Correct an integer type in the cap perturbation program."}
+{"step": 14403, "utc": "2026-12-19T08:01:28Z", "event": "operation", "text": "Compare cap, shift and spectral cutoff sensitivity."}
+{"step": 14404, "utc": "2026-12-19T08:01:42Z", "event": "operation", "text": "Check sensitivity results. Tightening the first two caps alone has little effect."}
+{"step": 14405, "utc": "2026-12-19T08:01:59Z", "event": "operation", "text": "Compute squared coefficient sums on short complements."}
+{"step": 14406, "utc": "2026-12-19T08:02:24Z", "event": "operation", "text": "Recheck the simultaneous-removal inequalities."}
+{"step": 14407, "utc": "2026-12-19T08:02:29Z", "event": "operation", "text": "Compare the occupation and covariance corrections with the original recursion."}
+{"step": 14408, "utc": "2026-12-19T08:02:52Z", "event": "operation", "text": "Locate the difficult counts in the spectral bound."}
+{"step": 14409, "utc": "2026-12-19T08:03:00Z", "event": "operation", "text": "Probe the cost of square trace lower constraints."}
+{"step": 14410, "utc": "2026-12-19T08:03:26Z", "event": "operation", "text": "Check an idealized removal sequence against estimates for high moments."}
+{"step": 14411, "utc": "2026-12-19T08:03:43Z", "event": "operation", "text": "Examine the single-mode residual calculation."}
+{"step": 14412, "utc": "2026-12-19T08:03:59Z", "event": "operation", "text": "Review the projected orbital test and commutators."}
+{"step": 14413, "utc": "2026-12-19T08:05:11Z", "event": "operation", "text": "Test the joint particle and hole identity on complex exterior powers. Fix the lifted action on scalars."}
+{"step": 14414, "utc": "2026-12-19T08:05:17Z", "event": "operation", "text": "Run the complex tests at 6, 8 and 10 orbitals."}
+{"step": 14415, "utc": "2026-12-19T08:05:33Z", "event": "operation", "text": "Collect the remaining even and odd tests."}
+{"step": 14416, "utc": "2026-12-19T08:05:48Z", "event": "operation", "text": "Compare equal and unequal weights for the joint inequality."}
+{"step": 14417, "utc": "2026-12-19T08:06:03Z", "event": "operation", "text": "Correct a positional argument in the dimension pilot."}
+{"step": 14418, "utc": "2026-12-19T08:06:10Z", "event": "operation", "text": "Test a two-eigenvalue tradeoff for the 14/18 split in three dimensions."}
+{"step": 14419, "utc": "2026-12-19T08:06:28Z", "event": "operation", "text": "Compare the terminal margins and record the commutator identity."}
+{"step": 14420, "utc": "2026-12-19T08:06:46Z", "event": "operation", "text": "Review the shorter checks for 60 and 62 orbitals and parameters for half filling."}
+{"step": 14421, "utc": "2026-12-19T08:07:01Z", "event": "operation", "text": "Estimate possible partial sums in 64 orbitals."}
+{"step": 14422, "utc": "2026-12-19T08:07:11Z", "event": "operation", "text": "Test the final rows with a lower spectral cutoff."}
+{"step": 14423, "utc": "2026-12-19T08:07:37Z", "event": "operation", "text": "Inspect the deficits at different variances."}
+{"step": 14424, "utc": "2026-12-19T08:07:55Z", "event": "operation", "text": "Test sine and cosine expansions at half filling."}
+{"step": 14425, "utc": "2026-12-19T08:08:04Z", "event": "operation", "text": "Check cancellations in the even primitive levels."}
+{"step": 14426, "utc": "2026-12-19T08:08:12Z", "event": "operation", "text": "Compare signed-cube losses on five slices."}
+{"step": 14427, "utc": "2026-12-19T08:08:20Z", "event": "operation", "text": "Vary the approximation radius."}
+{"step": 14428, "utc": "2026-12-19T08:08:36Z", "event": "operation", "text": "Identify the weak signed-cube coefficients."}
+{"step": 14429, "utc": "2026-12-19T08:08:49Z", "event": "operation", "text": "Test a subdivision by the largest coordinate."}
+{"step": 14430, "utc": "2026-12-19T08:09:05Z", "event": "operation", "text": "Check a smaller cube using a separate test on large coordinates."}
+{"step": 14431, "utc": "2026-12-19T08:09:14Z", "event": "operation", "text": "Find a supporting line of slope -64 in the squared amplitude."}
+{"step": 14432, "utc": "2026-12-19T08:09:21Z", "event": "operation", "text": "Check the Schur and partial-sum margins for several choices of overlap cap."}
+{"step": 14433, "utc": "2026-12-19T08:09:34Z", "event": "operation", "text": "Test the low-cutoff comparison and a bound on the total square trace."}
+{"step": 14434, "utc": "2026-12-19T08:10:05Z", "event": "operation", "text": "Combine the weighted outside projection and full gain bounds."}
+{"step": 14435, "utc": "2026-12-19T08:10:25Z", "event": "operation", "text": "Test two exceptional rows with no shifted constraints and bounded rows with two shifts."}
+{"step": 14436, "utc": "2026-12-19T08:10:39Z", "event": "operation", "text": "Refine variance intervals and test the unbounded comparison."}
+{"step": 14437, "utc": "2026-12-19T08:11:00Z", "event": "operation", "text": "Recover seven integer records."}
+{"step": 14438, "utc": "2026-12-19T08:11:19Z", "event": "operation", "text": "Test the spectral inequality at five variance bounds and several weights."}
+{"step": 14439, "utc": "2026-12-19T08:11:28Z", "event": "operation", "text": "Bound the two errors and cross term at the endpoints."}
+{"step": 14440, "utc": "2026-12-19T08:11:34Z", "event": "operation", "text": "Compare fixed weights on all intervals."}
+{"step": 14441, "utc": "2026-12-19T08:11:42Z", "event": "operation", "text": "Check the 29-pair charge and the large-coordinate threshold."}
+{"step": 14442, "utc": "2026-12-19T08:11:59Z", "event": "operation", "text": "Check the earlier signs and integer formats."}
+{"step": 14443, "utc": "2026-12-19T08:12:18Z", "event": "operation", "text": "Compare raw and transfer verification on the seven rows."}
+{"step": 14444, "utc": "2026-12-19T08:12:30Z", "event": "operation", "text": "Check whether a single mixed frequency suffices."}
+{"step": 14445, "utc": "2026-12-19T08:12:35Z", "event": "operation", "text": "Check the norm margin at the rounded gain bounds."}
+{"step": 14446, "utc": "2026-12-19T08:12:57Z", "event": "operation", "text": "Run marked moments, degree-28 error test and adaptive cells."}
+{"step": 14447, "utc": "2026-12-19T08:13:17Z", "event": "operation", "text": "Run the Newton calculation, translated Taylor test and uniform cells."}
+{"step": 14448, "utc": "2026-12-19T08:13:44Z", "event": "operation", "text": "Check the first partial-sum and joint estimates."}
+{"step": 14449, "utc": "2026-12-19T08:14:07Z", "event": "operation", "text": "Test the second calculation by secants and a triangle cover."}
+{"step": 14450, "utc": "2026-12-19T08:15:00Z", "event": "operation", "text": "Test individual complex particle and hole entries over Gaussian integers. The hole comparison requires transposed indices under antilinear duality."}
+{"step": 14451, "utc": "2026-12-19T08:15:06Z", "event": "operation", "text": "Check the corrected individual entries, including nonreal terms."}
+{"step": 14452, "utc": "2026-12-19T08:15:28Z", "event": "operation", "text": "Fix a conditional in the determinant controls."}
+{"step": 14453, "utc": "2026-12-19T08:15:57Z", "event": "operation", "text": "Inspect the grouped projections, determinant and rejection checks."}
+{"step": 14453, "utc": "2026-12-19T08:15:57Z", "event": "result", "text": ["complex identities 72 36", "grouped projections 8 1495 0 0", "rejected phase bounds 2", "coverage rejected 26", "paired, moves, caps, shifts, square, purity 4025 189 70 5 1 5", "multipliers rejected 42"]}
+{"step": 14454, "utc": "2026-12-19T08:16:15Z", "event": "operation", "text": "Check the full direct verification and state the joint estimate."}
+{"step": 14454, "utc": "2026-12-19T08:16:15Z", "event": "result", "text": ["errors 8175120 3762 18512", "lower 316782449 926263273 182015055 -10093719", "amplitude cells 32", "prefix 9997053297", "joint clearance 19186985", "direct comparison [5637, 1570, 2669, 798]"]}
+{"step": 14455, "utc": "2026-12-19T08:16:28Z", "event": "operation", "text": "Check the full transfer verification and the two orbital tests."}
+{"step": 14455, "utc": "2026-12-19T08:16:28Z", "event": "result", "text": ["Taylor 8175120", "Newton 103 135751", "Newton 7 135751", "Newton 12 135751", "Newton 103 135751", "uniform cells [1869, 406, 1065]", "secants 9997053297", "triangles [9, 20, 33, 37, 43]", "transfer comparison [5637, 1570, 2669, 798]"]}
+{"step": 14456, "utc": "2026-12-19T08:16:37Z", "event": "operation", "text": "Write the cancellation of the cross terms."}
+{"step": 14457, "utc": "2026-12-19T08:17:07Z", "event": "operation", "text": "Document paired overlap and polynomial errors."}
+{"step": 14458, "utc": "2026-12-19T08:17:37Z", "event": "operation", "text": "Compare the earlier phase conventions and real structures."}
+{"step": 14459, "utc": "2026-12-19T08:18:00Z", "event": "operation", "text": "Write the one-coordinate estimate and combined gain test."}
+{"step": 14460, "utc": "2026-12-19T08:18:10Z", "event": "operation", "text": "Document the exterior charges."}
+{"step": 14461, "utc": "2026-12-19T08:18:17Z", "event": "operation", "text": "Assemble the five-row parameter table."}
+{"step": 14462, "utc": "2026-12-19T08:18:48Z", "event": "operation", "text": "Document the spectral and shifted comparisons."}
+{"step": 14463, "utc": "2026-12-19T08:19:07Z", "event": "operation", "text": "Build the seven-page manuscript."}
+{"step": 14464, "utc": "2026-12-19T08:19:12Z", "event": "operation", "text": "Check the rendered document size and tabulated constants."}
+{"step": 14465, "utc": "2026-12-19T08:19:36Z", "event": "operation", "text": "Review the program imports after visual inspection."}
+{"step": 14466, "utc": "2026-12-19T08:19:48Z", "event": "operation", "text": "Compare all rows and counts with the manuscript, verify references, move ratios, exterior sectors and paired trial."}
