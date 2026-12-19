@@ -9671,3 +9671,57 @@
 {"step": 13238, "utc": "2026-12-19T01:24:16.923Z", "event": "operation", "text": "Check both coordinate systems with the final label guard."}
 {"step": 13239, "utc": "2026-12-19T01:24:25.525Z", "event": "operation", "text": "Verify the current question, references, submission form and public contributions."}
 {"step": 13240, "utc": "2026-12-19T01:24:42.551Z", "event": "operation", "text": "Compare the six-page PDF, spectral bounds and all table entries against the exact arithmetic."}
+{"step": 13241, "utc": "2026-12-19T01:27:51.391Z", "event": "operation", "text": "Review the most recent dimensions and open problem."}
+{"step": 13242, "utc": "2026-12-19T01:27:59.393Z", "event": "operation", "text": "Inspect spectral and move constraints for the equal inputs."}
+{"step": 13243, "utc": "2026-12-19T01:28:07.594Z", "event": "operation", "text": "Probe moment restrictions on the shorter inputs."}
+{"step": 13244, "utc": "2026-12-19T01:28:22.761Z", "event": "operation", "text": "Compare the effect of these restrictions at 102 orbitals."}
+{"step": 13244, "utc": "2026-12-19T01:28:22.793Z", "event": "result", "text": ["short 51 0 0 50 35 0 -3.026500580089069e-05", "short 51 0 0 50 20 0 -3.0131948094981508e-05", "short 51 0 0 50 10 0 -3.0267533338422414e-05", "short 51 0 0 50 35 150 -3.026500580089069e-05", "short 51 0 0 50 35 300 -3.0209042549136806e-05", "short 51 0 700 9 35 0 -7.313047311763817e-07", "short 51 740 780 37 35 0 -1.359078983628244e-05", "short 51 820 0 50 35 0 -1.3045894320250416e-05"]}
+{"step": 13245, "utc": "2026-12-19T01:28:28.392Z", "event": "operation", "text": "Revisit prior estimates with one-body purity and canonical occupations."}
+{"step": 13246, "utc": "2026-12-19T01:28:36.745Z", "event": "operation", "text": "Test a lower threshold on centered one-body purity."}
+{"step": 13247, "utc": "2026-12-19T01:28:43.778Z", "event": "operation", "text": "Compare a bound from the first two weighted occupation averages."}
+{"step": 13247, "utc": "2026-12-19T01:28:43.818Z", "event": "result", "text": ["probe 51 0 0 50 100 -3.009677065123304e-05", "probe 51 0 0 50 200 -2.968291275047628e-05", "probe 51 0 0 50 500 8.525169138070551e-07", "probe 51 0 0 50 1000 7.565913808029319e-05", "probe 51 820 0 50 100 -1.3080695401990993e-05", "probe 51 900 0 50 100 -2.056597900591391e-06", "probe 51 950 0 50 0 4.536960359246259e-06"]}
+{"step": 13248, "utc": "2026-12-19T01:28:53.330Z", "event": "operation", "text": "Test several combinations of purity and cap losses."}
+{"step": 13248, "utc": "2026-12-19T01:29:01.827Z", "event": "result", "text": ["probe 51 720 0 50 500 3.2187887268271234e-06", "probe 51 730 0 50 450 -1.8495759511204717e-06", "probe 51 750 0 50 430 -1.957167832233535e-06", "probe 51 770 0 50 380 -5.290547620757306e-06", "probe 51 800 0 50 320 -7.896053181269562e-06", "probe 51 850 0 50 220 -7.887104429663114e-06", "probe 51 900 0 50 140 -2.1870098722227686e-06", "probe 51 920 0 50 110 5.98950293463706e-07"]}
+{"step": 13249, "utc": "2026-12-19T01:29:10.370Z", "event": "operation", "text": "Review projections on an initial set of pairs."}
+{"step": 13250, "utc": "2026-12-19T01:29:17.420Z", "event": "operation", "text": "Compare supports using the same occupation profile."}
+{"step": 13251, "utc": "2026-12-19T01:29:28.165Z", "event": "operation", "text": "Estimate the leading coefficient sums and their decreasing upper profile."}
+{"step": 13252, "utc": "2026-12-19T01:29:38.995Z", "event": "operation", "text": "Include the spectral loss of sectors on outside orbitals."}
+{"step": 13253, "utc": "2026-12-19T01:29:46.703Z", "event": "operation", "text": "Compare possible bounds at several purity thresholds."}
+{"step": 13253, "utc": "2026-12-19T01:29:53.553Z", "event": "result", "text": ["probe 51 0 0 50 530 4.853550567242945e-06", "probe 51 760 0 50 450 1.8052900209497936e-06", "probe 51 800 0 50 390 -2.2496988605087552e-07", "probe 51 840 0 50 310 -3.854560601960226e-06", "probe 51 880 0 50 240 -3.447794238264438e-06", "probe 51 915 0 50 160 -2.2258770013540743e-07", "probe 51 940 0 50 0 3.258168928371489e-06"]}
+{"step": 13254, "utc": "2026-12-19T01:30:09.545Z", "event": "operation", "text": "Weight the outside spectral gap by the mass off the active paired line. Enforce monotonicity of the partial sums."}
+{"step": 13255, "utc": "2026-12-19T01:30:15.908Z", "event": "operation", "text": "Compare estimates without partial paired projections."}
+{"step": 13256, "utc": "2026-12-19T01:30:22.565Z", "event": "operation", "text": "Search four intervals of centered purity at 102 orbitals and probe 100 orbitals."}
+{"step": 13257, "utc": "2026-12-19T01:30:30.563Z", "event": "operation", "text": "Compare numerical candidates and failures."}
+{"step": 13257, "utc": "2026-12-19T01:30:30.733Z", "event": "result", "text": ["probe 51 0 0 50 550 7.502872599788069e-06", "probe 51 835 0 50 410 6.486815129394412e-06", "probe 51 895 0 50 300 2.142118154638043e-06", "probe 50 0 0 50 550 -1.682966178125358e-05", "probe 50 835 0 50 410 -1.6650006364832447e-05", "probe 50 895 0 50 300 -2.0571123434931723e-05", "probe 50 940 0 50 0 -1.7066153274803042e-05"]}
+{"step": 13258, "utc": "2026-12-19T01:30:44.651Z", "event": "operation", "text": "Compare preliminary partial sums at lower dimensions."}
+{"step": 13259, "utc": "2026-12-19T01:30:55.362Z", "event": "operation", "text": "Inspect the earlier full comparison and cutoffs."}
+{"step": 13260, "utc": "2026-12-19T01:31:02.621Z", "event": "operation", "text": "Probe high-purity cases at 100 orbitals."}
+{"step": 13260, "utc": "2026-12-19T01:31:12.568Z", "event": "result", "text": ["probe 50 0 0 50 700 4.883624083859222e-06", "probe 50 0 0 50 900 3.777425200198633e-05", "probe 50 0 0 50 1100 7.518947270391681e-05", "probe 50 900 0 50 600 1.6981111014734805e-05", "probe 50 1000 0 50 450 1.014418496969129e-05", "probe 50 1100 0 51 250 4.6807602665716335e-06", "probe 50 1200 0 51 0 1.6664521205591742e-05", "probe 50 1250 0 51 0 2.3124211002002706e-05"]}
+{"step": 13261, "utc": "2026-12-19T01:31:27.770Z", "event": "operation", "text": "Prepare exact tangents to the squared coefficient bound."}
+{"step": 13262, "utc": "2026-12-19T01:31:39.908Z", "event": "operation", "text": "Compare active partial-sum estimates at neighboring indices."}
+{"step": 13263, "utc": "2026-12-19T01:32:10.319Z", "event": "operation", "text": "Recover integer candidates in the four cases and other cuts."}
+{"step": 13264, "utc": "2026-12-19T01:32:22.014Z", "event": "operation", "text": "Check dimensions and packing."}
+{"step": 13264, "utc": "2026-12-19T01:32:22.046Z", "event": "result", "text": ["recovered 51 4 - 49 108 807 [868013201, 907519613, 766078576, 699122982] [1113879391, 100000000]", "recovered 51 5 - 49 110 813 [845290522, 873707676, 754012291, 660495987] [1112225487, 100000000]", "recovered 51 6 - 49 112 819 [828212703, 840780772, 754561780, 633417863] [138889479, 12500000]", "recovered 51 7 - 49 114 825 [817572470, 810559844, 765529172, 617340312] [1110476669, 100000000]", "recovered 51 8 A 50 116 832 [0, 35, 35, 19] [275660301, 25000000]", "recovered 51 8 B 50 116 832 [0, 35, 35, 19] [275660301, 25000000]", "recovered 51 8 C 50 116 832 [0, 35, 35, 19] [275660301, 25000000]", "recovered 51 8 D 50 116 831 [0, 35, 35, 19] [275660301, 25000000]"]}
+{"step": 13265, "utc": "2026-12-19T01:32:36.153Z", "event": "operation", "text": "Implement partial sums with rational tangents and merging of successive blocks."}
+{"step": 13266, "utc": "2026-12-19T01:32:48.025Z", "event": "operation", "text": "Write the first exact verification with the additional purity row."}
+{"step": 13267, "utc": "2026-12-19T01:32:53.022Z", "event": "operation", "text": "Confirm raw totals."}
+{"step": 13268, "utc": "2026-12-19T01:33:12.081Z", "event": "operation", "text": "Check strict concavity by polynomial signs and enumerate primitive factors."}
+{"step": 13268, "utc": "2026-12-19T01:33:12.220Z", "event": "result", "text": ["bound 835 550 998193642", "bound 895 410 999053163", "bound 940 300 998416382", "- 4 51 49 807 212 374 108", "- 5 51 49 813 216 378 110", "- 6 51 49 819 220 382 112", "- 7 51 49 825 224 386 114", "A 8 51 50 832 229 391 116", "B 8 51 50 832 229 391 116", "C 8 51 50 832 229 391 116", "D 8 51 50 831 228 390 116", "records, multipliers, positive blocks, pivots, coordinates 8 [6591, 1787, 3083, 908]"]}
+{"step": 13269, "utc": "2026-12-19T01:33:27.979Z", "event": "operation", "text": "Implement the self-transfer weight expression for centered purity."}
+{"step": 13270, "utc": "2026-12-19T01:33:33.624Z", "event": "operation", "text": "Use the constant vector from the base transfer module."}
+{"step": 13271, "utc": "2026-12-19T01:33:43.248Z", "event": "operation", "text": "Compare the two arithmetic calculations."}
+{"step": 13271, "utc": "2026-12-19T01:33:43.297Z", "event": "result", "text": ["bound 895 410 999053162", "transfer records, multipliers, positive blocks, pivots, coordinates 8 [6591, 1787, 3083, 908]"]}
+{"step": 13272, "utc": "2026-12-19T01:34:07.025Z", "event": "operation", "text": "Prepare controlled examples with singles, endpoints and corrupted multipliers."}
+{"step": 13273, "utc": "2026-12-19T01:34:11.355Z", "event": "operation", "text": "Run the controls."}
+{"step": 13274, "utc": "2026-12-19T01:34:16.648Z", "event": "operation", "text": "Recheck the commutator and the number of eligible pairs."}
+{"step": 13274, "utc": "2026-12-19T01:34:16.702Z", "event": "result", "text": ["complex tests, boundary checks 10 9"]}
+{"step": 13275, "utc": "2026-12-19T01:34:33.899Z", "event": "operation", "text": "State the three conditional spectral bounds."}
+{"step": 13276, "utc": "2026-12-19T01:34:38.330Z", "event": "operation", "text": "Confirm the control counts."}
+{"step": 13277, "utc": "2026-12-19T01:35:10.462Z", "event": "operation", "text": "Write the local occupation estimate and active paired contribution."}
+{"step": 13277, "utc": "2026-12-19T01:35:10.518Z", "event": "result", "text": ["ordinary entries, determinant checks, cap differences, corruptions 6588 224 68 170"]}
+{"step": 13278, "utc": "2026-12-19T01:35:28.317Z", "event": "operation", "text": "Describe the partial-sum comparison and its independent proof."}
+{"step": 13279, "utc": "2026-12-19T01:35:53.955Z", "event": "operation", "text": "Specify the four closed intervals and certificate order."}
+{"step": 13280, "utc": "2026-12-19T01:36:03.637Z", "event": "operation", "text": "Assemble the proof and verification instructions."}
+{"step": 13281, "utc": "2026-12-19T01:36:11.350Z", "event": "operation", "text": "Check the printed statement and tables."}
+{"step": 13282, "utc": "2026-12-19T01:36:19.038Z", "event": "operation", "text": "Review primary references, problem and submission status."}
+{"step": 13283, "utc": "2026-12-19T01:36:39.419Z", "event": "operation", "text": "Check all eight records and both upper-bound columns in the six-page proof."}

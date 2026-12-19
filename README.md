@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 104 orbitals onward
+## 32 fermions from 102 orbitals onward
+
+[Proof](major32.pdf) · [source](major32.md) · [data](major32.jsonl.gz) · [integer verification](verifymajor32.py) · [independent replay](replaymajor32.py) · [controls](checkmajor32.py)
+
+The sharp bound holds at every even cut in **every even dimension from 102 onward**, and from 34 to 54 even, with all equality cases. At 32 particles, half-dimensions $28\le m\le50$ remain for the all-cut assertion. This is a partial result on the general question.
+
+This proof adds 102 orbitals. It uses the [paired overlap estimate](frame32.pdf) and two bounds on sums of the leading coefficients of an eigenvector. The middle cut splits into four intervals of one-body purity. The [tangent calculation](majorbound32.py) and [concavity check](replaymajorbound32.py) use different methods of producing an upper profile. The matrix checks give 1,787 positive definite blocks and 908 zero coordinates.
+
+Keep the earlier scripts for imports and the data compressed. Run with assertions enabled in Python 3.10+; gmpy2 is optional.
+
+~~~sh
+python3 -B verifymajor32.py
+python3 -B replaymajor32.py
+python3 -B checkmajor32.py
+~~~
+
+## Earlier threshold of 104 orbitals
 
 [Proof](frame32.pdf) · [source](frame32.md) · [data](frame32.jsonl.gz) · [integer verification](verifyframe32.py) · [independent replay](replayframe32.py) · [controls](checkframe32.py) · [symbolic identities](symbolicframe32.py)
 
-For 32 fermions we prove all even cuts in **every even dimension from 104 onward** and also 34 through 54, with all equality cases. The new contribution adds 104 and 106 to the [previous result](same32.pdf). Half-dimensions $28\le m\le51$ remain for the all-cut assertion at 32 particles. The general question is open.
+For 32 fermions we prove all even cuts in **every even dimension from 104 onward** and also 34 through 54, with all equality cases. The new contribution adds 104 and 106 to the [previous result](same32.pdf). The new proof above extends this range.
 
 For a nonpaired maximizing triple with two identical inputs and half-degrees $k,k,m-2k$, $k\ge2$ and $m\ge6k$, maximizing the two paired overlaps in separate bases gives upper bounds $1-2k/m$ and $1-4k/m$. At 104 orbitals we also use the orbital residual estimates in two spectral intervals. Two exact checks verify 12 records containing 2,656 positive definite blocks and 1,352 vanishing coordinates.
 

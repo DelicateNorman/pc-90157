@@ -695,3 +695,9 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 01:16–01:19. Maximized the two overlaps in separate frames and tested two quadratic majorants. Obtained the needed bounds 7/10 and 2/5. Dropped the extra gap matrix. Corrected the spectral count cutoff from 4.9 to 5 at the 106-orbital middle cut.
 * 01:19–01:22. The independent transfer replay uses different overlap multipliers. Checked 9852 entries and 1352 vanishing coordinates. Used 900 tests of the signed first-level contributions and checked failure without the tangent condition. Corrected an inexact half in a test and validated case labels before lookup.
 * 01:22–01:24. Extended the analytic overlap bound to m at least six times the repeated half-degree. Checked the endpoint polynomials symbolically. Confirmed 240 corruptions and two invalid count tests, both spectral estimates, all records and all six pages. General question open.
+
+## 32 fermions from 102 orbitals (19 December 2026 UTC)
+
+* 01:27–01:30. Explored additional short-input conditions and centered one-body purity. Used the coefficient equation for the top pair mode and its partial sums. Weighted the active-space spectral gap by the mass off the leading line.
+* 01:30–01:33. Found four purity cases at 102 orbitals. The first attempts at 100 did not close the gap. Checked rational tangents and an independent concavity proof. Obtained strict upper bounds below one with two decreasing profiles. Recovered eight integer certificates at 102 orbitals.
+* 01:33–01:36. Verified both sets of 908 zero coordinates and 1787 positive definite blocks. Tested 6588 ordinary entries, 224 determinant moves, 68 cap differences, 170 rejections, ten complex examples and nine boundary checks. Compared both upper-bound columns and all table counts to the six-page proof.

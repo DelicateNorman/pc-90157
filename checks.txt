@@ -2360,3 +2360,34 @@ strict coefficients [3, 36, 112, 32]
 strict coefficients [8, 96, 304, 112]
 strict coefficients [6, 72, 240, 144]
 General frame identities checked including d=6
+
+32 fermions in every even dimension from 102 onward
+python3 -B verifymajor32.py
+bound 835 550 998193642
+bound 895 410 999053163
+bound 940 300 998416382
+- 4 51 49 807 212 374 108
+- 5 51 49 813 216 378 110
+- 6 51 49 819 220 382 112
+- 7 51 49 825 224 386 114
+A 8 51 50 832 229 391 116
+B 8 51 50 832 229 391 116
+C 8 51 50 832 229 391 116
+D 8 51 50 831 228 390 116
+records, multipliers, positive blocks, pivots, coordinates 8 [6591, 1787, 3083, 908]
+python3 -B replaymajor32.py
+bound 835 550 998193642
+bound 895 410 999053162
+bound 940 300 998416382
+- 4 51 49 807 212 374 108
+- 5 51 49 813 216 378 110
+- 6 51 49 819 220 382 112
+- 7 51 49 825 224 386 114
+A 8 51 50 832 229 391 116
+B 8 51 50 832 229 391 116
+C 8 51 50 832 229 391 116
+D 8 51 50 831 228 390 116
+transfer records, multipliers, positive blocks, pivots, coordinates 8 [6591, 1787, 3083, 908]
+python3 -B checkmajor32.py
+complex tests, boundary checks 10 9
+ordinary entries, determinant checks, cap differences, corruptions 6588 224 68 170
