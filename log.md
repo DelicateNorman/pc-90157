@@ -722,3 +722,10 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 02:11–02:15. Centered the trace inequality at the one-body lift. Combined the odd-degree recursion with the restoring count and a centered starting bound. Split the 14/18 cut in three. Changed the upper threshold of the nine middle cases from 0.850 to 1.000. Recovered integer multipliers for fifteen cases.
 * 02:15–02:19. Selected 15 phase rows. Verified both sets of partial sum bounds and the 1247 counts, removing an unnecessary estimate at the first step. Recombined three sandwich matrices and checked the extra row independently in transfer coordinates.
 * 02:19–02:25. Checked nonzero cross terms, common phases, all 11 shifted rows on determinants, 30 boundary cases, 12393 ordinary entries and 344 certificate rejections. Checked all eight proof pages. The general problem is open.
+
+## 32 fermions from 94 orbitals (19 December 2026 UTC)
+
+* 02:27–02:31. Investigated extending the repeated-slot condition to fewer orbitals by a variable multiplier. The older first-slot bound still holds at 47 pairs, but seven trial profiles with the old last overlap exceeded one. Lower spectral cutoffs alone did not fix this.
+* 02:31–02:35. Tested the second derivative in a maximizing frame and used a fourth subset moment. Opposite phases bound the squared first-level mass in an arbitrary basis. Obtained overlap bounds 0.24 at 16/16 and 0.5 at 14/18. Selected ten common phase rows for both.
+* 02:35–02:40. Verified 14 integer systems, the polynomial signs, and 1100 counts. Checked the overlap conditions again by two contrasts and closed intervals. Both calculations rejected omitting the nonconstant phases. Verified 320 certificate and 60 price rejections, 11562 paired entries, 392 moves and 27 boundary tests.
+* 02:40–02:45. Derived the curvature and sine inequalities separately. Corrected the final printed digit at loss 1390 and checked every table and all ten pages. The general problem is open.
