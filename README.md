@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: every unequal even split
+## 32 fermions: all even splits from 88 orbitals
+
+[Proof](tilted88.pdf) · [source](tilted88.md) · [41 integer records](tilted88.jsonl.gz) · [252 supporting planes](planes88.jsonl.gz) · [direct verification](verifytilted88.py) · [transfer replay](replaytilted88.py) · [controls](checktilted88.py)
+
+The new case is 16/16 in 88 orbitals. The sharp value is 2723430600/1239389 with trace 601080390; equality characterizes normalized sixteenth pairing powers up to phase and change of orbital basis. At 32 particles this leaves 16/16 in even dimensions 56–86 in this series. The general conjecture remains open.
+
+The proof conditions on the occupation of the first 38 canonical pairs to control both the leading eigenvalue and a shift in the trace comparison. It uses [marked moments](sine88.py) and a [Newton expansion](replaysine88.py) for the phase bound, and [divided powers and vertex enumeration](prefix88.py) and [reciprocal coordinates and clipping](replayprefix88.py) for the simultaneous partial sums.
+
+Keep the earlier scripts here for imports and leave both data files compressed. Use Python 3.10+ with assertions enabled; gmpy2 is optional for speed. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifytilted88.py
+python3 -B replaytilted88.py
+python3 -B checktilted88.py
+~~~
+
+## Earlier result: every unequal even split of 32 fermions
 
 [Proof](joint68.pdf) · [source](joint68.md) · [27 integer records](joint68.jsonl.gz) · [168 supporting planes](planes68.jsonl.gz) · [direct verification](verifyjoint68.py) · [transfer replay](replayjoint68.py) · [controls](checkjoint68.py)
 
-The 14/18 split in 66 and 68 orbitals completes the unequal even splits of 32 particles in every admissible even dimension. The two sharp values are 2499640/2697 and 15622750/15283 in the binomial trace convention. The remaining 32-particle cases in this series are 16/16 at even dimensions 56–88. The general conjecture remains open.
+The 14/18 split in 66 and 68 orbitals completes the unequal even splits of 32 particles in every admissible even dimension. The two sharp values are 2499640/2697 and 15622750/15283 in the binomial trace convention. At that point the remaining cases were 16/16 in even dimensions 56–88. The general conjecture remains open.
 
 The proof keeps the mean and fluctuation of the one-body terms in the joint particle and hole inequality. The two [marked](slice68.py) and [Newton](replayslice68.py) calculations check the overlap estimates. The partial sums use [divided powers and vertex enumeration](prefix68.py) and [reciprocal coordinates and clipping](replayprefix68.py).
 

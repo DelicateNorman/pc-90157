@@ -845,3 +845,15 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Cl
 * 08:35–08:38. Documented both spectral proofs, shift estimates and certificate format. Inspected the eight pages and checked the 27 rows, both paired values, 22 moves, 280 exterior sectors and all totals against the data and calculations. Matched ten earlier proofs and twelve imported programs to the preceding revision.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow, Poppler and GitHub CLI. Selected redacted operations since step 14467 use UTC seconds. Use the exact calculations and final parameters for verification.
+
+## 19 December UTC: middle cut in 88 orbitals
+
+* 08:41–08:43. Tested the centered comparison on middle cuts at six dimensions. Checked the repeated input and moved ratios. At 44 pairs tried joint partial sums at 39, 40 and 41.
+* 08:44–08:48. Varied the cutoff and shift and the phase approximation. Tried a fourth-power estimate, mixed projections, affine gain prices and extra ordering constraints. Tested how much norm deficit could be used to bound the occupation term.
+* 08:49–08:52. Conditioned on occupancy of the first 38 pairs. Capped the next partial sum by sorting. Revised the gain prices, restored two individual bounds on the small branch, tested negative shifts and separated the large-deviation and large-square-trace exceptions.
+* 08:53–08:57. Generated 252 supporting records and 41 integer comparisons. Corrected a sign in a preliminary affine shift test. Checked the revised lower bound with positive 0.0004 offset.
+* 08:58–09:02. Packed the data, checked marked and Newton expansions and the endpoint tests. Fixed a rational type conversion in the replay. Verified the comparisons by both matrix and subdivision methods.
+* 09:04–09:05. Checked grouped projections, complex polarization, determinant and paired examples and corrupted records. Expanded the multiplier controls to all 41 records.
+* 09:06–09:09. Wrote and inspected the ten pages. Checked all table entries, 12 moves and 108 exterior sectors. Compared the paired value with the factorial expression. Rechecked the direct program after changing the lookup of two bounds from positions to directions, including a reversed-order control. Matched nine earlier proofs and seventeen imported programs to the preceding revision.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow, Poppler and GitHub CLI. Selected redacted operations since step 14523 use UTC seconds. Use the exact calculations and final parameters for verification.
