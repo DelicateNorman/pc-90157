@@ -2844,3 +2844,33 @@ polynomial rejections 10
 python3 -B checkshortorder32.py
 verified comparisons, reflections, earlier and new pairs 226 5 201
 remaining [(7, [28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]), (8, [28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45])]
+
+32 fermions, 14/18 in 80 orbitals (covar32)
+python3 -B verifycovar32.py
+marked 254 135751 309044306 direction 2721/1638400
+7 40 P 806 225 382 114 0 0 0
+7 40 Q 806 225 382 114 117 117 9992655225
+7 40 R 806 225 382 114 128 136 9997934395
+7 40 S 806 225 382 114 131 139 9998568933
+7 40 T 806 225 382 114 133 141 9998138832
+7 40 U 806 225 382 114 134 146 9998108335
+7 40 V 805 224 381 114 136 147 9998196739
+records and totals 7 [5641, 1574, 2673, 798, 779, 826]
+python3 -B replaycovar32.py
+Newton 254 135751 boxes 1352151439104
+7 40 P 806 225 382 114 0 0 0
+7 40 Q 806 225 382 114 117 117 9992655224
+7 40 R 806 225 382 114 128 141 9997934394
+7 40 S 806 225 382 114 131 144 9998568933
+7 40 T 806 225 382 114 133 146 9998138832
+7 40 U 806 225 382 114 134 154 9998108334
+7 40 V 805 224 381 114 136 156 9998196739
+transfer totals 7 [5641, 1574, 2673, 798, 779, 858]
+python3 -B checkcovar32.py
+paired, moves, shifted, purity, cap checks 5635 189 7 6 70
+rejections 50
+including shift cost 56
+projections 8 1645 4 rejections 2
+boundary probes 18
+python3 -B checkcovarforms32.py
+complex covariance samples 15 sign and transpose controls 30

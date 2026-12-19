@@ -2,11 +2,26 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: all dimensions at 10/22 and 12/20; 14/18 from 82 orbitals
+## 32 fermions: the 14/18 split from 80 orbitals
+
+[Proof](covar32.pdf) · [source](covar32.md) · [seven certificates](covar32.jsonl.gz) · [raw traces](verifycovar32.py) · [transfer replay](replaycovar32.py) · [controls](checkcovar32.py) · [complex covariance examples](checkcovarforms32.py)
+
+The new case is **80 orbitals**, including all equality cases for unrestricted complex states. The first removal step retains a variance, which also controls the covariance with a one-body observable. The two exact checks use [intervals in its square root](covarbound32.py) and [intervals in the variance](replaycovarbound32.py). The certificates use the previous unequal-cut rows, with the spectral cutoff now recorded in hundredths.
+
+The remaining gaps here at 32 particles are 14/18 at 56–78 and 16/16 at 56–90 (even dimensions). This is a partial result on the general question. Keep all earlier files alongside the new ones. Python 3.10+, assertions enabled; gmpy2 optional for the transfer replay, NumPy for the last diagnostic only.
+
+~~~sh
+python3 -B verifycovar32.py
+python3 -B replaycovar32.py
+python3 -B checkcovar32.py
+python3 -B checkcovarforms32.py
+~~~
+
+## Earlier result: all dimensions at 10/22 and 12/20; 14/18 from 82 orbitals
 
 [Proof](unequal32.pdf) · [source](unequal32.md) · [52 certificates](unequal32.jsonl.gz) · [raw traces](verifyunequal32.py) · [transfer replay](replayunequal32.py) · [controls](checkunequal32.py)
 
-For arbitrary complex states of 32 fermions, the sharp Yang maximum and all equality cases now hold in **every permitted even dimension** if the smaller cut has 2, 4, 6, 8, 10 or 12 particles. They also hold at 14/18 in even dimensions 34–54 and from 82 onward, and at 16/16 in even dimensions 34–54 and from 92 onward. The remaining gaps here are 14/18 at 56–80 and 16/16 at 56–90 (even dimensions). This is a partial result on the general conjecture.
+For arbitrary complex states of 32 fermions, the sharp Yang maximum and all equality cases now hold in **every permitted even dimension** if the smaller cut has 2, 4, 6, 8, 10 or 12 particles. They also hold at 14/18 in even dimensions 34–54 and from 82 onward, and at 16/16 in even dimensions 34–54 and from 92 onward. At that step the remaining gaps were 14/18 at 56–80 and 16/16 at 56–90 (even dimensions). This is a partial result on the general conjecture.
 
 The two short slots have [different prices](shortsign32.py), also verified by [closed intervals](replayshortsign32.py). The 20 additional profile estimates use [line intersections](shortbound32.py) and [two-component mixtures](replayshortbound32.py). For 14/18 we compare [marked moments](shortpower32.py) and [Newton expansion](replayshortpower32.py) with [direct projections](checkshortpower32.py) on five slices. The [order check](checkshortorder32.py) verifies that the retained comparisons only use earlier bounds or exchange the two short positions.
 
