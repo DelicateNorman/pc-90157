@@ -2612,3 +2612,76 @@ complex tests, boundary checks 10 27
 ordinary entries, determinant checks, cap differences, corruptions 11562 392 114 320
 python3 -B checkcurvewords32.py
 phase averages, even and odd cross terms, rejected cutoffs and omissions 40 6 6 2 2
+
+32 fermions in every even dimension from 92 onward
+python3 -B verifykernel32.py
+power terms, sorted indices, lower billionths 254 135751 298789085
+prices, primitive blocks, pivots 12 994 3143
+bound 840 720 140 999501506
+bound 875 360 136 997805715
+bound 1450 1200 99 999740268
+bound 1530 450 97 999426624
+bound 1565 350 96 999693438
+bound 1580 305 95 999821299
+bound 1590 260 95 999760370
+bound 1598 235 95 999825711
+bound 1603 210 95 999872923
+bound 1608 180 95 999822425
+bound 1620 145 94 999774111
+- 4 46 49 807 212 374 108 0
+- 5 46 49 813 216 378 110 0
+- 6 46 49 819 220 382 112 0
+P 7 46 50 827 226 388 114 0
+Q 7 46 41 827 226 388 114 119
+R 7 46 40 826 225 387 114 123
+A 8 46 52 832 229 391 116 0
+B 8 46 43 833 230 392 116 114
+C 8 46 41 833 230 392 116 119
+D 8 46 41 833 230 392 116 119
+E 8 46 40 833 230 392 116 123
+F 8 46 40 833 230 392 116 123
+G 8 46 40 833 230 392 116 123
+H 8 46 40 833 230 392 116 123
+I 8 46 40 833 230 392 116 123
+J 8 46 40 832 229 391 116 123
+records, multipliers, positive blocks, pivots, coordinates, counts 16 [13247, 3623, 6215, 1832, 1332]
+python3 -B replaykernel32.py
+Newton terms, signed indices 254 135751
+prices, Gram blocks, pivots 12 994 3143
+bound 840 720 12 999923784
+bound 875 360 6 999904488
+bound 1450 1200 13 999893150
+bound 1530 450 8 999838846
+bound 1565 350 9 999929368
+bound 1580 305 10 999946838
+bound 1590 260 10 999895194
+bound 1598 235 10 999966087
+bound 1603 210 11 999945845
+bound 1608 180 10 999976387
+bound 1620 145 9 999929487
+- 4 46 49 807 212 374 108 0
+- 5 46 49 813 216 378 110 0
+- 6 46 49 819 220 382 112 0
+P 7 46 50 827 226 388 114 0
+Q 7 46 41 827 226 388 114 119
+R 7 46 40 826 225 387 114 123
+A 8 46 52 832 229 391 116 0
+B 8 46 43 833 230 392 116 114
+C 8 46 41 833 230 392 116 119
+D 8 46 41 833 230 392 116 119
+E 8 46 40 833 230 392 116 123
+F 8 46 40 833 230 392 116 123
+G 8 46 40 833 230 392 116 123
+H 8 46 40 833 230 392 116 123
+I 8 46 40 833 230 392 116 123
+J 8 46 40 832 229 391 116 123
+transfer records, multipliers, positive blocks, pivots, coordinates, counts 16 [13247, 3623, 6215, 1832, 1332]
+python3 -B checkkernel32.py
+sign patterns, divided powers, rejected prices 1023 39 72
+complex tests, boundary checks 10 33
+ordinary entries, determinant checks, cap differences, corruptions 13224 448 126 368
+python3 -B checkkernelwords32.py
+phase averages, even and odd cross terms, rejected cutoffs and omissions 40 6 6 2 2
+python3 -B checkpowerkernel32.py
+terms, contrasts, count tuples, fully nonzero 254 8 1645 4
+polynomial rejections 8

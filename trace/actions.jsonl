@@ -10027,3 +10027,96 @@
 {"step": 13507, "utc": "2026-12-19T02:44:21.545Z", "event": "operation", "text": "Check current status, proposal, references and form."}
 {"step": 13508, "utc": "2026-12-19T02:44:28.383Z", "event": "operation", "text": "Confirm all negative test counts."}
 {"step": 13508, "utc": "2026-12-19T02:44:28.434Z", "event": "result", "text": ["phase averages, even and odd cross terms, rejected cutoffs and omissions 40 6 6 2 2", "ordinary entries, determinant checks, cap differences, corruptions 11562 392 114 320"]}
+{"step": 13509, "utc": "2026-12-19T02:47:13.280Z", "event": "operation", "text": "Start the next dimension, 46 pairs."}
+{"step": 13510, "utc": "2026-12-19T02:47:19.233Z", "event": "operation", "text": "Compare the earlier two-weight construction."}
+{"step": 13511, "utc": "2026-12-19T02:47:26.148Z", "event": "operation", "text": "Generate common-phase test candidates in 92 orbitals."}
+{"step": 13511, "utc": "2026-12-19T02:47:52.194Z", "event": "result", "text": ["phase prices 171"]}
+{"step": 13512, "utc": "2026-12-19T02:48:04.957Z", "event": "operation", "text": "Set up trial one-body shifts at 16/16."}
+{"step": 13513, "utc": "2026-12-19T02:48:11.792Z", "event": "operation", "text": "Test shifted cutoffs and purity ranges."}
+{"step": 13513, "utc": "2026-12-19T02:48:21.379Z", "event": "result", "text": ["shifts 0 52 1200 0 0 6.0975184980869074e-05", "shifts 1300 44 600 66 260 3.439480832805161e-05", "shifts 1410 41 420 66 260 -6.051882169365686e-07", "shifts 1470 41 320 66 260 -1.1151143403027223e-05", "shifts 1520 40 220 66 260 -1.0597261902285324e-05", "shifts 1580 40 140 66 260 -3.536879940919948e-06", "shifts 1600 39 0 66 260 2.71213111984675e-07", "shifts 1650 39 0 66 260 9.0533138929805e-06"]}
+{"step": 13514, "utc": "2026-12-19T02:48:58.724Z", "event": "operation", "text": "Construct phase-rotated first-level projections by diagonalizing the ordinary lowering square."}
+{"step": 13515, "utc": "2026-12-19T02:49:04.259Z", "event": "operation", "text": "Test the graded matrices at two trial mass limits."}
+{"step": 13516, "utc": "2026-12-19T02:49:49.284Z", "event": "operation", "text": "Compare the previous last-overlap profile."}
+{"step": 13517, "utc": "2026-12-19T02:50:21.756Z", "event": "operation", "text": "Recheck the equal-input and split formulas."}
+{"step": 13518, "utc": "2026-12-19T02:50:36.431Z", "event": "operation", "text": "Check primitive coordinates under the real structure."}
+{"step": 13519, "utc": "2026-12-19T02:51:54.335Z", "event": "operation", "text": "Write the two-contrast fourth moment and endpoint tests."}
+{"step": 13520, "utc": "2026-12-19T02:51:59.952Z", "event": "operation", "text": "Check candidate constants at 46 pairs."}
+{"step": 13521, "utc": "2026-12-19T02:52:24.454Z", "event": "operation", "text": "Record the sine test on the two real parts. The saving above 0.219 is insufficient for the profiles."}
+{"step": 13522, "utc": "2026-12-19T02:52:35.737Z", "event": "operation", "text": "Implement another check of the contrast bound."}
+{"step": 13523, "utc": "2026-12-19T02:52:41.484Z", "event": "operation", "text": "Compare the contrast and overlap estimates."}
+{"step": 13524, "utc": "2026-12-19T02:53:40.596Z", "event": "operation", "text": "Recheck the previous profiles and shifts."}
+{"step": 13525, "utc": "2026-12-19T02:57:33.634Z", "event": "operation", "text": "Implement a pilot power-sum expansion with marked moments."}
+{"step": 13526, "utc": "2026-12-19T02:57:41.518Z", "event": "operation", "text": "Compare the pilot with direct contrasts."}
+{"step": 13527, "utc": "2026-12-19T02:58:05.344Z", "event": "operation", "text": "Correct the missing factorial in extracting moments from exponential coefficients."}
+{"step": 13528, "utc": "2026-12-19T02:58:46.018Z", "event": "operation", "text": "Prepare rational arithmetic for the power-sum expansion."}
+{"step": 13529, "utc": "2026-12-19T02:58:51.391Z", "event": "operation", "text": "Test the rational pilot."}
+{"step": 13530, "utc": "2026-12-19T02:59:06.026Z", "event": "operation", "text": "Update the rational coefficient expansion."}
+{"step": 13531, "utc": "2026-12-19T02:59:11.435Z", "event": "operation", "text": "Calculate the power-sum terms for the polynomial test."}
+{"step": 13532, "utc": "2026-12-19T03:00:11.061Z", "event": "operation", "text": "Compare the middle-cut shifts with the new savings."}
+{"step": 13532, "utc": "2026-12-19T03:00:19.274Z", "event": "result", "text": ["shifts 1450 43 460 66 260 2.0644093902237173e-05", "shifts 1525 41 330 66 260 9.723146508133452e-07", "shifts 1555 40 270 66 260 5.626290753999177e-07", "shifts 1575 40 220 66 260 -1.962882756942313e-07", "shifts 1590 40 170 66 260 -5.447976340132646e-07", "shifts 1600 40 135 66 260 -1.0456174252517122e-07", "shifts 1620 39 0 66 260 3.781014479507588e-06"]}
+{"step": 13533, "utc": "2026-12-19T03:00:41.095Z", "event": "operation", "text": "Recheck the earlier unequal cuts and certificate generator."}
+{"step": 13534, "utc": "2026-12-19T03:00:55.564Z", "event": "operation", "text": "Search in degree 11 for a test using Bernstein coefficients on four independent draws."}
+{"step": 13535, "utc": "2026-12-19T03:01:11.716Z", "event": "operation", "text": "Update the phase and two penalty parameter scan."}
+{"step": 13536, "utc": "2026-12-19T03:01:17.954Z", "event": "operation", "text": "Compare candidates, subtracting the absolute sum of terms longer than four."}
+{"step": 13536, "utc": "2026-12-19T03:01:25.910Z", "event": "result", "text": ["series 0.7 0.4803975 1.17 0.1 0.2821433 0.000703", "series 0.73 0.4843656 1.2 0.1 0.2971675 0.001481", "series 0.75 0.485994 1.2 0.1 0.2987891 0.00247", "series 0.77 0.4854116 1.2 0.15 0.3004411 0.00406", "series 0.79 0.4835129 1.23 0.15 0.3111226 0.00628", "series 0.81 0.4794374 1.23 0.15 0.3066527 0.010041", "series 0.83 0.473301 1.26 0.15 0.3126118 0.015165", "series 0.85 0.4599091 1.29 0.15 0.3098269 0.022664"]}
+{"step": 13537, "utc": "2026-12-19T03:01:42.314Z", "event": "operation", "text": "Check the revised middle-cut system."}
+{"step": 13537, "utc": "2026-12-19T03:01:55.431Z", "event": "result", "text": ["shifts 1450 43 450 66 260 1.69798989240437e-05", "shifts 1530 41 350 66 250 5.208287188560926e-06", "shifts 1565 41 305 66 250 5.691377805806019e-06", "shifts 1580 40 260 66 250 4.545678515807102e-06", "shifts 1590 40 235 66 250 4.113623317140358e-06", "shifts 1598 40 210 66 250 3.5626965032280474e-06", "shifts 1603 40 180 66 250 2.5318210301985944e-06", "shifts 1608 40 145 66 250 1.8118128828763988e-06", "shifts 1620 40 0 66 255 2.3930935177448262e-06"]}
+{"step": 13538, "utc": "2026-12-19T03:02:03.861Z", "event": "operation", "text": "Construct trial shifts for the other cuts."}
+{"step": 13539, "utc": "2026-12-19T03:02:13.422Z", "event": "operation", "text": "Compare unequal cuts and their cap losses."}
+{"step": 13539, "utc": "2026-12-19T03:02:23.527Z", "event": "result", "text": ["short 4 0.674982085 388.86658 0 49 0 0 0 9.255149930637438e-05", "short 5 0.634131191 428.54928 0 49 0 0 0 7.622723623004812e-05", "short 6 0.605536151 455.00531 0 49 0 0 0 4.242517017140563e-06", "short 6 0.605536151 455.00531 0 49 300 66 240 3.155560873190512e-05", "short 6 0.605536151 455.00531 550 39 0 66 120 3.057232430178342e-05", "short 7 0.588555829 470.19282 0 50 720 66 230 1.1391820024255317e-05", "short 7 0.588555829 470.19282 720 41 460 66 140 1.159503985764194e-05", "short 7 0.588555829 470.19282 790 40 320 66 140 8.715951713651252e-06", "short 7 0.588555829 470.19282 850 40 240 66 150 1.3812602201795297e-05", "short 7 0.588555829 470.19282 875 39 0 66 150 1.1588827307118087e-05", "short 7 0.588555829 470.19282 910 39 0 66 160 1.935532179190202e-05"]}
+{"step": 13540, "utc": "2026-12-19T03:03:11.603Z", "event": "operation", "text": "Implement 16 certificate cases and integer corrections."}
+{"step": 13541, "utc": "2026-12-19T03:03:17.552Z", "event": "operation", "text": "Generate multipliers at 46 pairs for half-cuts 4 through 8."}
+{"step": 13541, "utc": "2026-12-19T03:03:34.970Z", "event": "result", "text": ["recovered 46 4 - 49 108 807 [852064740, 896057979, 741172562, 674982085] [132485429, 12500000]", "recovered 46 5 - 49 110 813 [825993524, 858702359, 727702011, 634131191] [264502017, 25000000]", "recovered 46 6 - 49 112 819 [806186219, 822457486, 728098050, 605536151] [1056757783, 100000000]", "recovered 46 7 P 50 114 827 [793732169, 789265245, 739974911, 588555829] [1056040037, 100000000]", "recovered 46 7 Q 41 114 827 [793732169, 789265245, 739974911, 588555829] [1056040037, 100000000]", "recovered 46 7 R 40 114 826 [793732169, 789265245, 739974911, 588555829] [1056040037, 100000000]", "recovered 46 8 A 52 116 832 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 B 43 116 833 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 C 41 116 833 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 D 41 116 833 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 E 40 116 833 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 F 40 116 833 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 G 40 116 833 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 H 40 116 833 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 I 40 116 833 [0, 30, 30, 14] [1046893789, 100000000]", "recovered 46 8 J 40 116 832 [0, 30, 30, 14] [1046893789, 100000000]"]}
+{"step": 13542, "utc": "2026-12-19T03:03:48.513Z", "event": "operation", "text": "Select a shared subset of phase tests for 14/18 and 16/16."}
+{"step": 13543, "utc": "2026-12-19T03:03:55.254Z", "event": "operation", "text": "Check the trial envelope with the reduced price table."}
+{"step": 13543, "utc": "2026-12-19T03:03:55.736Z", "event": "result", "text": ["use [4, 1, 141024, 12, 6033, 0, 0, 0, 0, 421117141]"]}
+{"step": 13544, "utc": "2026-12-19T03:04:02.352Z", "event": "operation", "text": "Preserve the compressed certificates for verification."}
+{"step": 13544, "utc": "2026-12-19T03:04:08.371Z", "event": "result", "text": ["use [3, 1, 100969, 2283, 0, 0, 0, 0, 0, 430414716]", "use [2, 19, 4392, 43569, 0, 0, 0, 0, 0, 453424083]", "use [5, 1, 196928, 1646, 10809, 2254, 0, 0, 0, 413679036]", "use [2, 8, 48537, 17617, 0, 0, 0, 0, 0, 444873027]", "use [6, 5, 0, 20689, 33418, 17215, 0, 0, 0, 403589164]", "use [4, 14, 0, 27750, 13136, 0, 0, 0, 0, 441913628]", "use [7, 6, 0, 21109, 41422, 1885, 0, 0, 0, 393165937]", "use [8, 6, 0, 23159, 44260, 0, 0, 0, 0, 381162014]", "use [2, 1, 64376, 2780, 442, 1118, 15, 67, 85, 441452954]", "use [5, 19, 0, 43234, 1857, 0, 0, 0, 0, 451124184]"]}
+{"step": 13545, "utc": "2026-12-19T03:04:14.421Z", "event": "operation", "text": "Prepare a separate replay directory."}
+{"step": 13546, "utc": "2026-12-19T03:05:04.654Z", "event": "operation", "text": "Implement marked cumulants, sign cubes and exact degree-20 Bernstein coefficient tests."}
+{"step": 13547, "utc": "2026-12-19T03:05:11.972Z", "event": "operation", "text": "Run the integer polynomial certificate."}
+{"step": 13547, "utc": "2026-12-19T03:05:13.913Z", "event": "result", "text": ["power terms, sorted indices, lower billionths 254 135751 298789085"]}
+{"step": 13548, "utc": "2026-12-19T03:06:05.869Z", "event": "operation", "text": "Independently compute the slice moments by Newton recursion and clear denominators on orthants."}
+{"step": 13548, "utc": "2026-12-19T03:06:24.627Z", "event": "result", "text": ["Newton terms, signed indices 254 135751"]}
+{"step": 13549, "utc": "2026-12-19T03:06:43.990Z", "event": "operation", "text": "Implement raw-trace checks with the updated thresholds."}
+{"step": 13550, "utc": "2026-12-19T03:06:53.686Z", "event": "operation", "text": "Implement paired-weight blocks, the 31/32 occupation recursion and interpolation."}
+{"step": 13551, "utc": "2026-12-19T03:07:06.852Z", "event": "operation", "text": "Check the two maximizing frames with exact cubic Bernstein coefficients."}
+{"step": 13552, "utc": "2026-12-19T03:07:19.987Z", "event": "operation", "text": "Inspect preliminary raw-trace counts."}
+{"step": 13552, "utc": "2026-12-19T03:07:20.045Z", "event": "result", "text": ["prices, primitive blocks, pivots 12 994 3143", "bound 840 720 140 999501506", "bound 875 360 136 997805715", "bound 1450 1200 99 999740268", "bound 1530 450 97 999426624", "bound 1565 350 96 999693438", "bound 1580 305 95 999821299"]}
+{"step": 13553, "utc": "2026-12-19T03:07:28.797Z", "event": "operation", "text": "Compare the final cap and cancellation counts."}
+{"step": 13553, "utc": "2026-12-19T03:07:28.856Z", "event": "result", "text": ["bound 1603 210 95 999872923", "bound 1608 180 95 999822425", "bound 1620 145 94 999774111", "- 4 46 49 807 212 374 108 0", "- 5 46 49 813 216 378 110 0", "- 6 46 49 819 220 382 112 0", "P 7 46 50 827 226 388 114 0", "Q 7 46 41 827 226 388 114 119", "R 7 46 40 826 225 387 114 123", "A 8 46 52 832 229 391 116 0", "B 8 46 43 833 230 392 116 114", "C 8 46 41 833 230 392 116 119", "D 8 46 41 833 230 392 116 119", "E 8 46 40 833 230 392 116 123", "F 8 46 40 833 230 392 116 123", "G 8 46 40 833 230 392 116 123", "H 8 46 40 833 230 392 116 123", "I 8 46 40 833 230 392 116 123", "J 8 46 40 832 229 391 116 123", "records, multipliers, positive blocks, pivots, coordinates, counts 16 [13247, 3623, 6215, 1832, 1332]"]}
+{"step": 13554, "utc": "2026-12-19T03:07:43.851Z", "event": "operation", "text": "Implement the transfer calculation with complementary cubic coordinates."}
+{"step": 13555, "utc": "2026-12-19T03:08:02.308Z", "event": "operation", "text": "Verify Gram matrices, expanded recursion and adaptive cells in the second calculation."}
+{"step": 13556, "utc": "2026-12-19T03:08:09.096Z", "event": "operation", "text": "Check the maximizing frames with contrasts and closed intervals."}
+{"step": 13557, "utc": "2026-12-19T03:08:28.571Z", "event": "operation", "text": "Collect the independent replay totals."}
+{"step": 13557, "utc": "2026-12-19T03:08:28.629Z", "event": "result", "text": ["transfer records, multipliers, positive blocks, pivots, coordinates, counts 16 [13247, 3623, 6215, 1832, 1332]"]}
+{"step": 13558, "utc": "2026-12-19T03:08:46.412Z", "event": "operation", "text": "Set up paired values, complex tests, endpoints and corrupted certificates."}
+{"step": 13559, "utc": "2026-12-19T03:10:35.050Z", "event": "operation", "text": "Add mixed complex word tests and rejection of a false cutoff and omitted phases."}
+{"step": 13560, "utc": "2026-12-19T03:10:45.943Z", "event": "operation", "text": "Compare the two lists of positive blocks, pivot and cancellation counts."}
+{"step": 13560, "utc": "2026-12-19T03:10:45.996Z", "event": "result", "text": ["bound 1590 260 95 999760370", "bound 1598 235 95 999825711", "prices, Gram blocks, pivots 12 994 3143", "bound 840 720 12 999923784", "bound 875 360 6 999904488", "bound 1450 1200 13 999893150", "bound 1530 450 8 999838846", "bound 1565 350 9 999929368", "bound 1580 305 10 999946838", "bound 1590 260 10 999895194", "bound 1598 235 10 999966087", "bound 1603 210 11 999945845", "bound 1608 180 10 999976387", "bound 1620 145 9 999929487"]}
+{"step": 13561, "utc": "2026-12-19T03:10:53.862Z", "event": "operation", "text": "Run the word and certificate controls."}
+{"step": 13562, "utc": "2026-12-19T03:11:02.521Z", "event": "operation", "text": "Check boundary tests and price corruptions."}
+{"step": 13562, "utc": "2026-12-19T03:11:02.568Z", "event": "result", "text": ["phase averages, even and odd cross terms, rejected cutoffs and omissions 40 6 6 2 2", "sign patterns, divided powers, rejected prices 1023 39 72", "complex tests, boundary checks 10 33"]}
+{"step": 13563, "utc": "2026-12-19T03:11:19.575Z", "event": "operation", "text": "Derive a direct comparison by weighted orthogonalization on grouped subsets."}
+{"step": 13564, "utc": "2026-12-19T03:11:25.943Z", "event": "operation", "text": "Check all coefficients, grouped examples, and corrupted polynomials."}
+{"step": 13565, "utc": "2026-12-19T03:12:00.359Z", "event": "operation", "text": "Collect cap, move and multiplier controls."}
+{"step": 13566, "utc": "2026-12-19T03:12:02.503Z", "event": "operation", "text": "Run the direct polynomial controls."}
+{"step": 13567, "utc": "2026-12-19T03:12:10.784Z", "event": "operation", "text": "Adapt the maximizing-basis argument to 92 orbitals."}
+{"step": 13568, "utc": "2026-12-19T03:12:13.507Z", "event": "operation", "text": "Confirm equality of the two exact expansions and all direct tests."}
+{"step": 13569, "utc": "2026-12-19T03:12:30.712Z", "event": "operation", "text": "Derive the weighted loss by two separate real projections in the same symplectic structure."}
+{"step": 13570, "utc": "2026-12-19T03:13:09.016Z", "event": "operation", "text": "Derive the incidence factors and generating functions."}
+{"step": 13571, "utc": "2026-12-19T03:13:19.598Z", "event": "operation", "text": "Document four independent samples, signed Bernstein indices and the orthant test."}
+{"step": 13572, "utc": "2026-12-19T03:13:25.179Z", "event": "operation", "text": "Form the two numerical tables from the integer outputs."}
+{"step": 13573, "utc": "2026-12-19T03:13:30.871Z", "event": "operation", "text": "Check the rational loss and ordinary cap data."}
+{"step": 13574, "utc": "2026-12-19T03:13:42.800Z", "event": "operation", "text": "Apply the loss in the conditional bounds and describe all remaining tests."}
+{"step": 13575, "utc": "2026-12-19T03:13:51.295Z", "event": "operation", "text": "Assemble the complete proof and reproduction instructions."}
+{"step": 13576, "utc": "2026-12-19T03:13:54.013Z", "event": "operation", "text": "Typeset the 12-page paper."}
+{"step": 13577, "utc": "2026-12-19T03:14:10.168Z", "event": "operation", "text": "Prepare comparison of printed figures with exact checks."}
+{"step": 13578, "utc": "2026-12-19T03:14:12.625Z", "event": "operation", "text": "Match both tables and control counts."}
+{"step": 13579, "utc": "2026-12-19T03:14:25.115Z", "event": "operation", "text": "Render all pages."}
+{"step": 13580, "utc": "2026-12-19T03:14:30.667Z", "event": "operation", "text": "Inspect the typeset proof."}
+{"step": 13581, "utc": "2026-12-19T03:14:35.562Z", "event": "operation", "text": "Check problem statement, existing contributions and current form."}
+{"step": 13582, "utc": "2026-12-19T03:14:42.292Z", "event": "operation", "text": "Check tangent restrictions, simultaneous removal recurrence and one-body shift."}
+{"step": 13583, "utc": "2026-12-19T03:14:47.796Z", "event": "operation", "text": "Recheck the exact conjecture and leading-order result in the original literature."}
+{"step": 13584, "utc": "2026-12-19T03:14:55.363Z", "event": "operation", "text": "Verify restoring counts, occupation inequality and spectral polynomial."}
+{"step": 13584, "utc": "2026-12-19T03:15:49.531Z", "event": "result", "text": ["ordinary entries, determinant checks, cap differences, corruptions 13224 448 126 368", "terms, contrasts, count tuples, fully nonzero 254 8 1645 4", "polynomial rejections 8"]}

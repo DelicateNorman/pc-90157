@@ -2,11 +2,29 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 94 orbitals onward
+## 32 fermions from 92 orbitals onward
+
+[Proof](kernel32.pdf) · [source](kernel32.md) · [data](kernel32.jsonl.gz) · [integer verification](verifykernel32.py) · [independent replay](replaykernel32.py) · [controls](checkkernel32.py)
+
+The sharp bound holds at every even cut in **every even dimension from 92 onward**, and from 34 to 54 even, with all equality cases. At 32 particles, half-dimensions $28\le m\le45$ remain for the all-cut assertion. This is a partial result on the general question.
+
+At 92 orbitals a degree-11 polynomial in a subset sum gives a weighted estimate on primitive levels. Both the [power-sum proof](powerkernel32.py) and the [Newton recursion](replaypowerkernel32.py) check 135,751 signed indices. The [projection controls](checkpowerkernel32.py) compare these expansions against direct grouped counts. The overlaps use [cubic signs](kernelsign32.py) and [interval checks](replaykernelsign32.py). The [12 weighted rows](price46.json) work at both 14/18 and 16/16. The [first calculation](kernelbound32.py) and [independent calculation](replaykernelbound32.py) verify 994 auxiliary blocks and 1,332 mode counts. The final 16 certificates have 3,623 positive definite blocks and 1,832 zero coordinates in both systems. [Additional controls](checkkernelwords32.py) include mixed terms and phase omissions.
+
+Keep the earlier scripts for imports and the data compressed. Run with assertions enabled in Python 3.10+; gmpy2 is optional.
+
+~~~sh
+python3 -B verifykernel32.py
+python3 -B replaykernel32.py
+python3 -B checkkernel32.py
+python3 -B checkkernelwords32.py
+python3 -B checkpowerkernel32.py
+~~~
+
+## Earlier threshold of 94 orbitals
 
 [Proof](curve32.pdf) · [source](curve32.md) · [data](curve32.jsonl.gz) · [integer verification](verifycurve32.py) · [independent replay](replaycurve32.py) · [controls](checkcurve32.py)
 
-The sharp bound holds at every even cut in **every even dimension from 94 onward**, and from 34 to 54 even, with all equality cases. At 32 particles, half-dimensions $28\le m\le46$ remain for the all-cut assertion. This is a partial result on the general question.
+The sharp bound holds at every even cut in **every even dimension from 94 onward**, and from 34 to 54 even, with all equality cases. The new proof above extends this range.
 
 At 94 orbitals the second derivative in a frame maximizing the last overlap gives a sharper constraint on the first primitive component. Opposite phases in any frame give a second constraint. See the [polynomial checks](curvesign32.py) and [independent checks](replaycurvesign32.py). The [10 phase rows](price47.json) work for both the 14/18 and 16/16 cuts. The [first calculation](curvebound32.py) and [independent calculation](replaycurvebound32.py) verify 932 auxiliary blocks and 1,100 mode counts. Both exact replays give 3,163 positive definite blocks and 1,600 zero coordinates in the final 14 certificates. The [additional controls](checkcurvewords32.py) include removal of the nonconstant phases.
 
