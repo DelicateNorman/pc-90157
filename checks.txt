@@ -2088,3 +2088,60 @@ boundary and perturbations 78
 degree 4 pure, other, crossing outputs (28, 1792, 8)
 degree 6 pure, other, crossing outputs (56, 7952, 28)
 degree 8 pure, other, crossing outputs (70, 12800, 56)
+
+32 fermions in every even dimension from 260 onward
+python3 -B verifychord32.py
+spectral checks (52800, [(800, 130, 123, 672488029), (1150, 130, 137, 252760359), (1500, 130, 141, 154114746), (1800, 130, 141, 297764363), (2000, 130, 143, 73473087)])
+4 plain scalar tests 50
+4 plain [66, 15906, 6732, 6072]
+5 plain scalar tests 50
+5 plain [66, 16830, 7524, 6402]
+6 plain scalar tests 50
+6 plain [66, 17358, 7920, 6600]
+7 plain scalar tests 82
+7 plain [66, 17886, 8316, 6732]
+8 A scalar tests 82
+8 A [66, 18546, 8712, 6864]
+8 B scalar tests 82
+8 B [66, 18546, 8712, 6864]
+8 C scalar tests 82
+8 C [66, 18546, 8712, 6864]
+8 D scalar tests 82
+8 D [66, 18546, 8712, 6864]
+8 E scalar tests 82
+8 E [66, 18546, 8712, 6864]
+8 F scalar tests 82
+8 F [66, 18546, 8712, 6864]
+8 G scalar tests 82
+8 G [66, 18348, 8646, 6864]
+records, multipliers, positive blocks, zero coordinates [726, 197604, 91410, 73854]
+python3 -B replaychord32.py
+independent spectral checks (84480, [(800, 130, 220759256), (1150, 130, 287725211), (1500, 130, 354013745), (1800, 130, 410352622), (2000, 130, 447720825)])
+4 plain 6732 6072
+5 plain 7524 6402
+6 plain 7920 6600
+7 plain 8316 6732
+8 A 8712 6864
+8 B 8712 6864
+8 C 8712 6864
+8 D 8712 6864
+8 E 8712 6864
+8 F 8712 6864
+8 G 8646 6864
+records, positive matrices, transfer checks 726 91410 73854
+python3 -B checkchord32.py
+range and bound rejections 6
+4 plain trial 2410 cap [264, 6468] rejections 41
+5 plain trial 2550 cap [264, 6468] rejections 41
+6 plain trial 2630 cap [264, 6468] rejections 41
+7 plain trial 2710 cap [660, 6468] rejections 41
+8 A trial 2810 cap [660, 6468] rejections 51
+8 B trial 2810 cap [660, 6468] rejections 51
+8 C trial 2810 cap [660, 6468] rejections 51
+8 D trial 2810 cap [660, 6468] rejections 51
+8 E trial 2810 cap [660, 6468] rejections 51
+8 F trial 2810 cap [660, 6468] rejections 51
+8 G trial 2780 cap [660, 6468] rejections 44
+paired entries, total rejections 29940 520
+python3 -B checkchordforms32.py
+endpoints, perturbations, complex Grams, gap violations 462 924 396 396

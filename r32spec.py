@@ -34,11 +34,19 @@ def test_signs(d,vec):
 
 
 
-def blocks(cut,m,ordinary=False,*,edge=R(27,10),price=300,strong=False,far=False):
+def blocks(cut,m,ordinary=False,*,edge=R(27,10),price=300,strong=False,far=False,chord=None):
     k=16-cut
     caps=[R(j*(m-j+1),m) for j in (m-cut,m-k,16,cut,k,m-16)]
     assert not far or (strong and cut==8)
-    if strong and not ordinary:
+    if chord is not None:
+        loss,bound=chord
+        assert not strong and not far
+        assert bound==0 or cut==8 and bound>loss
+        if not ordinary:
+            v0,v1,w0,w1={8:(150,150,130,130),7:(115,180,100,160)}.get(cut,(0,0,0,0))
+            corrections=(v0,v1,loss,w0,w1,0)
+            caps=[x-R(z,m**2) for x,z in zip(caps,corrections,strict=True)]
+    elif strong and not ordinary:
         assert cut==8
         caps=[v-R(h,m*m) for v,h in zip(caps,(150,150,600,130,130,0),strict=True)]
         if far:caps[2]-=R(15,1000)
@@ -214,6 +222,18 @@ def blocks(cut,m,ordinary=False,*,edge=R(27,10),price=300,strong=False,far=False
             norm=upper(i,j,2,x,y)-gap*R(q*q,C(n-b[a],2))
             return norm*R(1,f)+times(t,u[i]*x+u[j]*y)*2+sandwich(t,d[a])
         yield quad(4,joint_gram)
+        if a==2 and chord is not None and bound:
+            floor=16-R(240*m+bound,m*m)
+
+            def support(x,y):
+                v=R(C(c[i],2)*x+C(c[j],2)*y,C(16,2))
+                q=C(b[i],2)*x+C(b[j],2)*y
+                leading=(upper(i,j,2,x,y)-gap*R(q*q,496))*R(1,f)
+                leading+=unit*(496*v*v-2*q*v)
+                A=u[i]*x+u[j]*y-d[2]*v
+                return leading-sandwich(A,e*(floor+edge)-d[2])*R(1,floor*edge)
+
+            yield quad(2,support)
         yield quad(2,lambda x,y:sandwich(J*x+K*y,u[a]))
         ops=[e*caps[a]-d[a],e*caps[a+3]-u[a],
              H[a]*(m+1-c[a])-u[a],(e-H[a])*(c[a]+1)-d[a]]

@@ -9,14 +9,24 @@ from pathlib import Path
 from verifymiddle66 import K, P, R, m, C, Row, one, positive
 
 
-def system(r,ordinary=False,*,edge=K(27,10),price=300,strong=False,far=False):
+def system(r,ordinary=False,*,edge=K(27,10),price=300,strong=False,far=False,chord=None):
     k=16-r
     N=2*m
     j=(r,k,m-16)
     limits=[K((q+1)*(m-q),m) for q in j]
     ulim=[K(q*(m-q+1),m) for q in j]
     assert not far or (strong and r==8)
-    if strong and not ordinary:
+    if chord is not None:
+        h,stop=chord
+        assert not strong and not far
+        assert not stop or r==8 and stop>h
+        if not ordinary:
+            if r>=7:
+                for t in (0,1):
+                    limits[t]-=K((115,180)[t] if r==7 else 150,m**2)
+                    ulim[t]-=K((100,160)[t] if r==7 else 130,m**2)
+            limits[2]-=K(h,m**2)
+    elif strong and not ordinary:
         assert r==8
         for t in (0,1):
             limits[t]-=K(150,m**2)
@@ -180,6 +190,16 @@ def system(r,ordinary=False,*,edge=K(27,10),price=300,strong=False,far=False):
             V.append(rot-Row({h+2:x*alpha for h,x in cols[1].items()}))
         V+=[Row({u+2:t0 for u,t0 in col.items()}) for col in thin]
         lift(inv,V)
+        if a==2 and chord is not None and stop:
+            cutoff=K(16*(m-15),m)-K(stop,m*m)
+            frac=K(7,30)
+            residual=[cols[i]-cols[3]*frac for i in (1,2)]
+
+            def test(i,l):
+                base=inv(max(i,l),min(i,l))+one*(496*frac**2-240*frac)
+                return base+sum((D(2,u,v)-gram(u,v)*(edge+cutoff))*(x*y/(edge*cutoff))
+                                for u,x in residual[i].items() for v,y in residual[l].items())
+            block(2,test)
         def sub(fn):lift(fn,cols[1:4])
 
         lift(lambda i,l:L3(i,l,a+1),thin)

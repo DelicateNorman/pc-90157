@@ -2,11 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 390 orbitals onward
+## 32 fermions from 260 orbitals onward
+
+[Proof](chord32.pdf) · [source](chord32.md) · [data through B](chord32a.json.gz) · [data C–G](chord32b.json.gz) · [integer verification](verifychord32.py) · [independent replay](replaychord32.py) · [controls](checkchord32.py) · [complex and endpoint tests](checkchordforms32.py)
+
+We prove every even cut at 32 particles in **every even dimension from 260 onward**, for arbitrary complex unit states. Equality characterizes the normalized pairing powers up to phase and orbital unitaries. This adds 65 even dimensions. The new proof covers $130\le m\le195$, overlapping [the preceding result](mode32.pdf). Along with earlier results, the all-cut coverage at 32 particles is $17\le m\le27$, $56\le m\le69$ and $m\ge130$. The gaps are $28\le m\le55$ and $70\le m\le129$.
+
+We use a gap in the two-body spectrum to add a two-by-two matrix inequality on six of seven intervals at the middle cut. The [first norm test](chordbound32.py) uses 52,800 intervals. An [independent calculation](replaychordbound32.py) with a weaker occupation estimate uses 84,480. Both exact replays verify the 726 integer records, including 91,410 positive definite blocks and 73,854 zero coordinates.
+
+Run in this directory with assertions enabled, Python 3.10+, python-flint and preferably gmpy2. Keep the earlier files for imports and the data compressed.
+
+~~~sh
+python3 -B verifychord32.py
+python3 -B replaychord32.py
+python3 -B checkchord32.py
+python3 -B checkchordforms32.py
+~~~
+
+## Earlier threshold of 390 orbitals
 
 [Proof](mode32.pdf) · [source](mode32.md) · [data](mode32.json.gz) · [integer check](verifymode32.py) · [independent replay](replaymode32.py) · [controls](checkmode32.py) · [boundary and exterior checks](checkmodeforms32.py)
 
-All even cuts of 32 fermions satisfy the sharp bound in **every even dimension from 390 on**, with equality precisely on the normalized pairing powers up to orbital unitaries and phase. This adds 25 even dimensions. We check $195\le m\le220$, overlapping [the preceding result](point32.pdf) at the right endpoint. The combined all-cut coverage at 32 particles is $17\le m\le27$, $56\le m\le69$ and $m\ge195$. The gaps are $28\le m\le55$ and $70\le m\le194$.
+All even cuts of 32 fermions satisfy the sharp bound in **every even dimension from 390 on**, with equality precisely on the normalized pairing powers up to orbital unitaries and phase. This adds 25 even dimensions. We check $195\le m\le220$, overlapping [the preceding result](point32.pdf) at the right endpoint. The new proof above extends this range.
 
 On this interval, whenever the top two-body eigenvalue is within $31/1000$ of the Yang bound, the **second** is below $8/5$. The estimate uses a canonical pair basis for the first mode and bounds the four blocks of the removal map on its orthogonal complement. [Uniform constants](secondmode32.py) and a [separate dyadic calculation](replaysecondmode32.py) verify the norm bound. The 156 certificates have 18,824 positive definite blocks and 15,574 zero coordinates, checked in raw traces and transfer weights.
 
