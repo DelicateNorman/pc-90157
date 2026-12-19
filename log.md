@@ -812,3 +812,14 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Cl
 * 06:37–06:42. Wrote and typeset the proof. Corrected old dimension constants and counts in the draft recurrence paragraph. Matched all 16 rows and totals to the two calculations and the eight pages to the manuscript. Audited ten earlier proofs and 19 imported scripts against the preceding revision. Checked all 11 moves, 140 sectors, exterior weights and active prices.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. Selected redacted operations include numerical searches. Use the final parameters and exact checks for the claim.
+
+## 19 December UTC: 14/18 at 70 orbitals
+
+* 06:44–06:59. Tested the previous restrictions at 35 pairs. Established a sharp four-term inequality for six orbitals, checked the equality cases and complex signs, and developed a square-trace cutoff allowing noncommuting shifts.
+* 07:00–07:20. Tested the second harmonic and occupation constraints with a common variance budget. Compared lowering costs and derived a deficit bound using the distance to the majorizing vectors. The single-occupation pilots are not used.
+* 07:21–07:27. A two-frequency envelope failed near 0.215456. Checked the four-frequency version by marked moments and Newton recursion, with adaptive and uniform covers of the amplitude range. Used opposite phases for the middle price 165, then two traceless probes. Tested the first joint supporting planes.
+* 07:28–07:39. A comparison using different square-trace generators left seven coefficient differences. Verified that the difference of the rows equals 68, 68 and 6 times the first three normalizations. Used shared generators in both checks. Rebuilt the matrices in reciprocal coordinates, compared entries and tested corrupted data. Corrected the initial high-variance record and checked the 109 final records.
+* 07:40–07:49. Checked three partial sums by two methods. Packaged the data and ran the direct check, the transfer check and the comparison controls. The 315 plane records use 208845 positive pivots, separately from the 41715 terminal pivots. Tested altered planes, coverage, multipliers and a polynomial threshold.
+* 07:50–07:54. Documented the polytope, shift, spectral cutoff and integer comparison. Clarified the antiunitary map and single-cutoff case. Inspected all 13 pages. Checked the parameter table against all 28 bands, outputs and records, and audited the 11 earlier proofs and 15 imported scripts against the preceding revision.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow, Poppler and GitHub CLI. Selected redacted operations from step 14260 use UTC seconds; results are listed at their inspection times. Exploratory searches are separate from the exact proof checks.

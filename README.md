@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: the 14/18 split at 72 orbitals
+## 32 fermions: the 14/18 split at 70 orbitals
+
+[Proof](harmonic70.pdf) · [source](harmonic70.md) · [315 supporting planes](planes70.jsonl.gz) · [109 terminal records](harmonic70.jsonl.gz) · [raw verification](verifyharmonic70.py) · [transfer replay](replayharmonic70.py) · [controls](checkharmonic70.py)
+
+The sharp bound at this split, with all equality cases, now holds in even dimensions 34–62 and from 70 onward. For 32 particles the remaining gaps in this series are 14/18 at 64, 66 and 68 orbitals and 16/16 at even dimensions 56–88. The general conjecture remains open.
+
+The proof uses opposite phases and a second harmonic on four outside orbitals. Joint bounds on three partial sums control the loss from a one-body shift. A cutoff depending on the square trace narrows the last spectral comparison. See the two [phase](harmonicphase70.py) [calculations](replayharmonicphase70.py) and the partial-sum checks by [vertex enumeration](prefix70.py) and [half-space clipping](replayprefix70.py).
+
+Keep the earlier scripts here for imports and leave the two data files compressed. Use Python 3.10+ with assertions enabled; gmpy2 is optional for speed. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifyharmonic70.py
+python3 -B replayharmonic70.py
+python3 -B checkharmonic70.py
+~~~
+
+## Earlier result: the 14/18 split at 72 orbitals
 
 [Proof](tilt72.pdf) · [source](tilt72.md) · [16 certificates](tilt72.jsonl.gz) · [raw traces](verifytilt72.py) · [transfer replay](replaytilt72.py) · [controls](checktilt72.py) · [marked expansion](tiltpoly72.py) · [Newton expansion](replaytiltpoly72.py)
 
-The sharp bound at this split, with all equality cases, now holds in even dimensions 34–62 and from 72 onward. The gaps in this series at 32 particles are 14/18 in 64–70 and 16/16 in 56–88 (even). The general conjecture remains open.
+The sharp bound at this split, with all equality cases, then held in even dimensions 34–62 and from 72 onward. At that step the gaps at 32 particles were 14/18 in 64–70 and 16/16 in 56–88 (even). The general conjecture remains open.
 
 The proof controls real and imaginary first levels together by testing one paired phase. A derivative bound on a cubic in six outside orbitals strengthens the restriction on a leading mode. The two calculations use different moment expansions, interval subdivisions, coordinates and elimination orders.
 
