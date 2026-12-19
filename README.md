@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: the 14/18 split at 60 and 62 orbitals
+## 32 fermions: the 14/18 split at 72 orbitals
+
+[Proof](tilt72.pdf) · [source](tilt72.md) · [16 certificates](tilt72.jsonl.gz) · [raw traces](verifytilt72.py) · [transfer replay](replaytilt72.py) · [controls](checktilt72.py) · [marked expansion](tiltpoly72.py) · [Newton expansion](replaytiltpoly72.py)
+
+The sharp bound at this split, with all equality cases, now holds in even dimensions 34–62 and from 72 onward. The gaps in this series at 32 particles are 14/18 in 64–70 and 16/16 in 56–88 (even). The general conjecture remains open.
+
+The proof controls real and imaginary first levels together by testing one paired phase. A derivative bound on a cubic in six outside orbitals strengthens the restriction on a leading mode. The two calculations use different moment expansions, interval subdivisions, coordinates and elimination orders.
+
+Keep earlier programs in this directory and the data compressed. Use Python 3.10+ with assertions enabled; gmpy2 is optional for the replay. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifytilt72.py
+python3 -B replaytilt72.py
+python3 -B checktilt72.py
+~~~
+
+## Earlier result: the 14/18 split at 60 and 62 orbitals
 
 [Proof](nine62.pdf) · [source](nine62.md) · [14 certificates](nine62.jsonl.gz) · [raw traces](verifynine62.py) · [transfer replay](replaynine62.py) · [controls](checknine62.py) · [marked expansion](nearphase62.py) · [Newton expansion](replaynearphase62.py)
 
-The sharp bound at this split, with all equality cases, now holds in even dimensions 34–62 and from 74 onward. The gaps in this series at 32 particles are 14/18 in 64–72 and 16/16 in 56–88 (even). The general conjecture remains open.
+The sharp bound at this split, with all equality cases, then held in even dimensions 34–62 and from 74 onward. At that step the gaps at 32 particles were 14/18 in 64–72 and 16/16 in 56–88 (even). The general conjecture remains open.
 
 The two new dimensions use a common degree-nine polynomial on the range of the subset sums. Different costs on the same projection levels give two uniform leading-mode bounds. Across both calculations only three nonzero prices on the outside projections are needed.
 

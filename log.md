@@ -802,3 +802,13 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Cl
 * 06:06–06:10. Wrote and typeset the proof. Verified six pages against both outputs, checked all moves and outside sectors for both dimensions and matched nine earlier papers and 19 imported programs against the preceding revision.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. Selected redacted operations include numerical searches. Use the final parameters and exact checks for the claim.
+
+## 19 December UTC: 14/18 at 72 orbitals
+
+* 06:12–06:19. Probed the middle cut near half filling, repeated-variable comparisons, extra occupation constraints, propagation of removal ratios, and two-mode weights. These pilots did not establish a middle-cut result.
+* 06:20–06:26. Tried joint groups in partial sums for 14/18, compared outside projections, and estimated the improvement needed in the full pairing-frame bound. Some exploratory Bernstein lower bounds were negative.
+* 06:27–06:31. Adjusted the projection prices and sine frequency. Checked a stronger six-orbital inequality using a disk derivative and rational rectangles. Added a second test using both components of one phase; chose frequency 0.76 for it and 1.69 for the separate sine bound. Determined feasible partial sums and recovered 16 integer records.
+* 06:32–06:36. Checked both price comparisons: balancing the first two levels alone does not dominate the higher prices here. Used the active higher-level constraint. Certified four polynomial inequalities by marked moments and independently by Newton recursion. Tested all amplitudes, outside cells, leading profiles and spectra. Rebuilt the final comparison in transfer coordinates, checked grouped projections and rejected altered inputs.
+* 06:37–06:42. Wrote and typeset the proof. Corrected old dimension constants and counts in the draft recurrence paragraph. Matched all 16 rows and totals to the two calculations and the eight pages to the manuscript. Audited ten earlier proofs and 19 imported scripts against the preceding revision. Checked all 11 moves, 140 sectors, exterior weights and active prices.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. Selected redacted operations include numerical searches. Use the final parameters and exact checks for the claim.
