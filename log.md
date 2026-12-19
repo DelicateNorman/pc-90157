@@ -714,3 +714,11 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 01:51–01:54. Selected 17 lines and ten middle-cut cases. The 14/18 cut needed a separate split at 0.300. Recovered 15 sets of integer multipliers.
 * 01:54–01:56. Exact crossing tests exposed a missing breakpoint between prefix lengths. At h=1210, gamma=0.415 the original table allowed a squared majorant norm above one. Added two tests with weight 1/20. Verified all nine bounds and all primitive blocks by two exact methods.
 * 01:56–02:00. Checked 511 sign patterns, 39 divided powers, 30 boundary cases, 10 complex examples, 12399 paired entries, 420 determinant moves and 115 high-precision cap differences. Both calculations reject the old table. Verified 114 further price rejections and 344 certificate rejections. Matched the intervals and counts in the seven-page proof. The general problem is open.
+
+## 32 fermions from 96 orbitals (19 December 2026 UTC)
+
+* 02:02–02:06. The previous partial sum bounds were too weak at 96 orbitals. Tried outside occupation penalties, then common phases retaining interference across counts.
+* 02:06–02:11. Three groups of weights, an occupation commutator and the occupations after removal did not suffice. Tested lower cutoffs and a split on the trace of the squared two-particle reduction.
+* 02:11–02:15. Centered the trace inequality at the one-body lift. Combined the odd-degree recursion with the restoring count and a centered starting bound. Split the 14/18 cut in three. Changed the upper threshold of the nine middle cases from 0.850 to 1.000. Recovered integer multipliers for fifteen cases.
+* 02:15–02:19. Selected 15 phase rows. Verified both sets of partial sum bounds and the 1247 counts, removing an unnecessary estimate at the first step. Recombined three sandwich matrices and checked the extra row independently in transfer coordinates.
+* 02:19–02:25. Checked nonzero cross terms, common phases, all 11 shifted rows on determinants, 30 boundary cases, 12393 ordinary entries and 344 certificate rejections. Checked all eight proof pages. The general problem is open.

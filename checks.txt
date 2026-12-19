@@ -2492,3 +2492,63 @@ sign patterns, divided powers, rejected prices 511 39 114
 complex tests, boundary checks 10 30
 rejections without the two light weights 2
 ordinary entries, determinant checks, cap differences, corruptions 12399 420 115 344
+
+32 fermions in every even dimension from 96 onward
+python3 -B verifyphase32.py
+prices, primitive blocks, pivots 15 1353 4576
+bound 1080 1000 216 998886394
+bound 1150 550 210 997818551
+bound 1200 440 206 998687783
+bound 1240 360 206 999501010
+bound 1260 300 206 999640570
+bound 1275 250 206 999652026
+bound 1290 200 206 999713846
+bound 1300 140 206 999505937
+- 4 48 49 807 212 374 108 0
+- 5 48 49 813 216 378 110 0
+- 6 48 49 819 220 382 112 0
+P 7 48 49 827 226 388 114 0
+Q 7 48 38 827 226 388 114 129
+R 7 48 38 826 225 387 114 129
+A 8 48 50 832 229 391 116 0
+B 8 48 42 833 230 392 116 117
+C 8 48 41 833 230 392 116 119
+D 8 48 40 833 230 392 116 123
+E 8 48 40 833 230 392 116 123
+F 8 48 39 833 230 392 116 126
+G 8 48 39 833 230 392 116 126
+H 8 48 39 833 230 392 116 126
+I 8 48 38 832 229 391 116 129
+records, multipliers, positive blocks, pivots, coordinates, counts 15 [12414, 3393, 5823, 1716, 1247]
+python3 -B replayphase32.py
+prices, Gram blocks, pivots 15 1353 4576
+bound 1080 1000 11 999852852
+bound 1150 550 10 999549916
+bound 1200 440 11 999442214
+bound 1240 360 15 999879479
+bound 1260 300 16 999877340
+bound 1275 250 16 999974397
+bound 1290 200 18 999913413
+bound 1300 140 15 999985145
+- 4 48 49 807 212 374 108 0
+- 5 48 49 813 216 378 110 0
+- 6 48 49 819 220 382 112 0
+P 7 48 49 827 226 388 114 0
+Q 7 48 38 827 226 388 114 129
+R 7 48 38 826 225 387 114 129
+A 8 48 50 832 229 391 116 0
+B 8 48 42 833 230 392 116 117
+C 8 48 41 833 230 392 116 119
+D 8 48 40 833 230 392 116 123
+E 8 48 40 833 230 392 116 123
+F 8 48 39 833 230 392 116 126
+G 8 48 39 833 230 392 116 126
+H 8 48 39 833 230 392 116 126
+I 8 48 38 832 229 391 116 129
+transfer records, multipliers, positive blocks, pivots, coordinates, counts 15 [12414, 3393, 5823, 1716, 1247]
+python3 -B checkphase32.py
+sign patterns, divided powers, rejected prices 1023 39 90
+complex tests, boundary checks 10 30
+ordinary entries, determinant checks, cap differences, corruptions 12393 420 120 344
+python3 -B checkphasewords32.py
+phase averages, even and odd cross terms, rejected cutoffs 16 6 6 2
