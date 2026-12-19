@@ -793,3 +793,12 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Cl
 * 05:47 and 05:51–05:54. Wrote the proof, checked all six pages against the data and outputs, verified 11 moves and the odd and even lowering bounds. Matched eight earlier papers and 20 imported scripts to the preceding revision.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. Selected redacted operations include numerical diagnostics. The claim uses the analytic argument and exact checks only.
+
+## 19 December UTC: 14/18 at 60 and 62 orbitals
+
+* 05:56–06:00. The six-orbital estimate alone did not suffice in the next dimensions. Compared the influence of the full-sum and partial-sum estimates. The earlier degree-eleven certificate gave insufficient or even negative lower bounds near half filling. Negative lower bounds in the pilot were unusable.
+* 06:00–06:03. Compared shorter Chebyshev approximations on the actual range of the subset sums, tested projection weights and chose a single degree-nine polynomial. Used the curvature test for the maximum overlap. Removed the purity dependence from the individual leading cap and retained three projection prices.
+* 06:03–06:06. Recovered 14 integer rows. Used the marked expansion with Bernstein bounds, and independently Newton recursion, orthants and Taylor enclosures about midpoints. Checked all coefficients against grouped projections and tested the comparison by raw traces and transfer weights, including altered data.
+* 06:06–06:10. Wrote and typeset the proof. Verified six pages against both outputs, checked all moves and outside sectors for both dimensions and matched nine earlier papers and 19 imported programs against the preceding revision.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. Selected redacted operations include numerical searches. Use the final parameters and exact checks for the claim.

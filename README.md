@@ -2,11 +2,27 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: the 14/18 split from 74 orbitals
+## 32 fermions: the 14/18 split at 60 and 62 orbitals
+
+[Proof](nine62.pdf) · [source](nine62.md) · [14 certificates](nine62.jsonl.gz) · [raw traces](verifynine62.py) · [transfer replay](replaynine62.py) · [controls](checknine62.py) · [marked expansion](nearphase62.py) · [Newton expansion](replaynearphase62.py)
+
+The sharp bound at this split, with all equality cases, now holds in even dimensions 34–62 and from 74 onward. The gaps in this series at 32 particles are 14/18 in 64–72 and 16/16 in 56–88 (even). The general conjecture remains open.
+
+The two new dimensions use a common degree-nine polynomial on the range of the subset sums. Different costs on the same projection levels give two uniform leading-mode bounds. Across both calculations only three nonzero prices on the outside projections are needed.
+
+Keep earlier programs in this directory and the data compressed. Use Python 3.10+ with assertions enabled; gmpy2 is optional for the replay. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifynine62.py
+python3 -B replaynine62.py
+python3 -B checknine62.py
+~~~
+
+## Earlier result: the 14/18 split from 74 orbitals
 
 [Six-orbital phase inequality and proof](six74.pdf) · [source](six74.md) · [11 certificates](six74.jsonl.gz) · [raw verification](verifysix74.py) · [transfer replay](replaysix74.py) · [comparison controls](checksix74.py) · [phase controls](checkouter74.py)
 
-This adds the 14/18 split at 74 orbitals including equality for unrestricted complex competitors. The covered even dimensions at this split are now 34–58 and from 74 onward. The remaining cases in this series at 32 particles are 14/18 at 60–72 and 16/16 at 56–88 (even). The general conjecture is open.
+This adds the 14/18 split at 74 orbitals including equality for unrestricted complex competitors. The covered even dimensions at this split are now 34–58 and from 74 onward. At that step the remaining cases at 32 particles were 14/18 at 60–72 and 16/16 at 56–88 (even). The general conjecture is open.
 
 The new inequality uses the sum and difference of two complementary forms in six orbitals. Bounding the first two canonical coefficients of each gives a joint estimate without assuming a common canonical frame. It replaces the nested matrices in the preceding argument at this dimension.
 
