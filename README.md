@@ -2,13 +2,30 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: the 14/18 split from 80 orbitals
+## 32 fermions: every even cut from 90 orbitals
+
+[Proof](joint90.pdf) · [source](joint90.md) · [27 certificates](joint90.jsonl.gz) · [raw traces](verifyjoint90.py) · [transfer replay](replayjoint90.py) · [controls](checkjoint90.py) · [exterior examples](checkjointforms32.py)
+
+The new case is the 16/16 split in 90 orbitals for unrestricted complex states, including equality. With the earlier results, all even cuts at 32 particles are covered in even dimensions 34–54 and from 90 onward. Smaller cuts through 12 are covered in every allowed even dimension; 14/18 is also covered from 80 onward. The gaps here are 14/18 at 56–78 and 16/16 at 56–88 (even dimensions). The general conjecture remains open.
+
+The [diagonal prices](jactivity.json) and [joint prices](jointprices.json) control partial sums of the same pair mode. Compare [knot interpolation](jointprofile32.py) with [two-dimensional subdivision](replayjointprofile32.py), and the [covariance and shift checks](jointexcess32.py) with their [independent replay](replayjointexcess32.py).
+
+Keep the earlier programs in this directory and the certificates compressed. Use Python 3.10+ with assertions enabled. The transfer comparison optionally uses gmpy2.
+
+~~~sh
+python3 -B verifyjoint90.py
+python3 -B replayjoint90.py
+python3 -B checkjoint90.py
+python3 -B checkjointforms32.py
+~~~
+
+## Earlier result: the 14/18 split from 80 orbitals
 
 [Proof](covar32.pdf) · [source](covar32.md) · [seven certificates](covar32.jsonl.gz) · [raw traces](verifycovar32.py) · [transfer replay](replaycovar32.py) · [controls](checkcovar32.py) · [complex covariance examples](checkcovarforms32.py)
 
 The new case is **80 orbitals**, including all equality cases for unrestricted complex states. The first removal step retains a variance, which also controls the covariance with a one-body observable. The two exact checks use [intervals in its square root](covarbound32.py) and [intervals in the variance](replaycovarbound32.py). The certificates use the previous unequal-cut rows, with the spectral cutoff now recorded in hundredths.
 
-The remaining gaps here at 32 particles are 14/18 at 56–78 and 16/16 at 56–90 (even dimensions). This is a partial result on the general question. Keep all earlier files alongside the new ones. Python 3.10+, assertions enabled; gmpy2 optional for the transfer replay, NumPy for the last diagnostic only.
+At that step the gaps at 32 particles were 14/18 at 56–78 and 16/16 at 56–90 (even dimensions). This is a partial result on the general question. Keep all earlier files alongside the new ones. Python 3.10+, assertions enabled; gmpy2 optional for the transfer replay, NumPy for the last diagnostic only.
 
 ~~~sh
 python3 -B verifycovar32.py

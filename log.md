@@ -762,3 +762,14 @@ The proofs and references are in extension.md and proof.md. The recorded numeric
 * 04:28–04:32. Rechecked the original conjecture and normalization, wrote the proof, checked all seven pages and compared the table with the records. Matched the six cited earlier proofs and fifteen imported programs to the preceding version. Checked eleven comparison destinations including one exchange. The general problem remains open.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX and Poppler. The trace contains selected, timestamped research operations and scientific output, including exploratory parameters that are not claims.
+
+## 19 December UTC: all even cuts from 90 orbitals
+
+* 04:35–04:39. Applied the variance estimate to the middle split and found a shortfall in the intermediate purity intervals. Tested an additional outside four-form price, the complementary two-form and a common occupation estimate. Fixed the index for an occupation support after taking suffix minima.
+* 04:39–04:43. Compared two nested prefixes. Kept the sum through position 40 and the coefficient at position 41 for the ordering constraint. Derived a fourth-moment estimate for the one-body shift. Corrected the polynomial degree in the derivative test and verified the direct derivative enclosure.
+* 04:44–04:48. Tried other sine parameters. Used the one-component estimate in the maximizing frame instead. Checked a smaller overlap threshold with the level prices; the final cubic test covers the full interval up to one. Scanned the ordered prefix inequalities and recovered 27 integer records.
+* 04:49–04:53. Reconstructed the two projection prices, including the lower-gain alternatives. Tested all primitive degrees in the nested matrices. Checked the subdivision, excess recurrences, positive recorded shift charges and raw identities.
+* 04:53–04:58. Recomputed with explicit lowered columns, reverse pivots, a rectangular subdivision and transfer coordinates. Stored exact initial overlap fractions in the records. Tested paired states, disjoint determinants, polarization, endpoint perturbations, grouped projections, modified prices and certificates. Both full verifications agree.
+* 04:59–05:04. Wrote the proof, checked the hypothesis of each earlier result and each of the twelve destinations. Checked all nine printed pages, the 27-row table, counts, nine cited earlier proofs and 26 imported scripts against the pinned predecessor.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. The selected redacted operations include exploratory parameter values; use the final table and exact proof programs for the claim.
