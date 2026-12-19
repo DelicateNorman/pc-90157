@@ -1,12 +1,27 @@
-# Yang pairing: all even cuts through 30 fermions and results at higher orders
+# Yang pairing: all even cuts through 32 fermions and results at higher orders
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: all even splits from 66 orbitals
+## Yang pairing through 32 fermions
+
+[Proof](full32.pdf) · [source](full32.md) · [20 terminal records](full32.jsonl.gz) · [five sector trees](sectorsfull32.jsonl.gz) · [direct verification](verifyfull32.py) · [independent replay](replayfull32.py)
+
+The new results are the last five 16/16 cases in even dimensions 56 through 64, with unrestricted complex competitors and equality only for normalized pairing powers up to phase and orbital unitaries. Together with [smaller dimensions](thirtytwo.pdf), [larger dimensions](range66.pdf), [unequal cuts](joint68.pdf) and [up to 30 particles](complete30.pdf), this gives the exact even conjecture for 2n particles, 2r retained, 2m orbitals, 1 ≤ r < n < m and n ≤ 16. The general conjecture is open.
+
+A third mode of the two-body reduction limits the contribution of the remaining spectrum. The direct check uses boxes; the independent calculation uses a quadratic in the weighted sum of eigenvalues. See [parameters](full32params.py), [paired tests](sinefull32.py), [Newton and matrix replay](replaysinefull32.py), [controls](checkfull32.py), [spectral and orbital examples](checkmodesfull32.py), [outputs](checks.txt) and [work log](log.md). Keep the earlier modules in place and leave both archives compressed. Run Python 3.10+ with assertions enabled; gmpy2 is optional. The final command uses NumPy.
+
+~~~sh
+python3 -B verifyfull32.py
+python3 -B replayfull32.py
+python3 -B checkfull32.py
+python3 -B checkmodesfull32.py
+~~~
+
+## Earlier result: all even splits of 32 fermions from 66 orbitals
 
 [Proof](range66.pdf) · [source](range66.md) · [57 terminal records](range66.jsonl.gz) · [ten sector trees](sectorsrange66.jsonl.gz) · [direct verification](verifyrange66.py) · [independent replay](replayrange66.py)
 
-The new cases are the seven middle splits in even dimensions 66 through 78, at trace 601080390. Equality holds precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. The remaining 32-particle cases here are 16/16 in dimensions 56, 58, 60, 62 and 64. The general conjecture remains open.
+The new cases are the seven middle splits in even dimensions 66 through 78, at trace 601080390. Equality holds precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. At that stage the remaining 32-particle cases were 16/16 in 56, 58, 60, 62 and 64 orbitals. The general conjecture remains open.
 
 **Correction for lower square-trace rows.** See [page 8](range66.pdf#page=8) and the [exact adjustment check](checktrace66.py). For the lower cutoff only, the records in dual64, joint68, harmonic70, tilted88, active86, middle84, middle82 and middle80 use Tr(D²) − 496p in place of Tr((D − pI)²), where p = 240/[m(m−1)]. This adds the positive constant 16p(m−16)/(m−1) to the centered quantity. The row is therefore still nonnegative on the stated branch. The spectral upper bounds and branch selection use the centered quantity throughout. The proof gives the exact conversion between the two multiplier conventions.
 
