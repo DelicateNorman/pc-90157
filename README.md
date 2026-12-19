@@ -2,11 +2,29 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: all even splits from 86 orbitals
+## 32 fermions: all even splits from 84 orbitals
+
+[Proof](middle84.pdf) · [source](middle84.md) · [56 terminal records](middle84.jsonl.gz) · [five sector trees](sectors84.jsonl.gz) · [direct verification](verifymiddle84.py) · [independent replay](replaymiddle84.py)
+
+The additional case is the 16/16 split in 84 orbitals. At trace 601080390 the sharp eigenvalue bound is 399436488/201761, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. In this series the remaining cases for 32 particles are 16/16 in even dimensions 56–82. The general conjecture is open.
+
+The argument tests a tangent at a frame maximizing the paired coefficient of the last input, bounds the square of a projected outside two-form and shares the occupation budget across two groups of orbitals. Compare [the tangent calculation](sine84.py) and [its replay](replaysine84.py), [grouped sector estimates](sectors84.py) and [positive-vector verification](replaysectors84.py), [pooled profiles](prefix84.py) and [closed-cell profiles](replayprefix84.py). The independent controls cover [terminal comparisons](checkmiddle84.py), [sector records](checksectors84.py) and [direct determinant calculations](checkprimitive84.py).
+
+Keep previous programs for imports and leave the data compressed. Use Python 3.10+ with assertions enabled. gmpy2 is optional but recommended for speed. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifymiddle84.py
+python3 -B replaymiddle84.py
+python3 -B checkmiddle84.py
+python3 -B checksectors84.py
+python3 -B checkprimitive84.py
+~~~
+
+## Earlier result: all even splits of 32 fermions from 86 orbitals
 
 [Proof](active86.pdf) · [source](active86.md) · [46 terminal records](active86.jsonl.gz) · [5 sector trees](sectors86.jsonl.gz) · [direct verification](verifyactive86.py) · [independent replay](replayactive86.py)
 
-The new case is the 16/16 split in 86 orbitals. The sharp value is 2588940200/1239389 at trace 601080390, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. At 32 particles this leaves the middle split in even dimensions 56–84 in this series. The general problem is open.
+The new case is the 16/16 split in 86 orbitals. The sharp value is 2588940200/1239389 at trace 601080390, with equality precisely for normalized sixteenth pairing powers up to phase and orbital unitaries. At that point the remaining cases were 16/16 in even dimensions 56–84. The general problem is open.
 
 The argument tests the norming equations on active paired subspaces and retains an orbital matrix in the simultaneous particle and hole comparison. The proof scripts use [marked moments](sine86.py) and [Newton expansion](replaysine86.py), [sector inequalities](sectors86.py) and [direct raising](replaysectors86.py), [pooled slopes](prefix86.py) and [closed-cell secants](replayprefix86.py). There are separate [terminal](checkactive86.py), [sector](checksectors86.py) and [orbital](checkorbit86.py) controls.
 
