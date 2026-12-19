@@ -2,11 +2,31 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: every even cut from 90 orbitals
+## Sharp bound for a single pair mode; 14/18 in four more dimensions
+
+[Proof](sharp14.pdf) · [source](sharp14.md) · [30 certificates](sharp14.jsonl.gz) · [raw traces](verifysharp14.py) · [transfer replay](replaysharp14.py) · [controls](checksharp14.py) · [exact mode tests](checkpairmode.py) · [mixed examples](checkmixedmode.py)
+
+For a normalized two-body eigenmode at eigenvalue y > 1, the largest squared canonical coefficient times (y − 1) is at most (q − 1)/(4q), with q = m − ceil(P/2) + 1 for P particles in 2m orbitals, 4 ≤ P ≤ 2m − 2. This holds for pure and mixed states. For each fixed q both parities have equality examples. The proof of this bound is analytic.
+
+At 32 particles this adds the sharp 14/18 split in **56, 58, 76 and 78 orbitals**, including all equality cases, with unrestricted complex competitors. The covered even dimensions for 14/18 are now 34–58 and 76 onward. The unresolved cases at 32 particles here are 14/18 in 60–74 and 16/16 in 56–88 (even dimensions). The general conjecture remains open.
+
+The [single](shortprices.json) and [nested](shortnest.json) prices enter the [partial-sum bounds](profile14.py) and their [independent replay](replayprofile14.py). Compare the [explicit nested matrices](shortnest.py) with the direct lowering in the replay; see also the [overlap](sign14.py) and [spectral](excess14.py) checks and the [second overlap](replaysign14.py) and [spectral](replayexcess14.py) computations.
+
+Keep the earlier programs here for imports and leave the data compressed. Python 3.10+ with assertions enabled; gmpy2 is optional. Only the last diagnostic needs NumPy. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifysharp14.py
+python3 -B replaysharp14.py
+python3 -B checksharp14.py
+python3 -B checkpairmode.py
+python3 -B checkmixedmode.py
+~~~
+
+## Earlier result: every even cut from 90 orbitals at 32 particles
 
 [Proof](joint90.pdf) · [source](joint90.md) · [27 certificates](joint90.jsonl.gz) · [raw traces](verifyjoint90.py) · [transfer replay](replayjoint90.py) · [controls](checkjoint90.py) · [exterior examples](checkjointforms32.py)
 
-The new case is the 16/16 split in 90 orbitals for unrestricted complex states, including equality. With the earlier results, all even cuts at 32 particles are covered in even dimensions 34–54 and from 90 onward. Smaller cuts through 12 are covered in every allowed even dimension; 14/18 is also covered from 80 onward. The gaps here are 14/18 at 56–78 and 16/16 at 56–88 (even dimensions). The general conjecture remains open.
+The new case is the 16/16 split in 90 orbitals for unrestricted complex states, including equality. With the earlier results, all even cuts at 32 particles are covered in even dimensions 34–54 and from 90 onward. Smaller cuts through 12 are covered in every allowed even dimension; 14/18 is also covered from 80 onward. At that step the gaps were 14/18 at 56–78 and 16/16 at 56–88 (even dimensions). The general conjecture remains open.
 
 The [diagonal prices](jactivity.json) and [joint prices](jointprices.json) control partial sums of the same pair mode. Compare [knot interpolation](jointprofile32.py) with [two-dimensional subdivision](replayjointprofile32.py), and the [covariance and shift checks](jointexcess32.py) with their [independent replay](replayjointexcess32.py).
 

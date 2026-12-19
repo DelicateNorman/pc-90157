@@ -773,3 +773,14 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Cl
 * 04:59–05:04. Wrote the proof, checked the hypothesis of each earlier result and each of the twelve destinations. Checked all nine printed pages, the 27-row table, counts, nine cited earlier proofs and 26 imported scripts against the pinned predecessor.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. The selected redacted operations include exploratory parameter values; use the final table and exact proof programs for the claim.
+
+## 19 December UTC: a sharp pair-mode inequality and four unequal cuts
+
+* 05:08–05:12. Tested unequal and repeated cuts using the sine estimate in the maximizing frame. Recomputed the projection coefficients and partial sums, varied the cutoff with the purity and recovered six records at 39 pairs.
+* 05:12–05:16. Compared other fillings and the curvature-only test on the smaller side. Kept the restoring count in the one-mode bound and used a square identity. The small dimensions do not use an extrapolated sine threshold. Numerical margins alone did not certify the intervening cases.
+* 05:16–05:20. Tested nested subsets using different common prefix lengths at the two ends of the gap. Some attempted integer recoveries failed. Used the prefix three positions before the end at 28 and 29 pairs, four before the end at 38 and 39. Checked the literature and normalization; assembled 30 records.
+* 05:20–05:24. Implemented the exact matrix, partial sum, covariance and shift tests. Used centered Cauchy near the upper endpoint or the fourth-power test where needed. Checked the overlap signs and raw comparison.
+* 05:24–05:28. Recomputed with direct lowering and reverse elimination, secants on rectangles, variance subdivision and transfer coordinates. Used 64 occupation intervals for the derivative enclosure. Checked negative controls, boundaries, exact saturation examples, mixed states and the two polynomial expansions.
+* 05:28–05:36. Wrote the proof and checked all ten pages against the compressed data and totals. Matched the ten earlier proofs and 17 imported modules to the preceding revision. Checked 11 directed moves per dimension. Counted 158 nonempty truncated strings at each of 28 and 29 pairs in the nested tests.
+
+OpenAI Codex (gpt-6.3-astra xhigh); Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1, Clarabel 0.11.1, python-flint 0.9.0, gmpy2 2.3.2, Pandoc, pdfLaTeX, Pillow and Poppler. The selected redacted research operations include pilot outputs, including unsuccessful trials. The final claims use the proof and exact computations only.
