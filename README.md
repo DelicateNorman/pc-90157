@@ -2,7 +2,25 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions: 10/22 from 66 orbitals and 12/20 from 84
+## 32 fermions: all dimensions at 10/22 and 12/20; 14/18 from 82 orbitals
+
+[Proof](unequal32.pdf) · [source](unequal32.md) · [52 certificates](unequal32.jsonl.gz) · [raw traces](verifyunequal32.py) · [transfer replay](replayunequal32.py) · [controls](checkunequal32.py)
+
+For arbitrary complex states of 32 fermions, the sharp Yang maximum and all equality cases now hold in **every permitted even dimension** if the smaller cut has 2, 4, 6, 8, 10 or 12 particles. They also hold at 14/18 in even dimensions 34–54 and from 82 onward, and at 16/16 in even dimensions 34–54 and from 92 onward. The remaining gaps here are 14/18 at 56–80 and 16/16 at 56–90 (even dimensions). This is a partial result on the general conjecture.
+
+The two short slots have [different prices](shortsign32.py), also verified by [closed intervals](replayshortsign32.py). The 20 additional profile estimates use [line intersections](shortbound32.py) and [two-component mixtures](replayshortbound32.py). For 14/18 we compare [marked moments](shortpower32.py) and [Newton expansion](replayshortpower32.py) with [direct projections](checkshortpower32.py) on five slices. The [order check](checkshortorder32.py) verifies that the retained comparisons only use earlier bounds or exchange the two short positions.
+
+Use Python 3.10+ with assertions enabled, keeping all earlier scripts and the data compressed. The transfer calculation can optionally use gmpy2.
+
+~~~sh
+python3 -B verifyunequal32.py
+python3 -B replayunequal32.py
+python3 -B checkunequal32.py
+python3 -B checkshortpower32.py
+python3 -B checkshortorder32.py
+~~~
+
+## Earlier unequal-cut thresholds of 66 and 84 orbitals
 
 [Proof](asym32.pdf) · [source](asym32.md) · [data](asym32.jsonl.gz) · [integer verification](verifyasym32.py) · [independent replay](replayasym32.py) · [controls](checkasym32.py)
 
