@@ -2214,3 +2214,78 @@ endpoints, perturbations, complex Grams, gap violations, unrestricted counts 279
 degree, cases, three support sizes 4 6 (36, 9, 1)
 degree, cases, three support sizes 6 6 (84, 36, 9)
 degree, cases, three support sizes 8 6 (126, 84, 36)
+
+32 fermions in every even dimension from 112 onward
+python3 -B verifyorbital32.py
+spectral checks (186, [(700, 70, 129449713), (840, 70, 202887036), (970, 70, 267054285), (1110, 70, 333021265), (1300, 70, 396340735), (1600, 70, 476148481), (1250, 83, 218971245), (1700, 83, 303818293), (2200, 83, 380321029)])
+4 plain scalar tests 50
+4 plain [31, 7471, 3162, 2852]
+5 plain scalar tests 50
+5 plain [31, 7905, 3534, 3007]
+6 plain scalar tests 50
+6 plain [31, 8153, 3720, 3100]
+7 plain scalar tests 82
+7 plain [31, 8401, 3906, 3162]
+8 A scalar tests 82
+8 A [31, 8711, 4092, 3224]
+8 B scalar tests 82
+8 B [31, 8711, 4092, 3224]
+8 C scalar tests 82
+8 C [31, 8711, 4092, 3224]
+8 D scalar tests 82
+8 D [13, 3653, 1716, 1352]
+8 E scalar tests 82
+8 E [13, 3653, 1716, 1352]
+8 F scalar tests 82
+8 F [13, 3653, 1716, 1352]
+8 G scalar tests 82
+8 G [13, 3614, 1703, 1352]
+8 H scalar tests 82
+8 H [18, 5058, 2376, 1872]
+8 I scalar tests 82
+8 I [18, 5058, 2376, 1872]
+8 J scalar tests 82
+8 J [18, 5058, 2376, 1872]
+8 K scalar tests 82
+8 K [18, 5004, 2358, 1872]
+records, multipliers, positive blocks, zero coordinates [341, 92814, 42935, 34689]
+python3 -B replayorbital32.py
+independent spectral checks (186, [(700, 70, 129449713), (840, 70, 202887036), (970, 70, 267054285), (1110, 70, 333021265), (1300, 70, 396340735), (1600, 70, 476148481), (1250, 83, 218971245), (1700, 83, 303818293), (2200, 83, 380321029)])
+4 plain 3162 2852
+5 plain 3534 3007
+6 plain 3720 3100
+7 plain 3906 3162
+8 A 4092 3224
+8 B 4092 3224
+8 C 4092 3224
+8 D 1716 1352
+8 E 1716 1352
+8 F 1716 1352
+8 G 1703 1352
+8 H 2376 1872
+8 I 2376 1872
+8 J 2376 1872
+8 K 2358 1872
+records, positive matrices, transfer checks 341 42935 34689
+python3 -B checkorbital32.py
+range and bound rejections 6
+4 plain trial 2410 cap [124, 3038] rejections 41
+5 plain trial 2550 cap [124, 3038] rejections 41
+6 plain trial 2630 cap [124, 3038] rejections 41
+7 plain trial 2710 cap [310, 3038] rejections 41
+8 A trial 2810 cap [310, 3038] rejections 51
+8 B trial 2810 cap [310, 3038] rejections 51
+8 C trial 2810 cap [310, 3038] rejections 51
+8 D trial 2810 cap [130, 1274] rejections 51
+8 E trial 2810 cap [130, 1274] rejections 51
+8 F trial 2810 cap [130, 1274] rejections 51
+8 G trial 2780 cap [130, 1274] rejections 44
+8 H trial 2810 cap [180, 1764] rejections 51
+8 I trial 2810 cap [180, 1764] rejections 51
+8 J trial 2810 cap [180, 1764] rejections 51
+8 K trial 2780 cap [180, 1764] rejections 44
+paired entries, total rejections 41150 717
+python3 -B checkorbitalforms32.py
+endpoints, perturbations, complex Grams, gap violations 217 434 186 186
+degree, cases, three support sizes, negative tests 4 5 [(495, 66, 1), (495, 66, 1), (495, 66, 1), (495, 66, 1), (495, 66, 1)] 20
+degree, cases, three support sizes, negative tests 6 5 [(924, 494, 66), (924, 495, 66), (924, 495, 66), (924, 495, 66), (924, 495, 66)] 20

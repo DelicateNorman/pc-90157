@@ -2,11 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## 32 fermions from 200 orbitals onward
+## 32 fermions from 112 orbitals onward
+
+[Proof](orbital32.pdf) · [source](orbital32.md) · [data](orbital32.json.gz) · [integer verification](verifyorbital32.py) · [independent replay](replayorbital32.py) · [controls](checkorbital32.py) · [complex recurrence and boundary tests](checkorbitalforms32.py)
+
+At **32 fermions** the sharp Yang bound and its equality classification now hold for every even cut in **all even dimensions from 112 onward**, and also 34 through 54. The new proof covers $70\le m\le100$, adding even dimensions 140 through 198. It joins [the finite range](thirtytwo.pdf) to [the previous threshold](reserve32.pdf). Only $28\le m\le55$ remains for the all-cut statement at 32 particles. The full conjecture is open.
+
+Orbital removals give a projected recursion for arbitrary complex forms. The overlap bound for a nonpaired maximizer restricts the sum of canonical weights. This provides a second lower bound on occupation at each step, reducing the error. Two exact calculations of [the spectral bounds](orbitalbound32.py) use [different tests for the occupations](replayorbitalbound32.py). The two matrix replays verify 341 certificates with 42,935 positive definite blocks and 34,689 zero coordinates.
+
+Run in this directory with assertions enabled, Python 3.10+, python-flint and preferably gmpy2. Keep the earlier files for imports and the data compressed.
+
+~~~sh
+python3 -B verifyorbital32.py
+python3 -B replayorbital32.py
+python3 -B checkorbital32.py
+python3 -B checkorbitalforms32.py
+~~~
+
+## Earlier threshold of 200 orbitals
 
 [Proof](reserve32.pdf) · [source](reserve32.md) · [data](reserve32.json.gz) · [integer verification](verifyreserve32.py) · [independent replay](replayreserve32.py) · [controls](checkreserve32.py) · [complex recurrence and boundary tests](checkreserveforms32.py)
 
-For 32 fermions the sharp bound holds at every even cut in **every even dimension from 200 on**, for arbitrary complex unit states. The only maximizers are normalized pairing powers up to orbital unitaries and phase. This adds 30 even dimensions. The proof covers $100\le m\le130$, meeting [the previous interval](chord32.pdf) at the right endpoint. Together the results at 32 particles cover $17\le m\le27$, $56\le m\le69$ and $m\ge100$. The gaps are $28\le m\le55$ and $70\le m\le99$.
+For 32 fermions the sharp bound holds at every even cut in **every even dimension from 200 on**, for arbitrary complex unit states. The only maximizers are normalized pairing powers up to orbital unitaries and phase. This adds 30 even dimensions. The proof covers $100\le m\le130$, meeting [the previous interval](chord32.pdf) at the right endpoint. The new proof above extends this range.
 
 We project off the output of the top pair mode after each removal. Combining the resulting recursion with a two-mode estimate on the part with single occupations yields the spectral gaps needed in the 16/16 cut. The [first check](reservebound32.py) tests 23,808 determinant bounds, the [independent calculation](replayreservebound32.py) uses 1,714,176 parameter boxes. Both verify 403 certificates with 51,119 positive definite blocks and 41,137 zero coordinates.
 
