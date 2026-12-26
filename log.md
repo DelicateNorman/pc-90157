@@ -1051,3 +1051,12 @@ Selected operations and outputs continue at step 15300. The exact theorem is for
 * Verified 14 records in both coordinate systems and 147 prefix leaves with 21744 positive pivots. The scalar estimates passed interval and Bernstein tests. Independent interpolation at 80 decimal digits gave a minimum margin above .002. Checked 24 paired spectra and 103 transfer quantities and rejected 476 alterations. Ran the six commands at the repository root.
 
 Selected operations and outputs continue at step 15317. The proof covers every even cut of 34 particles and the eight displayed complementary formulations. Other cases in this dimension remain outside the new claim.
+
+## Every even reduction in 62 orbitals
+
+* 26 December 2026 UTC. Combined the 34-particle result with the through-32 and small-cut theorems. The last ten sorted triples cover 25 unordered splits. Five triples have equal positions. Used polarization on those and checked that keeping the other slot fixed preserves the nonpaired hypothesis.
+* Added four-outside-pair norming trees and obtained a direct comparison at 10/26. For the nine remaining rows kept an affine upper estimate in both centered moments of the mean. Optimized the three error maps together. The last row required a stronger estimate, using the bound 7 on the one-body contraction and a new scalar inequality.
+* Recovered integer prices before the final comparisons. Fixed name collisions and a slope scaling error in the new verification code. The 55 records then passed in both coordinate systems with no change to their prices. Checked 487 prefix leaves with 74560 pivots, and the scalar estimates by rational intervals and by polynomial subdivision. An independent 80-digit interpolation gave a spectral margin above .002 throughout.
+* Checked 45 paired spectra, 319 move quantities and 4500 rational variance identities. Rejected 1870 alterations. Ran all six commands at the repository root and checked the proof tables against both outputs.
+
+Selected timestamped operations continue at step 15342. The result proves the proposed optimum for every even reduction in this dimension. The equality statement in the new paper concerns the ten listed rows. The general conjecture remains open.

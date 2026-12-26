@@ -2,6 +2,23 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even reduction in 62 orbitals
+
+[Nine-page proof](all62.pdf) · [source](all62.md) · [tables](data62.py) · [certificate](all62.json.gz) · [trace check](verifyall62.py) · [transfer replay](replayall62.py)
+
+The ten new rows cover 25 unordered splits including 18/18, 20/20 and 22/22. The proof keeps an affine estimate in two spectral moments and uses a smaller contraction bound for the last row. Together with earlier results this gives the sharp value for all 80 unordered triples of positive half-degrees summing to 31.
+
+Use Python 3.10+ with assertions enabled. Keep the certificate compressed and earlier modules in place. The first two commands include the scalar checks. The next two run those separately. The last two check scope, spectra, error detection and the common identity in small examples. The last command needs NumPy. gmpy2 is optional for speed.
+
+~~~sh
+python3 -B verifyall62.py
+python3 -B replayall62.py
+python3 -B verifycost62.py
+python3 -B replaycost62.py
+python3 -B checkall62.py
+python3 -B checkcommon60.py
+~~~
+
 ## Every even cut of 34 fermions in 62 orbitals
 
 [Seven-page proof](full62.pdf) · [source](full62.md) · [certificate](full62.json.gz) · [trace check](verifyfull62.py) · [transfer replay](replayfull62.py)
