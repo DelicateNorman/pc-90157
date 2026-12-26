@@ -2,6 +2,29 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts through 36 fermions in 70 orbitals
+
+[Proof](cut70.pdf) · [Source](cut70.md) · [Tables](cutparams70.py) · [Certificates](cut70.json.gz) · [Verification output](checks70.txt) · [Log](log70.md) · [Selected actions](trace/cut70.jsonl)
+
+The 17 triples include a new verification of the 32-particle prerequisites. They cover all even splits at 34 and 36 particles, four splits up to transposition at 38 particles and the corresponding permutations. For 18/18 the maximum at binomial trace is 40619150/18879. The general finite conjecture is open in this work.
+
+Run from the repository root with Python 3.10 or later and assertions enabled. The first two scripts independently verify the 96 terminal records and 14 fourth-order bounds. The third checks pairing, move coefficients and rejection of altered inputs. For acceleration the replay can use gmpy2. No optimizer or numerical search is needed.
+
+~~~sh
+python3 -B verifycut70.py
+python3 -B replaycut70.py
+python3 -B checkcut70.py
+~~~
+
+Additional checks use Python 3 and, for the final command, NumPy.
+
+~~~sh
+python3 -B stationary70.py
+python3 -B sparse70.py
+python3 -B auditcut70.py
+python3 -B testholes70.py
+~~~
+
 ## All even cuts in 68 orbitals
 
 [Twelve-page proof](all68.pdf) · [Source](all68.md) · [Tables](tables68.py) · [Integer certificates](all68.json.gz) · [Raw traces](verifyall68.py) · [Transfer coordinates](replayall68.py)
