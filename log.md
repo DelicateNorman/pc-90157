@@ -1105,3 +1105,13 @@ Selected operations start at step 15517. This leaves (9,10,14) and (10,10,13) wi
 * The earlier four outputs from the weighted estimate were reproduced byte for byte. Independent 85-digit sweeps at 12001 arguments per row gave projected moment gaps above .76 and 1.93. The first is smaller than an initial exploratory margin of one. The exact comparisons require a positive gap. Checked 15562 nonlinear examples across three ranges and all nine paired spectra.
 
 Selected operations start at step 15536. The new result covers every even reduction in dimension 66. The arbitrary-dimension question remains open in this work.
+
+## 26 December 2026 UTC. Every even cut in 68 orbitals
+
+We enumerated the remaining cases both by partitions and by ordered cuts. Seven sector bounds per row, with refined trees in columns 1 through 4, give strict mean spectral bounds. We used the unshifted self traces also at degree 34. The largest odd input for the purity bound has degree 35. The fourth-projection cap can equal 9 exactly at degrees 30 and 32, so the scalar checks include the closed endpoint.
+
+Repeated common estimates failed in the middle of the range. We tested different penalties, weights, self products and longer moves. Lowering the simultaneous cap in row 18 from .390 to .378 helped but did not suffice. Reoptimizing the common row in the highest spectral branch and then freezing the same parameters across all six intervals succeeded. Row 23 uses the new exact row 22 to bound the last self product. All decisions by floating-point search were checked by cancellation and sign tests over the rationals.
+
+The first replay had a local name collision. A separate scalar check reused two parameter names inside the degree loop. Renaming those variables and treating the endpoint 9 explicitly made it possible to check all branches. The complete programs in the public repository reproduced both integrated outputs byte for byte. The independent paired and determinant controls also reject 5,084 alterations. The high-precision check covers 21 moment estimates and tests the original nonlinear inequality at 117,419 feasible sampled points before affine relaxation. The proof uses rational interval arithmetic and polynomial bounds rather than these samples.
+
+The work used OpenAI Codex (gpt-6.3-astra high, earlier infrastructure also xhigh), Python, NumPy, SciPy, Clarabel, gmpy2, python-flint, Pandoc, pdfLaTeX, Poppler, ImageMagick, Git and GitHub tools. The trace contains selected timestamped operations and results.

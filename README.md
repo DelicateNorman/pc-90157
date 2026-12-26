@@ -2,6 +2,23 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts in 68 orbitals
+
+[Twelve-page proof](all68.pdf) · [Source](all68.md) · [Tables](tables68.py) · [Integer certificates](all68.json.gz) · [Raw traces](verifyall68.py) · [Transfer coordinates](replayall68.py)
+
+This gives the exact Yang pairing value for 528 ordered choices in 68 orbitals. Of the 96 sorted triples, the last 24 account for 126 ordered choices. For example, the 16/18 cut of 34 particles has maximum 7811375/5394 at binomial trace. The induction uses only earlier sharp bounds and permutations. This is a partial result for the general conjecture.
+
+Run from the repository root with Python 3.10 or later and assertions enabled. The first two programs independently verify the overlap trees, 2,038 prefix leaves, 23 fourth-order floors and 152 terminal records with 63,299 positive pivots. They call the [interval](verifyfloor68.py) and [Bernstein](replayfloor68.py) routines respectively. The [controls](checkall68.py) also test paired spectra and 5,084 corrupted inputs. To split the controls, pass disjoint lists of row indices covering 0 through 23. The [last program](audit68.py) below is an additional high-precision and numerical check. Its sampling is supplementary.
+
+~~~sh
+python3 -B verifyall68.py
+python3 -B replayall68.py
+python3 -B checkall68.py
+python3 -B audit68.py
+~~~
+
+The three optional NumPy checks described in the paper exercise the underlying identities. See [output](checks.txt), [work log](log.md) and [selected timestamped actions](trace/actions.jsonl). Older sections below refer to the corresponding stages of this work.
+
 ## All even cuts in 66 orbitals
 
 [Eight-page proof](end66.pdf) · [source](end66.md) · [parameters](dataend66.py) · [certificate](end66.json.gz) · [trace check](verifyend66.py) · [transfer check](replayend66.py)
