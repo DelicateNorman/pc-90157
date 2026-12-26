@@ -989,3 +989,12 @@ Selected research operations continue at step 15126.
 * 05:41–05:49. Compared a rectangle subdivision with an independent Bernstein calculation. Checked small exterior identities including zero reductions beyond the input degree. Enumerated the 65 sorted positive half-degree triples, tested 42 transfer quantities, 36 polarizations and 202 rejected changes. Reproduced the commands from the package root and inspected the proof, including the roles of the preceding (8,9,11) and (8,10,10) cases.
 
 Selected operation summaries continue at step 15138. Numerical search is unnecessary for verification. No general all-dimension claim is made.
+
+## Every even cut of 34 particles in 58 orbitals
+
+* 26 December 2026, 05:51–05:56 UTC. Tested the four new triples in increasing order of the smallest half-degree. Verified all four overlap trees. The first three comparisons were feasible with prefix rows for transfers of one and two pairs.
+* 05:57–06:05. For (8,9,12) the earlier lifting argument lost a diagonal third projection. Re-derived the signed mixed terms. Tested the effect of the double contraction cost and bounded the required rectangular trace using an odd-degree purity estimate. Chose separate parameters for the 16- and 18-form positions.
+* 06:06–06:11. Verified all 57 leaves of the four additional prefix trees and all eight terminal records in two coordinates. Checked the two-variable estimates by rational subdivision and independently using Bernstein coefficients. The first three cases also worked with standalone comparisons. At d=6 an input of degree 24 requires the upper raising limit even in the raw enumeration.
+* 06:12–06:19. Corrected a test count for the fourth move list. Verified 21 paired spectra and 117 move quantities. Checked odd self-transfer weights and mixed removal signs on determinants. The final package checks reject 264 alterations. Reproduced the commands from the repository root and reviewed the nine pages.
+
+The selected research summaries continue at step 15159. Search uses numerical optimization. Proof verification uses exact arithmetic. The general finite conjecture remains open here.

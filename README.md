@@ -2,6 +2,23 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut of 34 fermions in 58 orbitals
+
+[Nine-page proof](full58.pdf) · [source](full58.md) · [certificate](full58.json.gz) · [direct check](verifyfull58.py) · [transfer replay](replayfull58.py)
+
+This adds the 10/24, 12/22, 14/20 and 16/18 splits and their complementary formulations. At 16/18 the maximum at binomial trace is 1427660/2001. The last case uses two unequal-degree lifts and purity bounds for 17- and 19-forms.
+
+Keep all earlier modules for imports and the certificate compressed. Run from the repository root with Python 3.10+ and assertions enabled. The first two commands check the proof, including the [scalar comparison](verifylift58.py) and the [independent polynomial calculation](replaylift58.py) respectively. The final commands test [paired spectra and mutations](checkfull58.py) and [exterior identities](checkodd58.py). Only the last command requires NumPy. The optional gmpy2 package speeds up the replay. See [outputs](checks.txt) and [log](log.md).
+
+~~~sh
+python3 -B verifyfull58.py
+python3 -B replayfull58.py
+python3 -B verifylift58.py
+python3 -B replaylift58.py
+python3 -B checkfull58.py
+python3 -B checkodd58.py
+~~~
+
 ## Every even cut in 56 orbitals
 
 [Eight-page proof](all56.pdf) · [source](all56.md) · [certificate](all56.json.gz) · [direct proof check](verifyall56.py) · [independent replay](replayall56.py)
