@@ -980,3 +980,12 @@ The selected operation summaries continue at step 15111. The exact comparison is
 * 05:13–05:14. Checked the typeset proof, the new dependence on the (8,9,11) theorem, all 65 sorted triples, the three traces and the transfer ratios independently. The remaining (9,9,10) case is excluded from this claim.
 
 Selected research operations continue at step 15126.
+
+## All even cuts in 56 orbitals
+
+* 26 December 2026, 05:17–05:24 UTC. Tested symmetry and higher removal orders at (9,9,10). The earlier mean comparison alone required too much spectral loss. Tested the error of approximating the sum of two removal maps by a multiplication map. Re-derived the lift with two different degrees. A provisional diagonal estimate had to be replaced by the mixed primitive trace.
+* 05:25–05:33. Investigated the contraction of the square of a centered reduction. Rejected a proposed bound that incorrectly retained the full one-body contraction after a mode-wise estimate. Used an exact low-weight split, charged its centered part to the orbital variance, and fitted a two-variable polynomial majorant for the other terms. Checked the overlap tree at .345.
+* 05:34–05:40. Generated three sets of terminal multipliers. The second prefix needed an improved repeated-input amplitude. Removed auxiliary fitting equalities from exported prices. Verified both rational reconstructions, with 421 positive terminal pivots and 118 vanishing coefficients in each of three branches.
+* 05:41–05:49. Compared a rectangle subdivision with an independent Bernstein calculation. Checked small exterior identities including zero reductions beyond the input degree. Enumerated the 65 sorted positive half-degree triples, tested 42 transfer quantities, 36 polarizations and 202 rejected changes. Reproduced the commands from the package root and inspected the proof, including the roles of the preceding (8,9,11) and (8,10,10) cases.
+
+Selected operation summaries continue at step 15138. Numerical search is unnecessary for verification. No general all-dimension claim is made.

@@ -2,6 +2,23 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut in 56 orbitals
+
+[Eight-page proof](all56.pdf) · [source](all56.md) · [certificate](all56.json.gz) · [direct proof check](verifyall56.py) · [independent replay](replayall56.py)
+
+For arbitrary unit complex states of 2n fermions, 1 < n < 28, the paired trial is sharp for every even cut. The new cases have maximum 1570426/2415 at binomial trace, for 36 retaining 18 and for 38 retaining 18 or 20. This completes the fixed dimension using [#8488](https://github.com/OpenRSI-Foundation/physics-commons/issues/8488), [#8576](https://github.com/OpenRSI-Foundation/physics-commons/issues/8576) and their predecessors.
+
+Keep the earlier modules for imports and leave the certificate compressed. Run from the repository root using Python 3.10+ with assertions enabled. The first two commands verify the records and call the [scalar checks](verifydisk56.py) and [Bernstein checks](replaydisk56.py) respectively. The last two run [negative and paired controls](checkall56.py) and [exterior examples](checkmaps56.py). Only the last needs NumPy. The optional gmpy2 package speeds up the replay. See [outputs](checks.txt) and [log](log.md).
+
+~~~sh
+python3 -B verifyall56.py
+python3 -B replayall56.py
+python3 -B verifydisk56.py
+python3 -B replaydisk56.py
+python3 -B checkall56.py
+python3 -B checkmaps56.py
+~~~
+
 ## The 16/20 and 20/20 splits in 56 orbitals
 
 [Proof](twenty56.pdf) · [source](twenty56.md) · [certificate](twenty56.json.gz) · [direct check](verifytwenty56.py) · [transfer replay](replaytwenty56.py) · [controls](checktwenty56.py)
