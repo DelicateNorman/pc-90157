@@ -1096,3 +1096,12 @@ Selected operations start at step 15495. The remaining triples in this dimension
 * Checked the norm identity, both cross terms and the weighted bound on 31 complex ensembles including seven with multiple modes above 1/3. Checked the kernel algebra on 8000 rational inputs and sampled the scalar endpoints at 10001 values with 90-digit arithmetic. The proof uses exact intervals and an independent Bernstein expansion.
 
 Selected operations start at step 15517. This leaves (9,10,14) and (10,10,13) without an exact value in this dimension.
+
+## 26 December 2026 UTC. All even cuts in 66 orbitals
+
+* Checked the card, earlier bounds, the balanced fourth projection and the normalization of the two-body theorem. Identifying equal inputs in row 17 reduced the numerical problem but left a gap. The fourth weights were nearly zero in the relaxed solutions. Tested hypothetical lower bounds for a single slot, then for all three.
+* For unequal slots, choose separate weights at levels four and two. The graded product rule gives alternating primitive signs. The first choice eliminates level three and the second matches level one under a divided lift. Keeping one column orthogonal in the error and allowing a non-eigenvector of each input gives a comparison on the square of the leading mean mode. A common set of six expectations yields strong enough floors.
+* Both exact implementations checked 279 prefix leaves and 15 terminal certificates with 6704 positive pivots. In row 17 we used replacement prefix data with the paired denominator and the now sharp row 13. Replaced sparse division with multiplication by the reciprocal in the transfer implementation. The test suite rejects 486 alterations. Tested six paired and complex examples for the primitive identities, plus ten square and lift controls.
+* The earlier four outputs from the weighted estimate were reproduced byte for byte. Independent 85-digit sweeps at 12001 arguments per row gave projected moment gaps above .76 and 1.93. The first is smaller than an initial exploratory margin of one. The exact comparisons require a positive gap. Checked 15562 nonlinear examples across three ranges and all nine paired spectra.
+
+Selected operations start at step 15536. The new result covers every even reduction in dimension 66. The arbitrary-dimension question remains open in this work.

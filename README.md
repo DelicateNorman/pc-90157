@@ -2,6 +2,23 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts in 66 orbitals
+
+[Eight-page proof](end66.pdf) · [source](end66.md) · [parameters](dataend66.py) · [certificate](end66.json.gz) · [trace check](verifyend66.py) · [transfer check](replayend66.py)
+
+This completes all 91 sorted triples, or all 496 ordered choices, in dimension 66. At binomial trace the maximum is 26395237/13485 for 18/20, 18/28 and 20/28, and 184766659/80910 for 20/20 and 20/26, including both orders. The new fourth-order test uses two different weights to eliminate the third primitive component and match the first when the two input degrees differ. The full conjecture in arbitrary dimension remains open in this work.
+
+Run the previous checks in the sections below for the earlier bounds. Use Python 3.10+ with assertions enabled. The first two commands independently verify the spectral and terminal data of the last two triples. They also run the [interval](verifyfour66.py) and [Bernstein](replayfour66.py) checks of the new scalar inequalities. The third checks paired spectra and 486 changes to the certificates or their required floors. The fourth uses NumPy to test the identities on small exterior powers.
+
+~~~sh
+python3 -B verifyend66.py
+python3 -B replayend66.py
+python3 -B checkend66.py
+python3 -B checkmapsend66.py
+~~~
+
+The remaining counts in older sections below refer to the corresponding stages of the proof.
+
 ## Sharp 18/22, 18/26 and 22/26 cuts in 66 orbitals
 
 [Four-page proof](wmean66.pdf) · [source](wmean66.md) · [parameters](wtables66.py) · [certificate](wmean66.json.gz) · [trace check](verifywmean66.py) · [transfer check](replaywmean66.py) · [altered records](checkwmean66.py) · [complex ensemble tests](checkorbital66.py)
