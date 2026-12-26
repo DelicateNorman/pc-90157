@@ -2,6 +2,21 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Within half a percent for all even splits of 34 fermions in 56 orbitals
+
+[Proof](half56.pdf) · [source](half56.md) · [certificate](half56.json.gz) · [direct check](verifyhalf56.py) · [transfer replay](replayhalf56.py) · [controls](checkhalf56.py) · [primitive tests](checkstring56.py)
+
+This strengthens the bounds of [#8488](https://github.com/OpenRSI-Foundation/physics-commons/issues/8488). For the 16/18 split, the maximum at binomial trace lies in [285532/483, 4782661/8050). The interval also holds for 16/22 at 38 particles and 18/22 at 40. The exact value in these cases remains open here.
+
+Keep earlier modules in place and leave the certificate compressed. Run Python 3.10+ from the repository root with assertions enabled. The first two commands verify the proof in different coordinates. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifyhalf56.py
+python3 -B replayhalf56.py
+python3 -B checkhalf56.py
+python3 -B checkstring56.py
+~~~
+
 ## Within 0.75 percent for all even splits of 34 fermions in 56 orbitals
 
 [Proof](cov56.pdf) · [source](cov56.md) · [certificate](cov56.json.gz) · [raw calculation](verifycov56.py) · [transfer calculation](replaycov56.py) · [controls](checkcov56.py) · [outside products](checkoutside56.py)

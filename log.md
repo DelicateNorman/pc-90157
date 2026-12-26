@@ -955,3 +955,11 @@ The timestamped operation summary starts at step 15059. It includes the earlier 
 * 04:27–04:30 UTC. Reviewed the five-page proof, rechecked the posted lower cases and ran the four checks from the repository. This improves the previous upper bound and does not resolve whether the paired trial is sharp.
 
 Selected research operations continue at step 15084. The full numerical search is unnecessary to check the proof.
+
+## Half-percent bound for the middle split in 56 orbitals
+
+* 26 December 2026, 04:32–04:37 UTC. Compared individual prefix estimates using the paired and primitive-one tests. A disk and wedge refinement was explored but is unnecessary. The final search retains the earlier covariance estimate at two outside pairs and subdivides component norms.
+* 04:38–04:41. An initial attempt at extracting candidate prices missed auxiliary equalities. The corrected prices and positive vectors passed direct rational checks and an independent elimination in 24 leaves. The remaining terminal comparison uses H=5.92 and cutoff 1.06. The two exact calculations agree with a margin above .0014 in the prefix test.
+* 04:42–04:46. Verified the six spectra, 37 moves and 168 damaged records. Checked 743 small determinant lifts and 69 mixed tensor examples. Reproduced the four commands and inspected the five-page proof. The trial value for 16/18 is still only a lower bound.
+
+The selected research operations continue at step 15098. All times are UTC. The programs use the stored prices without optimization.

@@ -4632,3 +4632,19 @@ rejected 74
 python3 -B checkoutside56.py
 outside frames, conjugation errors detected 192 51
 assignment counts 398
+
+Half-percent bound for all even splits of 34 particles in 56 orbitals (half56)
+python3 -B verifyhalf56.py
+direct (855, 228, 397, 114, ((60, 584), (778, [(7, 87, 209, Fraction(1533508263221, 120000000000000)), (16, 137, 523, Fraction(32343843714482103, 2000000000000000000)), (1, 181, 947, Fraction(530102955166491301, 15000000000000000000))]), Fraction(21100245072979, 15000000000000000), [2, 2, 2, 3, 3, 3], 398, (Fraction(5623, 630000), Fraction(1641, 1400), Fraction(6344, 13125), Fraction(113459, 157500), Fraction(517, 350), Fraction(28643, 420000), Fraction(9, 56), Fraction(61, 200))))
+python3 -B replayhalf56.py
+transfer (855, 228, 397, 114, ((60, 584), (mpq(70334576244406559,50000000000000000000), 778, [(7, 609, 209, mpq(1533508263221,120000000000000)), (16, 2192, 523, mpq(32343843714482103,2000000000000000000)), (1, 181, 947, mpq(530102955166491301,15000000000000000000))]), mpq(11998013551559849,1246095619434540000), (398, mpq(1,9025))))
+python3 -B checkhalf56.py
+paired rows 855
+moves 37
+rejected 168
+python3 -B checkstring56.py
+string tests, shifted counts rejected 743 656
+outside pairs, couplings, exceptional 1 209 6
+outside pairs, couplings, exceptional 2 523 12
+outside pairs, couplings, exceptional 3 947 18
+mixed tensors, nonzero, nonzero exceptional 69 61 14
