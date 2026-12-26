@@ -2,6 +2,24 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even reduction in 64 orbitals
+
+[Eleven-page proof](all64.pdf) · [source](all64.md) · [tables](tables64.py) · [certificate](all64.json.gz) · [trace check](verifyall64.py) · [transfer replay](replayall64.py)
+
+The 17 new rows give the sharp value for 46 unordered splits. Together with earlier results they cover all 85 triples of positive half-degrees summing to 32. The proof projects out a scalar term before applying Cauchy. Three rows use the resulting bound repeatedly with tighter moment estimates.
+
+Use Python 3.10+ with assertions enabled. Keep the certificate compressed and earlier modules in place. The first two commands include the scalar checks. The next two run them separately. The last three check scope, spectra, error detection and the new and earlier identities on small complex examples. The final two commands need NumPy. gmpy2 is optional for speed.
+
+~~~sh
+python3 -B verifyall64.py
+python3 -B replayall64.py
+python3 -B verifyaffine64.py
+python3 -B replayaffine64.py
+python3 -B checkall64.py
+python3 -B checkcross64.py
+python3 -B checkcommon60.py
+~~~
+
 ## Every even reduction in 62 orbitals
 
 [Nine-page proof](all62.pdf) · [source](all62.md) · [tables](data62.py) · [certificate](all62.json.gz) · [trace check](verifyall62.py) · [transfer replay](replayall62.py)

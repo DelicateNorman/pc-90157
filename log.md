@@ -1060,3 +1060,12 @@ Selected operations and outputs continue at step 15317. The proof covers every e
 * Checked 45 paired spectra, 319 move quantities and 4500 rational variance identities. Rejected 1870 alterations. Ran all six commands at the repository root and checked the proof tables against both outputs.
 
 Selected timestamped operations continue at step 15342. The result proves the proposed optimum for every even reduction in this dimension. The equality statement in the new paper concerns the ten listed rows. The general conjecture remains open.
+
+## Every even reduction in 64 orbitals
+
+* 26 December 2026 UTC. Listed 85 triples up to permutation. Earlier results cover 68 triples, leaving 17 rows. Used the full primitive degree cutoff for active spaces smaller than the input degree. The first transfer run missed monotonicity of prefix sums. Correcting this gave matching results for 34 particles.
+* Four of the later comparisons remained negative in the first search. Extra moves did not suffice. Projected each crossing off the matrices scalar in the one-particle factor. This removes one sixteenth of the fourth moment. A quadratic lower bound on that moment keeps the comparison affine. Row 8 closed. Used the improved estimate to tighten the five moment caps and applied it again in rows 15 and 16.
+* Row 12 still failed after several stages. Improved its simultaneous overlap estimate to .370 and refined the norming trees. Three stages then sufficed. In the first full check both calculations rejected one prefix leaf at three outside pairs. Its large prices had led to severe rounding of the auxiliary positive vector. Added one to each mass price within the available slack and computed a new integer vector with a finer grid. Rechecked the entire tree with both methods. The prefix target and all terminal records were unchanged.
+* Verified 107 records and 881 prefix leaves with 139646 positive pivots. Compared every table with both outputs. Checked 87 paired spectra and 495 move quantities, rejected 3528 alterations, tested the projection on 25 complex examples with nonprimitive controls and checked 1800 fourth-moment and 7000 variance identities on rational inputs. Reproduced the seven commands at the repository root. Independent interpolation at 80 digits gave a minimum spectral margin above .002.
+
+Selected operations continue at step 15365. The claim is for the full 64-orbital dimension, with the equality characterization on the 17 listed rows. The general finite conjecture remains open.
