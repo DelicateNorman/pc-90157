@@ -2,6 +2,20 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Noncentral even cuts at 44 fermions in 70 orbitals
+
+[Proof](two44.pdf) · [Source](two44.md) · [Rows 28 and 29](params44.py) · [Certificates](two44.json.gz) · [Output](checkstwo44.txt) · [Log](logtwo44.md) · [Selected actions](trace/two44.jsonl)
+
+We prove sharp values at 18/26 and 20/24. At 44 particles only 22/22 remains here. Run from the repository root with assertions enabled.
+
+~~~sh
+python3 -B verifytwo44.py
+python3 -B replaytwo44.py
+python3 -B checktwo44.py
+~~~
+
+Additional checks use stationtwo44.py, sparsetwo44.py and audittwo44.py.
+
 ## All even cuts through 42 fermions in 70 orbitals
 
 [Proof](step70.pdf) · [Source](step70.md) · [Rows 24 to 27](stepparams70.py) · [Certificates](step70.json.gz) · [Output](checksstep70.txt) · [Log](logstep70.md) · [Selected actions](trace/step70.jsonl)
