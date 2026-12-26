@@ -4648,3 +4648,22 @@ outside pairs, couplings, exceptional 1 209 6
 outside pairs, couplings, exceptional 2 523 12
 outside pairs, couplings, exceptional 3 947 18
 mixed tensors, nonzero, nonzero exceptional 69 61 14
+
+python3 -B verifysharp56.py
+direct (855, 228, 397, 114, ((60, 584), (559, [(31, 87, 209, Fraction(20672976519, 160000000000000)), (64, 137, 523, Fraction(22102525366207567, 30000000000000000000)), (89, 181, 947, Fraction(563242372928239478027404864527887, 111681706500000000000000000000000000)), (14, 219, 1455, Fraction(203227563553309121, 30000000000000000000))]), Fraction(6411105797513, 20000000000000000), [2, 2, 2, 3, 3, 3], 398, (Fraction(3777569, 2016000000), Fraction(65487, 56000), Fraction(14281387, 26880000), Fraction(39259789, 50400000), Fraction(16607, 11200), Fraction(3304823, 42000000), Fraction(9, 56), Fraction(4387, 14000))))
+python3 -B replaysharp56.py
+transfer (855, 228, 397, 114, ((60, 584), (mpq(12822747970074517,40000000000000000000), 559, [(31, 2697, 209, mpq(20672976519,160000000000000)), (64, 8768, 523, mpq(22102525366207567,30000000000000000000)), (89, 16109, 947, mpq(563242372928239478027404864527887,111681706500000000000000000000000000)), (14, 3066, 1455, mpq(203227563553309121,30000000000000000000))]), mpq(651972549238033934289889,334143329323883952096000000), (398, mpq(1,9025))))
+python3 -B checksharp56.py
+paired rows 855
+moves 37
+rejected 120
+python3 -B checkdisk56.py
+string tests, shifted counts rejected 743 656
+outside pairs, couplings, exceptional 1 209 6
+outside pairs, couplings, exceptional 2 523 12
+outside pairs, couplings, exceptional 3 947 18
+outside pairs, couplings, exceptional 4 1455 24
+mixed tensors, nonzero, nonzero exceptional 159 137 32
+disk cross terms, conjugation errors detected 128 122
+tangent tests, outside-range failures 4004 1
+outside saturation tests 2

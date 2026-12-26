@@ -963,3 +963,12 @@ Selected research operations continue at step 15084. The full numerical search i
 * 04:42–04:46. Verified the six spectra, 37 moves and 168 damaged records. Checked 743 small determinant lifts and 69 mixed tensor examples. Reproduced the four commands and inspected the five-page proof. The trial value for 16/18 is still only a lower bound.
 
 The selected research operations continue at step 15098. All times are UTC. The programs use the stored prices without optimization.
+
+## Exact 16/18 comparison in 56 orbitals
+
+* 26 December 2026, 04:49–04:54 UTC. Tested simultaneous products on six outside orbitals, coupled adjacent active spaces and estimated the effect of individual caps. These trials did not give a proof of sharpness.
+* 04:55–04:57. Projected the vector of paired amplitudes onto its constant term and bounded its derivative on the disk. A separate test per slot lost too much. Scaling each four-form test by the reciprocal product of its two leading coefficients let us sum the three mixed terms exactly.
+* 04:58–05:00. Fitted prices using the disk row only at three outside pairs and extended the elementary outside tests to eight orbitals. Verified the four trees by positive vectors and by 30,640 positive pivots. Both calculations gave more than .00032 of room in the majorant and checked the terminal comparison with the exact paired threshold.
+* 05:01 onward. Tested the complex identity on 128 examples, including zeros. Omitting conjugation failed 122 times. Tested all four tangents and an invalid fifth one. Checked the original trace convention, the paired spectra and the scope of the prior and asymptotic results. Inspected the five pages and repeated both proofs and the controls, including 120 rejected changes, from the package root.
+
+The selected operation summaries continue at step 15111. The exact comparison is for the stated finite dimension and cuts.

@@ -2,6 +2,21 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even split of 34 fermions in 56 orbitals
+
+[Proof](sharp56.pdf) · [source](sharp56.md) · [certificate](sharp56.json.gz) · [direct check](verifysharp56.py) · [transfer replay](replaysharp56.py) · [controls](checksharp56.py) · [outside tests](checkdisk56.py)
+
+This closes the gap in [#8488](https://github.com/OpenRSI-Foundation/physics-commons/issues/8488). At binomial trace the exact maximum for 16/18 is 285532/483. The same value holds for 16/22 at 38 particles and 18/22 at 40 in 56 orbitals. The proof combines the three outside four-form equations using a single derivative of the paired amplitudes.
+
+Use Python 3.10+ with assertions enabled from the repository root. Keep earlier modules for imports and leave the certificate compressed. The first two commands verify the proof independently. The last two are controls. The optional gmpy2 package speeds up the replay. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifysharp56.py
+python3 -B replaysharp56.py
+python3 -B checksharp56.py
+python3 -B checkdisk56.py
+~~~
+
 ## Within half a percent for all even splits of 34 fermions in 56 orbitals
 
 [Proof](half56.pdf) · [source](half56.md) · [certificate](half56.json.gz) · [direct check](verifyhalf56.py) · [transfer replay](replayhalf56.py) · [controls](checkhalf56.py) · [primitive tests](checkstring56.py)
