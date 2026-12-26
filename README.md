@@ -2,6 +2,23 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts in 60 orbitals within 0.8 percent
+
+[Proof](cuts38.pdf) · [source](cuts38.md) · [certificate](cuts38.json.gz) · [constants](coeffs38.txt) · [case order](prices38.py) · [trace check](verifycuts38.py) · [transfer replay](replaycuts38.py)
+
+Of the 75 sorted triples, 74 now have sharp pairing values, including 16/22 and 22/22 at 16275324/16675. The three equivalent splits 18/20, 18/22 and 20/22 have common maximum at least 10850216/10005 and strictly below 455709072/416875. The latter is 126/125 times the former. All values use binomial trace.
+
+Leave the compressed data and earlier modules in place. Use Python 3.10+ with assertions enabled. The first two commands include the scalar checks. The next two run them separately. The last two check the proof order, spectra, transfer coefficients and rejection of altered inputs. gmpy2 is optional for speed.
+
+~~~sh
+python3 -B verifycuts38.py
+python3 -B replaycuts38.py
+python3 -B verifyproducts38.py
+python3 -B replayproducts38.py
+python3 -B checkplan38.py
+python3 -B checkcuts38.py
+~~~
+
 ## Every even reduction of 36 fermions in 60 orbitals
 
 [Eight-page proof](cuts36.pdf) · [source](cuts36.md) · [certificate](cuts36.json.gz) · [constants](coeffs36.txt) · [case order](prices36.py) · [trace check](verifycuts36.py) · [transfer replay](replaycuts36.py)

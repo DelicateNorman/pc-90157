@@ -1025,3 +1025,12 @@ Selected operations and outputs continue at step 15217. See full60.pdf for the e
 * Ran the eight commands at the repository root. Checked 18 paired spectra and 123 move quantities. Rejected 88 changes to the dependency or scalar checks and 1578 alterations to certificates. Tested the split identities on 16 complex examples with three weights per example, and reran the earlier mixed-map tests.
 
 Selected operations and outputs continue at step 15253. See cuts36.pdf for the proof. The search also probed the remaining 38-particle cases. Those are outside this claim.
+
+## A uniform bound for 60 orbitals
+
+* 26 December 2026 UTC. Reduced the remaining cases to (8,11,11) and (9,10,11). For the former used the diagonal reduction, four prefix trees and one group of lifting estimates. Verified the seven integer records separately before using that result.
+* Direct tests did not prove sharpness for the last triple. Applied a prescribed lower bound for the putative maximum to the removal Grams and to transfers. An initial bound near 2.2 percent improved when the same gain was applied to the prefix estimates. At 0.8 percent the final exclusion used three successive groups of thresholds. Verified 19 integer records for that case.
+* Checked the two rows in raw traces and transfer coordinates. Applied interval and Bernstein checks to 12 sets of parameters. Independently checked all endpoint conversions, 1500 exact examples of the shifted Gram comparison, and both mean bounds by 64-digit interpolation. Reran the balanced 60 proof and controls.
+* A test changing the coefficient on permutations showed that checking only the resulting prefix inequality did not guarantee its provenance. Added a separate test of the destination and coefficient for every move. Fixed a missing import in the new control and reran it. The six repository commands include 714 rejected changes, 9 paired spectra and 76 transfer quantities.
+
+Selected operations and outputs continue at step 15277. See cuts38.pdf. The exceptional triple is still open at the exact endpoint.
