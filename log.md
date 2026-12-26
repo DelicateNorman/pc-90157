@@ -931,3 +931,12 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python, NumPy, SciPy, Clarabel, python-flint
 * 13:44–13:47. Verified both orientations and the reflected cut, earlier results, current form and sources. Prepared the four pages, reran checks on the final files and matched all caps, counts and traces.
 
 OpenAI Codex (gpt-6.3-astra xhigh); Python, NumPy, SciPy, Clarabel, python-flint, gmpy2, Pandoc, pdfLaTeX, Poppler, Pillow and GitHub CLI. Redacted research operations from step 15033 use UTC checkpoints. The checks require no optimizer.
+
+## Mean orbital comparison in 56 orbitals
+
+* 19 December 2026, 13:50–13:55 UTC. Explored the mean of the three two-body removal matrices and the active prefix constraints. Saved the 7,10,11 tree at .55 and a candidate terminal record with loss .455 at 1.2. The leading estimate alone did not bound the rest of the spectrum.
+* 26 December 2026, 03:31–03:36 UTC. Rechecked the problem and the older 6,11,11 result, including both exact calculations and 44 bad inputs. Explored lower cutoffs. Applied the orbital tests to a mixture over sectors with scalar mean one-body density. The averaged pair terms require the mode equation only for the mean.
+* 03:36–03:41. Fit the seven prefix bounds. Reconstructed the final identity in raw and transfer coordinates. The polynomial test on the entire quadrant agrees with the dimension-by-dimension derivative check. Both prefix margins exceed .0053. Checked six paired spectra twice and 31 move entries. Rejected 50 perturbations. Numerical cross-checks evaluate the residual squared norms on 36 mixtures, with unequal individual cross products.
+* 03:41–03:44. Checked the five-page proof, in particular the order-six caps and the permutation moves. The 16/18 split has not been established by this comparison.
+
+The timestamped operation summary starts at step 15059. It includes the earlier candidate generation and the subsequent checks. Times for saved search artifacts come from their recorded modification times. This is a selection of public research operations, not a full transcript.

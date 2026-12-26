@@ -2,6 +2,21 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Three unequal splits in 56 orbitals
+
+[Proof](mean56.pdf) · [source](mean56.md) · [certificate](mean56.json.gz) · [raw traces](verifymean56.py) · [transfer replay](replaymean56.py) · [controls](checkmean56.py) · [orbital tests](checkorbitmean56.py)
+
+For 34 particles split 14/20, 36 split 14/22 and 42 split 20/22, the sharp maximum at binomial trace is 60112/115. Equality requires normalized pairing powers up to phase and orbital unitaries. This builds on [the preceding 56-orbital comparison](https://github.com/OpenRSI-Foundation/physics-commons/issues/8467). The proof uses a mean over three particle numbers. It does not settle 16/18.
+
+Run from the repository root with Python 3.10+ and assertions enabled. Leave the certificate compressed and keep the earlier modules. The first two commands independently verify the proof. The last command requires NumPy. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifymean56.py
+python3 -B replaymean56.py
+python3 -B checkmean56.py
+python3 -B checkorbitmean56.py
+~~~
+
 ## Two additional cases in 56 orbitals
 
 [Four-page proof](two56.pdf) · [source](two56.md) · [two certificates](two56.jsonl.gz) · [raw comparison](verifytwo56.py) · [transfer replay](replaytwo56.py) · [controls](checktwo56.py)

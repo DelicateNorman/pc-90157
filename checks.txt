@@ -4597,3 +4597,15 @@ paired 787
 moves 21
 moves 21
 rejected 44
+
+56 orbitals, 14/20, 14/22 and 20/22 (mean56)
+python3 -B verifymean56.py
+direct (843, 218, 387, 112, ((16, 56), 147, Fraction(1119852807180929, 210000000000000000), [2, 2, 2, 3, 3, 3], (Fraction(131947169, 987840000), Fraction(217769, 252000), Fraction(48687, 39200), Fraction(521, 4200), Fraction(9, 56), Fraction(7, 20))))
+python3 -B replaymean56.py
+transfer (843, 218, 387, 112, ((16, 56), mpq(447941736371223041,84000000000000000000), mpq(407433340147,2926969920000)))
+python3 -B checkmean56.py
+paired rows 843
+moves 31
+rejected 50
+python3 -B checkorbitmean56.py
+mixtures with unequal individual cross terms 36 errors below 1e-10
