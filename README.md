@@ -2,11 +2,25 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts in 70 orbitals
+
+[Proof](close70.pdf) · [Source](close70.md) · [Final tables](closeparams70.py) · [Certificates](close70.json.gz) · [Output](checksclose70.txt) · [Log](logclose70.md) · [Selected actions](trace/close70.jsonl)
+
+The final two triples give 94853472/22475 at 22/22 and 295429043/67425 at 22/24. This completes the dimension. Run from the repository root with assertions enabled.
+
+~~~sh
+python3 -B verifyclose70.py
+python3 -B replayclose70.py
+python3 -B checkclose70.py
+~~~
+
+Additional checks use stationclose70.py, sparseclose70.py and auditclose70.py. Earlier proofs and commands follow in reverse chronological order within this dimension.
+
 ## Noncentral even cuts at 44 fermions in 70 orbitals
 
 [Proof](two44.pdf) · [Source](two44.md) · [Rows 28 and 29](params44.py) · [Certificates](two44.json.gz) · [Output](checkstwo44.txt) · [Log](logtwo44.md) · [Selected actions](trace/two44.jsonl)
 
-We prove sharp values at 18/26 and 20/24. At 44 particles only 22/22 remains here. Run from the repository root with assertions enabled.
+We prove sharp values at 18/26 and 20/24. The paper above resolves the remaining 22/22 cut. Run from the repository root with assertions enabled.
 
 ~~~sh
 python3 -B verifytwo44.py
