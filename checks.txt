@@ -5340,3 +5340,43 @@ python3 -B checkcross64.py
 primitive and nonprimitive controls 25
 python3 -B checkcommon60.py
 complex tests 18 nonzero terms [12 12 12]
+
+Sharp (10,11,12) in 66 orbitals, 26 December 2026 UTC
+python3 -B verifysharp66.py
+inherited bounds ((85, 777), (684, [(16, 102, 257, Fraction(30127706147, 75000000000000)), (27, 162, 647, Fraction(162124249518249598721280575827, 78408000000000000000000000000000)), (20, 216, 1178, Fraction(962471499686515800669941731319651, 803734272000000000000000000000000000)), (21, 264, 1823, Fraction(108516812477294551, 15000000000000000000))]), Fraction(2484829038734029, 990000000000000000), [2, 2, 2, 3, 3, 3], (Fraction(7734093407557066840813547, 653614955911713401545500000), Fraction(69359, 60500), Fraction(108860623383659, 252475393500000), Fraction(748066137019, 1147615425000), Fraction(255047, 181500), Fraction(29228213, 632295000), Fraction(3, 22), Fraction(427, 1650)))
+interval bounds 0 (861, 13, Fraction(6163417, 2826000))
+interval bounds 1 (873, 14, Fraction(139579, 50000))
+interval bounds 2 (2021, 17, Fraction(13997, 5000))
+interval bounds 3 (1349, 16, Fraction(1179, 500))
+top-mode intervals 1540
+[(955, 268, 455, 131), (955, 268, 455, 131), (955, 268, 455, 131), (955, 268, 455, 131), (955, 268, 455, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (955, 268, 455, 131)]
+records and positive pivots 21 9570
+python3 -B replaysharp66.py
+inherited bounds ((85, 777), (mpq(12424166163459073121,4950000000000000000000), 684, [(16, 1632, 257, mpq(30127706147,75000000000000)), (27, 4374, 647, mpq(162124249518249598721280575827,78408000000000000000000000000000)), (20, 4320, 1178, mpq(962471499686515800669941731319651,803734272000000000000000000000000000)), (21, 5544, 1823, mpq(108516812477294551,15000000000000000000))]), mpq(7734093407557066840813547,653614955911713401545500000))
+Bernstein bounds 0 ([17], Fraction(418559, 192000))
+Bernstein bounds 1 ([37], Fraction(139579, 50000))
+Bernstein bounds 2 ([62], Fraction(13997, 5000))
+Bernstein bounds 3 ([60], Fraction(1179, 500))
+degree 7 minimum coefficient 0 17809287467187/62500000000
+degree 7 minimum coefficient 1 62853456552953/117187500000
+[(955, 268, 455, 131), (955, 268, 455, 131), (955, 268, 455, 131), (955, 268, 455, 131), (955, 268, 455, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (956, 269, 456, 131), (955, 268, 455, 131)]
+records and positive pivots 21 9570
+python3 -B checksharp66.py
+ordered pairs, moves, self products, paired spectra 481 18 3 6
+rejected altered records 714
+python3 -B checkcross64.py
+primitive and nonprimitive controls 25
+python3 -B checkcommon60.py
+complex tests 18 nonzero terms [12 12 12]
+Independent audit
+all four cap and contraction tables match
+six ordered counts and direct paired amplitudes agree
+weighted move 0 2 1 (9, 11, 13) 201/200
+weighted move 1 2 1 (10, 10, 13) 103/100
+weighted move 1 2 2 (9, 10, 14) 203/200
+weighted move 2 0 3 (9, 11, 13) 201/200
+weighted move 2 1 2 (10, 10, 13) 103/100
+weighted move 2 1 3 (9, 10, 14) 203/200
+all inherited prefix moves valid at f
+85 digit endpoint sweep on 5001 t values, least slack 1.3961443759774381567961869073890428463356603337239976324959529007804139996315473834
+rational region vertices 21004 failures of replacing 15 by 12 in the majorant check 6088

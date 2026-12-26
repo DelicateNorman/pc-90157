@@ -1078,3 +1078,12 @@ Selected operations continue at step 15365. The claim is for the full 64-orbital
 * Both calculations verified 160 terminal records and 1840 prefix leaves with 313578 pivots. Independent interpolation at 80 digits confirmed a spectral margin above .002 in every row. Checked 105 paired spectra at their trial values and 531 move quantities. The controls rejected 5064 alterations and 16 changes to endpoint factors. Also checked 2000 rational Gram scaling identities, 2800 fourth moments and 8500 variance identities. Ran all eight commands from the repository root.
 
 Selected timestamped operations continue at step 15415. The four exceptional triples remain open for the exact bound. The strict estimates do not imply that any state exceeds the paired value.
+
+## 26 December 2026 UTC. Sharp half-degrees (10,11,12) in 66 orbitals
+
+* Rechecked the statement, previous submission 8917, the cited finite conjecture and the asymptotic comparison. The target covers three unordered cuts. Adding the balanced transfer alone did not resolve it. Used the three previously proved nonsharp factors in moves and included all three self-product bounds. The square of the 24-form gave the largest gain.
+* Rebuilt the conditional purity and moment bounds starting at the paired value. Iterating the previous crossing estimate stalled. Separated the largest eigenmode and used the excess above 1.06 to control the remaining modes. The resulting cost is at most 15 + 2.7 R in stage D. Tested the endpoint cases and checked the bound by rational intervals and polynomial interpolation in the Bernstein basis.
+* Both strict checks rejected 525 in stage C since 525 squared equals 98 times the odd-purity bound. Raised it to 526, rebuilt all five affected records and repeated the checks. Both verified 21 records and 9570 pivots. Tested all six paired spectra and 714 altered records. Rechecked the preceding 66-orbital proof with the new optional argument for the two affine checks. The default data are unchanged.
+* Independently checked the four tables and the six ordered amplitudes, 5001 high-precision scalar tests and 21004 rational vertex tests with repeats. Lowering 15 to 12 fails on this relaxed majorant. This does not establish an optimal constant or exhibit a physical counterexample.
+
+Selected operations start at step 15495. The remaining triples in this dimension are (9,10,14), (9,11,13) and (10,10,13). The general finite question remains open in this work.

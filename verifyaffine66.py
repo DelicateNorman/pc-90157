@@ -14,8 +14,8 @@ def purity(n):
     return max(tests)
 
 from tables66 import triples,thresholds,params
-def bound(i,stage=0,subtract=0):
-    k,lim,_,aff,_,scalar=params[i][stage]
+def bound(i,stage=0,subtract=0,table=params):
+    k,lim,_,aff,_,scalar=table[i][stage]
     K=Q(k,100);h=Q('.11')
     S,sv,sr=aff
     S-=subtract

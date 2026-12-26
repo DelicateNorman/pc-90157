@@ -23,8 +23,8 @@ def pair(K,tau,s,a,b,c,D):
  assert min(map(min,control(den)))>0
  return certify(control(L*den-top*(T(t)*T(u)-r(u)*r(t))))
 
-def certify_sum(i,stage=0,subtract=0):
-    k,limits,mix,(S,u,v),_,scalar=params[i][stage]
+def certify_sum(i,stage=0,subtract=0,table=params):
+    k,limits,mix,(S,u,v),_,scalar=table[i][stage]
     S-=subtract
     j=triples[i]
     assert sum(t*(34-t) for t in j)*1000<(10*k+thresholds[i][1])*99

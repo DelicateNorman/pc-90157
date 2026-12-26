@@ -2,6 +2,22 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Sharp 20/22, 20/24 and 22/24 cuts in 66 orbitals
+
+[Four-page proof](sharp66.pdf) · [source](sharp66.md) · [parameters](sharptables66.py) · [certificate](sharp66.json.gz) · [direct check](verifysharp66.py) · [replay](replaysharp66.py) · [controls](checksharp66.py)
+
+The maximum at trace equal to the binomial coefficient is exactly 66457573/26970 in all six orders. This resolves row 19 of [the preceding bound](all66.pdf) and raises coverage to 88 out of 91 triples and 481 out of 496 ordered choices. The three remaining triples are (9,10,14), (9,11,13) and (10,10,13).
+
+Use Python 3.10+ with assertions enabled. The first two commands recheck the previous bounds used here. The next two check the spectral input, all four stages, the new estimate separating the largest eigenmode, and all 21 exact records. The last command checks the six paired spectra and the transfer factors, then tests 714 changes to the certificates.
+
+~~~sh
+python3 -B verifyall66.py
+python3 -B replayall66.py
+python3 -B verifysharp66.py
+python3 -B replaysharp66.py
+python3 -B checksharp66.py
+~~~
+
 ## Yang pairing in 66 orbitals with four remaining triples
 
 [Proof and table of splits](all66.pdf) · [source](all66.md) · [parameters](tables66.py) · [certificate](all66.json.gz) · [trace check](verifyall66.py) · [transfer replay](replayall66.py)
