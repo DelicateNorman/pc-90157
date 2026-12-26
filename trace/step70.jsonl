@@ -1,0 +1,13 @@
+{"timestamp": "2026-12-26T15:29:00.879612+00:00", "event": "Selected the short prefix case."}
+{"timestamp": "2026-12-26T16:05:06.488053+00:00", "event": "Found preliminary intervals for (7,14,14)."}
+{"timestamp": "2026-12-26T17:58:09.863865+00:00", "event": "Verified the last required 40-particle input in trace coordinates."}
+{"timestamp": "2026-12-26T18:14:41.555517+00:00", "event": "Observed the failure at 6.989."}
+{"timestamp": "2026-12-26T18:14:41.657516+00:00", "event": "Compared separate penalties for the last triple."}
+{"timestamp": "2026-12-26T18:15:09.689279+00:00", "event": "Obtained the replacement certificate at 6.990."}
+{"timestamp": "2026-12-26T18:18:58.548341+00:00", "event": "Finished the remaining search at 42 particles."}
+{"timestamp": "2026-12-26T18:23:18.564138+00:00", "event": "Checked the stationary points."}
+{"timestamp": "2026-12-26T18:24:16.276648+00:00", "event": "Verified the trace certificates."}
+{"timestamp": "2026-12-26T18:24:35.204487+00:00", "event": "Verified the transfer certificates."}
+{"timestamp": "2026-12-26T18:25:29.327025+00:00", "event": "Identified a still-valid input in the negative controls."}
+{"timestamp": "2026-12-26T18:27:20.882074+00:00", "event": "Typeset the manuscript."}
+{"timestamp": "2026-12-26T18:30:18.695557+00:00", "event": "Tested modified records with the corrected expectations."}

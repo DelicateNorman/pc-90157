@@ -2,6 +2,20 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts through 42 fermions in 70 orbitals
+
+[Proof](step70.pdf) · [Source](step70.md) · [Rows 24 to 27](stepparams70.py) · [Certificates](step70.json.gz) · [Output](checksstep70.txt) · [Log](logstep70.md) · [Selected actions](trace/step70.jsonl)
+
+The last four triples at 42 fermions give 3387624/899 at 20/22 and cover every smaller even split. Run from the repository root with Python 3.10 or later and assertions enabled.
+
+~~~sh
+python3 -B verifystep70.py
+python3 -B replaystep70.py
+python3 -B checkstep70.py
+~~~
+
+For additional checks run stationstep70.py, sparsestep70.py and auditstep70.py. All prior commands below are unchanged.
+
 ## All even cuts through 40 fermions in 70 orbitals
 
 [Proof](middle70.pdf) · [Source](middle70.md) · [Row 23](midparams70.py) · [Certificates](middle70.json.gz) · [Output](checksmiddle70.txt) · [Log](logmiddle70.md) · [Selected actions](trace/middle70.jsonl)
