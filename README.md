@@ -2,6 +2,25 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even reduction of 36 fermions in 60 orbitals
+
+[Eight-page proof](cuts36.pdf) · [source](cuts36.md) · [certificate](cuts36.json.gz) · [constants](coeffs36.txt) · [case order](prices36.py) · [trace check](verifycuts36.py) · [transfer replay](replaycuts36.py)
+
+At binomial trace the sharp maxima for 12/24, 14/22, 16/20 and 18/18 are 420784/725, 571064/725, 3140852/3335 and 1998724/2001 respectively. The proof also gives six complementary formulations. It uses separate spectral weights for two products involving the third reduction.
+
+Keep the certificate compressed and the earlier modules in place. Use Python 3.10+ with assertions enabled. The first two commands include the scalar estimates. Commands three and four check them separately. The fifth checks the proof order, scope and coefficients. The last three check certificate errors, spectra and complex examples. NumPy is needed for the last two commands. Installing gmpy2 speeds up the arithmetic.
+
+~~~sh
+python3 -B verifycuts36.py
+python3 -B replaycuts36.py
+python3 -B verifyproducts36.py
+python3 -B replayproducts36.py
+python3 -B checkplan36.py
+python3 -B checkcuts36.py
+python3 -B checksplit.py
+python3 -B checkodd58.py
+~~~
+
 ## Every even reduction of 34 fermions in 60 orbitals
 
 [Eight-page proof](full60.pdf) · [source](full60.md) · [certificate](full60.json.gz) · [parameters](data60.py) · [trace check](verifyfull60.py) · [transfer replay](replayfull60.py)

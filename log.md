@@ -1016,3 +1016,12 @@ Selected timestamped operations and outputs continue from step 15183. The numeri
 * Ran all seven commands at the repository root. The controls check 24 paired spectra, 110 transfer quantities, and reject 784 alterations in total. Recomputed the mean majorants by interpolating every pair of nodes with 64-digit arithmetic as a numerical cross-check.
 
 Selected operations and outputs continue at step 15217. See full60.pdf for the exact argument. Other particle numbers in 60 orbitals are covered here only for the explicitly listed complementary splits.
+
+## Every even cut of 36 fermions in 60 orbitals
+
+* 26 December 2026 UTC. Used the results through 32 fermions and for 34 fermions in 60 orbitals to reduce the new problem to four triples. Obtained the first two comparisons with one group of thresholds per triple.
+* For the other two, split the third reduction into two plus one and applied weighted Cauchy to its blocks. Tested separate weights on the two products and computed an affine majorant. The reciprocal weight requires checking both ends of the interval below the cutoff. Verified all 28 sets of constants with rational rectangles and Bernstein subdivision.
+* Used five groups of thresholds for 16/20 and three for 18/18. Verified 60 terminal records in raw traces and transfer coordinates. The prefix replay covers 177 leaves and 25011 positive pivots. Interpolation at 64 decimal digits also gives a gap above .0006 in each mean comparison.
+* Ran the eight commands at the repository root. Checked 18 paired spectra and 123 move quantities. Rejected 88 changes to the dependency or scalar checks and 1578 alterations to certificates. Tested the split identities on 16 complex examples with three weights per example, and reran the earlier mixed-map tests.
+
+Selected operations and outputs continue at step 15253. See cuts36.pdf for the proof. The search also probed the remaining 38-particle cases. Those are outside this claim.
