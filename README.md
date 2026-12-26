@@ -2,6 +2,25 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Yang pairing in 66 orbitals with four remaining triples
+
+[Proof and table of splits](all66.pdf) · [source](all66.md) · [parameters](tables66.py) · [certificate](all66.json.gz) · [trace check](verifyall66.py) · [transfer replay](replayall66.py)
+
+The paired value is sharp for 87 of the 91 triples, including every even cut through 36 particles and from 50 particles in this dimension. This covers 475 of the 496 ordered choices of particle and retained particle numbers. The remaining four triples have strict upper bounds within 1.5%, 0.5%, 3% and 0.35% of the paired value in rows 13, 16, 17 and 19 respectively.
+
+Use Python 3.10+ with assertions enabled. Keep the certificate compressed and earlier modules in place. The first two commands include the scalar checks. The next two run those separately. The next two check dependencies, spectra, error detection and the changes of normalization. The last two need NumPy and test the projection and common primitive identity. gmpy2 is optional for speed.
+
+~~~sh
+python3 -B verifyall66.py
+python3 -B replayall66.py
+python3 -B verifyaffine66.py
+python3 -B replayaffine66.py
+python3 -B checkall66.py
+python3 -B checkscale66.py
+python3 -B checkcross64.py
+python3 -B checkcommon60.py
+~~~
+
 ## Every even reduction in 64 orbitals
 
 [Eleven-page proof](all64.pdf) · [source](all64.md) · [tables](tables64.py) · [certificate](all64.json.gz) · [trace check](verifyall64.py) · [transfer replay](replayall64.py)
