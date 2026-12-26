@@ -2,6 +2,20 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## 72 orbitals through 34 particles and unequal cuts at 36 particles
+
+[Proof](cut72.pdf) · [Source](cut72.md) · [Tables](cutparams72.py) · [Certificates](cut72.json.gz) · [Outputs](checks72.txt) · [Log](logcut72.md) · [Selected activities](trace/cut72.jsonl)
+
+The new comparisons give 3206775/1798 at 16/18 and 4061915/1798 at 16/20. The 18/18 cut remains open here. Keep the archive compressed. With Python 3.10 or later and assertions enabled, run from this directory
+
+~~~sh
+python3 -B verifycut72.py
+python3 -B replaycut72.py
+python3 -B checkcut72.py
+~~~
+
+Optional additional checks are stationary72.py and sparse72.py. The replay can use gmpy2.
+
 ## All even cuts in 70 orbitals
 
 [Proof](close70.pdf) · [Source](close70.md) · [Final tables](closeparams70.py) · [Certificates](close70.json.gz) · [Output](checksclose70.txt) · [Log](logclose70.md) · [Selected actions](trace/close70.jsonl)
