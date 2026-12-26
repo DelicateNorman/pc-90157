@@ -2,6 +2,20 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts through 38 fermions in 70 orbitals
+
+[Proof](extend70.pdf) · [Source](extend70.md) · [New tables](extra70.py) · [Certificates](extend70.json.gz) · [Output](checksextend70.txt) · [Log](logextend70.md) · [Selected steps](trace/extend70.jsonl)
+
+We finish 18/20 at 38 particles and prove all the remaining nonmiddle cases at 40 particles. The 20/20 cut is left open. The argument continues the [preceding induction](cut70.pdf). Run from the repository root with Python 3.10 or later and assertions enabled.
+
+~~~sh
+python3 -B verifyextend70.py
+python3 -B replayextend70.py
+python3 -B checkextend70.py
+~~~
+
+For additional checks run stationextra70.py, sparseextra70.py and auditextend70.py. The replay can use gmpy2. The commands below for the earlier rows are unchanged.
+
 ## All even cuts through 36 fermions in 70 orbitals
 
 [Proof](cut70.pdf) · [Source](cut70.md) · [Tables](cutparams70.py) · [Certificates](cut70.json.gz) · [Verification output](checks70.txt) · [Log](log70.md) · [Selected actions](trace/cut70.jsonl)

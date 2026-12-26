@@ -1,0 +1,13 @@
+{"timestamp": "2026-12-26T16:47:18.922039+00:00", "event": "Extended the prefix price exploration for 18/20."}
+{"timestamp": "2026-12-26T16:47:41.633847+00:00", "event": "Refitted the high-end parameters and compared weights."}
+{"timestamp": "2026-12-26T16:48:26.014474+00:00", "event": "Selected the six contiguous intervals for 18/20."}
+{"timestamp": "2026-12-26T16:49:34.431898+00:00", "event": "Checked the first five candidates in trace coordinates."}
+{"timestamp": "2026-12-26T16:52:42.451315+00:00", "event": "Explored longer prefix estimates for larger cases."}
+{"timestamp": "2026-12-26T17:01:59.435652+00:00", "event": "Rejected the initial 18/22 candidate after failed cap tests."}
+{"timestamp": "2026-12-26T17:03:20.762958+00:00", "event": "Switched to the earlier cap choice with damped fits."}
+{"timestamp": "2026-12-26T17:06:01.389587+00:00", "event": "Identified insufficient direct interval precision."}
+{"timestamp": "2026-12-26T17:07:53.409631+00:00", "event": "Rechecked the tightened grid."}
+{"timestamp": "2026-12-26T17:34:02.086151+00:00", "event": "Separated the extension data from the previous version."}
+{"timestamp": "2026-12-26T17:35:50.553218+00:00", "event": "Checked all new terminal records in transfer coordinates."}
+{"timestamp": "2026-12-26T17:36:56.435651+00:00", "event": "Completed modified-input tests."}
+{"timestamp": "2026-12-26T17:41:41.942199+00:00", "event": "Typeset the proof."}

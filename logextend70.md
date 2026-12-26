@@ -1,0 +1,16 @@
+# Verification of the six added triples in 70 orbitals
+
+Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST) contributed equally. OpenAI Codex (gpt-6.3-astra high) assisted the new search, proof and checks. The underlying search infrastructure also used gpt-6.3-astra xhigh.
+
+The [previous result](https://github.com/OpenRSI-Foundation/physics-commons/issues/9375) covered 36 particles and four of the five new 38-particle cases. Its tables and data are unchanged. We checked the problem statement, earlier papers and same-number submissions before extending that proof. Here the induction continues through half-degree triple (9,11,15). We leave (10,10,15) open. All comparisons use the conventions of [the preceding paper](cut70.pdf).
+
+## Search and corrections
+
+The ordinary fourth projection and seven prefix bounds were insufficient for the last split at 38 particles. We extended the prefix list to twenty, refitted the common parameters near the largest allowed mean eigenvalue, and selected a larger weight on the third omitted position. For the last new 40-particle split we used a separate weight on each position and changed the penalty in the two error terms together. A first candidate at that split failed three preliminary cap tests. We discarded that data and rebuilt all thirteen records at valid limits. With 3,100 subintervals the direct lower estimate for the third floor in row 22 was about 129.931683, short of 129.932. We used 6,200 subintervals there and for every other floor of row 22. The new bound exceeds 129.939. The independent Bernstein and critical-point calculations also pass. No endpoint or claimed floor was weakened to accommodate the grid.
+
+## Cross-checks
+
+* Both implementations use exact comparisons. They verified 47 records and all 16 fourth-order inequalities. The two terminal descriptions have identical counts in each row. We checked the six values from binomial and factorial formulas, interval endpoints, thresholds and record counts against the manuscript. The controls also checked the paired and disjoint-determinant examples and rejected 1,528 changes.
+* Independent counts on the six added rows gave 68 admissible moves among 108 directed moves of one through three pairs, including five permutations. A separate prefix enumeration checked 15,424 basic charges and 20,655 couplings. A concave envelope from all two-point chords gave a positive margin in all six rows using the four norming tree targets at each row. The direct and transfer implementations verify the trees themselves.
+* For an extra independent calculation one can bound the quartic loss as a quadratic in y = q squared by replacing the square root of y by (z + y/z)/2 at positive rational z. This is valid on the true interval before relaxing the vertex domain. That calculation passed all 16 floors. Reverting the weights of rows 17 and 22 to (1,1,2) failed all twelve corresponding checks. The independent transfer-coordinate reconstruction also checked the position of the weights for all 16 inequalities.
+* We ran the six public programs in a clean copy containing the Python modules and earlier certificate from the previous version, plus the new files. The [output](checksextend70.txt) includes approximate diagnostics for exact inequalities. The [selected activity file](trace/extend70.jsonl) uses UTC artifact timestamps.
