@@ -998,3 +998,12 @@ Selected operation summaries continue at step 15138. Numerical search is unneces
 * 06:12–06:19. Corrected a test count for the fourth move list. Verified 21 paired spectra and 117 move quantities. Checked odd self-transfer weights and mixed removal signs on determinants. The final package checks reject 264 alterations. Reproduced the commands from the repository root and reviewed the nine pages.
 
 The selected research summaries continue at step 15159. Search uses numerical optimization. Proof verification uses exact arithmetic. The general finite conjecture remains open here.
+
+## All even reductions in 58 orbitals
+
+* 26 December 2026, from 06:24 UTC. Enumerated the four triples left by the through-32 and 34-particle results. The first case used two additional prefix tests. Both coordinates verified all the prices for that case.
+* Compared three lifting estimates and optimized the error and third-projection coefficients. Replaced the constant bound on the contracted square by an affine upper bound retaining the unused variance and remainder. In the final triple the first two lifts allow stronger hypotheses for a second pair of lifts.
+* Recovered 16 integer certificates. Verified the six sets of scalar inequalities by rational boxes and by Bernstein coefficients, and the four odd purity bounds by two transfer calculations. Rechecked the complete prefix and terminal data independently. Corrected a control count to include the three-pair permutation at (8,10,11).
+* Ran all checks again from the repository root. All 70 unordered triples and all 85 combinations of branch flags are covered. The controls reject 540 certificate changes and 22 changes to the cases or scalar bounds.
+
+Selected timestamped operations and outputs continue from step 15183. The numerical search is auxiliary. See all58.pdf and the exact checks for the proof. This result concerns a fixed dimension.

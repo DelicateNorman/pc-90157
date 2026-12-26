@@ -2,6 +2,24 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even reductions in 58 orbitals
+
+[Seven-page proof](all58.pdf) · [source](all58.md) · [certificate](all58.json.gz) · [parameters](data58.py) · [trace check](verifyall58.py) · [transfer replay](replayall58.py)
+
+At binomial trace, the maximum for retaining $2k$ of $2n$ fermions is $\binom{n}{k}\binom{29-n+k}{k}/\binom{29}{k}$ for $1\le k<n<29$. Four new triples complete the dimension. The proof also classifies maximizers in those cases. The general finite problem remains open here.
+
+Keep the compressed certificate and earlier modules in place. Use Python 3.10+ with assertions enabled. The first two commands check the proof including the scalar estimates, which can also be run separately. The remaining commands run coverage and error controls and the earlier mixed-map examples. NumPy is needed for the last command. The transfer replay can use gmpy2 for speed.
+
+~~~sh
+python3 -B verifyall58.py
+python3 -B replayall58.py
+python3 -B verifyrates58.py
+python3 -B replayrates58.py
+python3 -B checkscope58.py
+python3 -B checkall58.py
+python3 -B checkodd58.py
+~~~
+
 ## Every even cut of 34 fermions in 58 orbitals
 
 [Nine-page proof](full58.pdf) · [source](full58.md) · [certificate](full58.json.gz) · [direct check](verifyfull58.py) · [transfer replay](replayfull58.py)
