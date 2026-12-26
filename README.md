@@ -2,11 +2,25 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts through 40 fermions in 70 orbitals
+
+[Proof](middle70.pdf) · [Source](middle70.md) · [Row 23](midparams70.py) · [Certificates](middle70.json.gz) · [Output](checksmiddle70.txt) · [Log](logmiddle70.md) · [Selected actions](trace/middle70.jsonl)
+
+Two projections in the fourth-order estimate give 62106440/18879 at 20/20 and 20/30. This completes the 40-particle step. Run from the repository root with Python 3.10 or later and assertions enabled.
+
+~~~sh
+python3 -B verifymiddle70.py
+python3 -B replaymiddle70.py
+python3 -B checkmiddle70.py
+~~~
+
+For additional checks run stationmid70.py, columnmid70.py, sparsemid70.py and auditmiddle70.py. All prior commands below are unchanged.
+
 ## All even cuts through 38 fermions in 70 orbitals
 
 [Proof](extend70.pdf) · [Source](extend70.md) · [New tables](extra70.py) · [Certificates](extend70.json.gz) · [Output](checksextend70.txt) · [Log](logextend70.md) · [Selected steps](trace/extend70.jsonl)
 
-We finish 18/20 at 38 particles and prove all the remaining nonmiddle cases at 40 particles. The 20/20 cut is left open. The argument continues the [preceding induction](cut70.pdf). Run from the repository root with Python 3.10 or later and assertions enabled.
+We finish 18/20 at 38 particles and prove all the remaining nonmiddle cases at 40 particles. The later paper above resolves the 20/20 cut. The argument continues the [preceding induction](cut70.pdf). Run from the repository root with Python 3.10 or later and assertions enabled.
 
 ~~~sh
 python3 -B verifyextend70.py

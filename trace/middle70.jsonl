@@ -1,0 +1,14 @@
+{"timestamp": "2026-12-26T17:36:35.242833+00:00", "event": "Compared penalties by position."}
+{"timestamp": "2026-12-26T17:52:38.571637+00:00", "event": "Tested sensitivity to hypothetical mean bounds."}
+{"timestamp": "2026-12-26T17:53:00.525454+00:00", "event": "Compared the individual error contributions."}
+{"timestamp": "2026-12-26T17:55:26.121235+00:00", "event": "Tested orthogonal projections."}
+{"timestamp": "2026-12-26T17:55:27.685222+00:00", "event": "Compared common penalties."}
+{"timestamp": "2026-12-26T17:55:55.476990+00:00", "event": "A short search missed the initial interval."}
+{"timestamp": "2026-12-26T17:57:13.958333+00:00", "event": "Selected seven intervals and six lower bounds."}
+{"timestamp": "2026-12-26T17:57:39.701117+00:00", "event": "Obtained the terminal records."}
+{"timestamp": "2026-12-26T17:57:51.566018+00:00", "event": "Isolated the critical points."}
+{"timestamp": "2026-12-26T17:58:09.863865+00:00", "event": "Verified the trace certificates."}
+{"timestamp": "2026-12-26T17:58:22.121762+00:00", "event": "Verified the transfer certificates."}
+{"timestamp": "2026-12-26T17:59:31.593181+00:00", "event": "Repeated the independent complex column checks."}
+{"timestamp": "2026-12-26T18:00:10.378856+00:00", "event": "Tested corrupted data in a clean copy."}
+{"timestamp": "2026-12-26T18:04:59.113440+00:00", "event": "Typeset and checked the proof."}
