@@ -1087,3 +1087,12 @@ Selected timestamped operations continue at step 15415. The four exceptional tri
 * Independently checked the four tables and the six ordered amplitudes, 5001 high-precision scalar tests and 21004 rational vertex tests with repeats. Lowering 15 to 12 fails on this relaxed majorant. This does not establish an optimal constant or exhibit a physical counterexample.
 
 Selected operations start at step 15495. The remaining triples in this dimension are (9,10,14), (9,11,13) and (10,10,13). The general finite question remains open in this work.
+
+## 26 December 2026 UTC. The weighted orbital inequality and (9,11,13)
+
+* Checked the statement, the previous two submissions, the finite conjecture and the particle and hole computation. Tried stronger mixed traces and closer overlap bounds. The previous moment comparison stalled. The new proof needs neither a tighter overlap tree nor the auxiliary mixed traces.
+* Retained the full matrix cross terms of the orbital lists with arbitrary nonnegative weights. Factoring the diagonal of the resulting kernel controls the weighted sum over eigenvalues above 1/3. Split the residual weights into a low part bounded by one-body contraction and a high part bounded by the new inequality. Separating the first mode then gives 14 + 1.8 R for the projected norm squared whenever R is at most 80.
+* Used the paired denominator from the start, the upper factors on unresolved moves and the new sharp row 19. Rechecked 18 destinations, three self products and six paired spectra. The two checks verified all eleven price records, with 4922 positive pivots. The controls rejected 374 corruptions. All three previous row 19 outputs were reproduced byte for byte.
+* Checked the norm identity, both cross terms and the weighted bound on 31 complex ensembles including seven with multiple modes above 1/3. Checked the kernel algebra on 8000 rational inputs and sampled the scalar endpoints at 10001 values with 90-digit arithmetic. The proof uses exact intervals and an independent Bernstein expansion.
+
+Selected operations start at step 15517. This leaves (9,10,14) and (10,10,13) without an exact value in this dimension.

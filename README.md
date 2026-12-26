@@ -2,6 +2,21 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Sharp 18/22, 18/26 and 22/26 cuts in 66 orbitals
+
+[Four-page proof](wmean66.pdf) · [source](wmean66.md) · [parameters](wtables66.py) · [certificate](wmean66.json.gz) · [trace check](verifywmean66.py) · [transfer check](replaywmean66.py) · [altered records](checkwmean66.py) · [complex ensemble tests](checkorbital66.py)
+
+At binomial trace the exact maximum is 5842424/2697 in all six orders. The key lemma bounds a weighted sum of one-body matrices for the modes above 1/3 of an ensemble with mean one-body matrix I/3. Use it on the remaining spectrum after separating the top mode. This resolves row 16 of [the earlier comparison](all66.pdf). With row 19 below we have 89 exact triples out of 91 and 487 of the 496 ordered choices. The remaining triples are (9,10,14) and (10,10,13).
+
+Run the checks in the next section for the previous results. Use Python 3.10+ with assertions enabled for the new checks. The first two independently verify the spectral data, scalar estimates and eleven records. The third checks the six paired spectra, the moves and 374 corruptions. The fourth requires NumPy and tests the weighted calculation with complex coefficients.
+
+~~~sh
+python3 -B verifywmean66.py
+python3 -B replaywmean66.py
+python3 -B checkwmean66.py
+python3 -B checkorbital66.py
+~~~
+
 ## Sharp 20/22, 20/24 and 22/24 cuts in 66 orbitals
 
 [Four-page proof](sharp66.pdf) · [source](sharp66.md) · [parameters](sharptables66.py) · [certificate](sharp66.json.gz) · [direct check](verifysharp66.py) · [replay](replaysharp66.py) · [controls](checksharp66.py)
