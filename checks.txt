@@ -4667,3 +4667,14 @@ mixed tensors, nonzero, nonzero exceptional 159 137 32
 disk cross terms, conjugation errors detected 128 122
 tangent tests, outside-range failures 4004 1
 outside saturation tests 2
+
+python3 -B verifytwenty56.py
+direct (865, 234, 405, 116, ((83, 851), 1183, Fraction(79776437158051, 52500000000000000), [2, 2, 2, 3, 3, 3], (Fraction(671050829, 6174000000), Fraction(117573, 98000), Fraction(448462081, 686000000), Fraction(7121707, 8820000), Fraction(148723, 98000), Fraction(6607, 84000), Fraction(9, 56), Fraction(89, 280))))
+python3 -B replaytwenty56.py
+transfer (865, 234, 405, 116, ((83, 851), (mpq(1595536220387419811,1050000000000000000000), 1183), mpq(1377117092308429445048609,11901468392388379854000000)))
+python3 -B checktwenty56.py
+paired rows 865
+moves 40
+zero outside count, free slope checked
+polarization 36
+rejected 92

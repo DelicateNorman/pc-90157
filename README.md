@@ -2,6 +2,20 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## The 16/20 and 20/20 splits in 56 orbitals
+
+[Proof](twenty56.pdf) · [source](twenty56.md) · [certificate](twenty56.json.gz) · [direct check](verifytwenty56.py) · [transfer replay](replaytwenty56.py) · [controls](checktwenty56.py)
+
+The exact maximum at binomial trace is 495924/805 for 36 particles retaining 16 or 20, and for 40 retaining 20. This uses the result of [#8488](https://github.com/OpenRSI-Foundation/physics-commons/issues/8488) below. The half-degrees (9,9,10) remain open here.
+
+Keep the preceding modules and leave the certificate compressed. Use Python 3.10+ with assertions enabled from the repository root. The first two commands verify the proof. The last runs controls. The optional gmpy2 package speeds up the replay.
+
+~~~sh
+python3 -B verifytwenty56.py
+python3 -B replaytwenty56.py
+python3 -B checktwenty56.py
+~~~
+
 ## Every even split of 34 fermions in 56 orbitals
 
 [Proof](sharp56.pdf) · [source](sharp56.md) · [certificate](sharp56.json.gz) · [direct check](verifysharp56.py) · [transfer replay](replaysharp56.py) · [controls](checksharp56.py) · [outside tests](checkdisk56.py)

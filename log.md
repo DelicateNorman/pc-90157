@@ -972,3 +972,11 @@ The selected research operations continue at step 15098. All times are UTC. The 
 * 05:01 onward. Tested the complex identity on 128 examples, including zeros. Omitting conjugation failed 122 times. Tested all four tangents and an invalid fifth one. Checked the original trace convention, the paired spectra and the scope of the prior and asymptotic results. Inspected the five pages and repeated both proofs and the controls, including 120 rejected changes, from the package root.
 
 The selected operation summaries continue at step 15111. The exact comparison is for the stated finite dimension and cuts.
+
+## Half-degrees (8,10,10) in dimension 56
+
+* 26 December 2026, 05:07–05:09 UTC. Tested both remaining triples. For (8,10,10) kept the diagonal equality after polarization and excluded the two one-pair moves to (9,9,10). A joint squared amplitude cap of .35 sufficed with ten prefix moves.
+* 05:10–05:12. Checked 1183 primitive components and the exact comparison in two coordinates. An attempted mutation changed a free slope at zero outside count. Both calculations confirm this has no effect. The final controls change an active constant there and reject 92 mutations. Repeated the calculations from the package root.
+* 05:13–05:14. Checked the typeset proof, the new dependence on the (8,9,11) theorem, all 65 sorted triples, the three traces and the transfer ratios independently. The remaining (9,9,10) case is excluded from this claim.
+
+Selected research operations continue at step 15126.
