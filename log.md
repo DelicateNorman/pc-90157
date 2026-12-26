@@ -946,3 +946,12 @@ The timestamped operation summary starts at step 15059. It includes the earlier 
 * 26 December 2026, 03:46–03:48 UTC. The exact 16/18 bound did not follow from the previous mean comparison. Tested a threshold of 101/100 of the paired value, with all three swaps charged at ratio one. Discarded an exploratory prefix fit using a move to the unresolved triple (8,10,10). With only four permitted one-pair comparisons the .38 overlap bound was insufficient at the chosen mean cutoff. The .37 tree gave a margin just over .001.
 * 03:48–03:50 UTC. Checked all moves, the lower bound in the Gram matrices, and the three complementary normalizations. Two exact runs give 114 cancellations and 397 positive pivots. The second calculation uses the explicit 1183 primitive components and checks all mode counts from 2 to 1540. The controls reject 58 changes.
 * 03:51–03:52 UTC. Read the four-page proof and checked the package against the saved outputs. The upper bound is strict. The exact middle split remains open here. The research operation summary continues at step 15074.
+
+## A smaller gap at 16/18 in 56 orbitals
+
+* 26 December 2026, 04:08–04:15 UTC. Explored higher transfers, a covariance constraint in four outside orbitals and coupled active spaces. The last approach was tested by linear cuts and a second-order cone calculation. It is not needed in the certificate.
+* 04:16–04:24 UTC. Compared weighted prefixes, sector norming and smaller spectral cutoffs. Retained the inequality for the paired line on 26 active pairs and added two-pair comparisons to the prefix tests. The two-mode case uses the larger eigenvalue to control both cross terms.
+* 04:24–04:27 UTC. Checked the 403/400 contradiction independently in raw and transfer variables. The prefix margins exceed .00034. Two checks of 398 coupling coefficients agree with a third count of disjoint assignments. Tested bad constants, changed prices and broken multipliers. Numerical checks included the failure of a Hermitian replacement in the outside product inequality.
+* 04:27–04:30 UTC. Reviewed the five-page proof, rechecked the posted lower cases and ran the four checks from the repository. This improves the previous upper bound and does not resolve whether the paired trial is sharp.
+
+Selected research operations continue at step 15084. The full numerical search is unnecessary to check the proof.

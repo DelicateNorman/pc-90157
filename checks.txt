@@ -4619,3 +4619,16 @@ python3 -B checkpercent56.py
 paired rows 855
 moves 37
 rejected 58
+
+Four outside orbitals and the 403/400 bound in 56 orbitals (cov56)
+python3 -B verifycov56.py
+direct (855, 228, 397, 114, ((60, 584), 1183, Fraction(3426487269313, 10000000000000000), [2, 2, 2, 3, 3, 3], 398, (Fraction(577301, 126000000), Fraction(2343, 2000), Fraction(18183187, 42000000), Fraction(2117629, 3150000), Fraction(20581, 14000), Fraction(6317, 105000), Fraction(9, 56), Fraction(209, 700))))
+python3 -B replaycov56.py
+transfer (855, 228, 397, 114, ((60, 584), (mpq(8566441211002497,25000000000000000000), 1183), mpq(16088073620146371901,2996333852286726000000), (398, mpq(1,9025))))
+python3 -B checkcov56.py
+paired rows 855
+moves 37
+rejected 74
+python3 -B checkoutside56.py
+outside frames, conjugation errors detected 192 51
+assignment counts 398
