@@ -2,6 +2,23 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even cut of 34 fermions in 62 orbitals
+
+[Seven-page proof](full62.pdf) · [source](full62.md) · [certificate](full62.json.gz) · [trace check](verifyfull62.py) · [transfer replay](replayfull62.py)
+
+At binomial trace the sharp maxima for 10/24, 12/22, 14/20 and 16/18 are 1142128/2697, 1757120/2697, 3865664/4495 and 2657644/2697 respectively. The theorem also includes their complementary formulations. The last two cases use a common primitive test with a centered one-body difference for unevenly spaced degrees.
+
+Use Python 3.10+ with assertions enabled. Keep the certificate compressed and leave the earlier modules in place. The first two commands include the scalar checks. The next two run them separately. The last two check scope, spectra, error detection and the common identity in small examples. The last command needs NumPy. gmpy2 is optional for speed.
+
+~~~sh
+python3 -B verifyfull62.py
+python3 -B replayfull62.py
+python3 -B verifymean62.py
+python3 -B replaymean62.py
+python3 -B checkfull62.py
+python3 -B checkcommon60.py
+~~~
+
 ## Sharp values for all even cuts in 60 orbitals
 
 [Seven-page proof](all60.pdf) · [source](all60.md) · [certificate](all60.json.gz) · [trace check](verifyall60.py) · [transfer replay](replayall60.py)

@@ -1042,3 +1042,12 @@ Selected operations and outputs continue at step 15277. See cuts38.pdf. The exce
 * Verified the leading estimate with 52 prefix leaves and 7482 pivots. The 64-digit interpolation cross-check gives a gap greater than .002. Audited the proof constants, all 406 ordered cuts and the individual case positions. Ran all six programs at the repository root, including 202 rejected changes, six paired spectra, 42 move quantities and 18 complex tests. The six single-block examples have zero primitive part. All three product and gain terms were nonzero in the other twelve. Also checked the double contraction independently on twelve general primitive tests.
 
 Selected operations and outputs continue at step 15300. The exact theorem is for 60 orbitals. The general finite problem remains open.
+
+## Every even cut of 34 fermions in 62 orbitals
+
+* 26 December 2026 UTC. Reduced the 34-particle problem to four triples with largest half-degree 14. Verified the 10/24 case using basic prefix bounds. Tighter overlap caps and higher transfer orders alone did not close 12/22. Used norming trees for one to three outside pairs for the last three triples.
+* Adapted the common primitive comparison to unevenly spaced degrees. Optimized the coefficients and used a single contracted-square bound for 14/20 and 16/18. Established three individual second-moment bounds and two mean spectral bounds separately before using each common estimate.
+* The first transfer replay failed on the two final records. Eliminating a centered density had changed coefficients by a combination of the three one-body equations. Restored these coefficients, checked the two expansions term by term and verified the original unaltered integer prices. Tested the identity separately on 1000 rational examples.
+* Verified 14 records in both coordinate systems and 147 prefix leaves with 21744 positive pivots. The scalar estimates passed interval and Bernstein tests. Independent interpolation at 80 decimal digits gave a minimum margin above .002. Checked 24 paired spectra and 103 transfer quantities and rejected 476 alterations. Ran the six commands at the repository root.
+
+Selected operations and outputs continue at step 15317. The proof covers every even cut of 34 particles and the eight displayed complementary formulations. Other cases in this dimension remain outside the new claim.
