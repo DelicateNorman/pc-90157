@@ -4609,3 +4609,13 @@ moves 31
 rejected 50
 python3 -B checkorbitmean56.py
 mixtures with unequal individual cross terms 36 errors below 1e-10
+
+56 orbitals, 16/18, 16/22 and 18/22 (percent56)
+python3 -B verifypercent56.py
+direct (855, 228, 397, 114, ((60, 584), 378, Fraction(628428331199, 625000000000000), [2, 2, 2, 3, 3, 3], (Fraction(76327, 984375), Fraction(33401, 39375), Fraction(1074, 875), Fraction(521, 4200), Fraction(9, 56), Fraction(7, 20))))
+python3 -B replaypercent56.py
+transfer (855, 228, 397, 114, ((60, 584), (mpq(50274831923727957,50000000000000000000), 1183), mpq(615660607,7398562500)))
+python3 -B checkpercent56.py
+paired rows 855
+moves 37
+rejected 58

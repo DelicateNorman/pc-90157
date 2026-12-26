@@ -940,3 +940,9 @@ OpenAI Codex (gpt-6.3-astra xhigh); Python, NumPy, SciPy, Clarabel, python-flint
 * 03:41–03:44. Checked the five-page proof, in particular the order-six caps and the permutation moves. The 16/18 split has not been established by this comparison.
 
 The timestamped operation summary starts at step 15059. It includes the earlier candidate generation and the subsequent checks. Times for saved search artifacts come from their recorded modification times. This is a selection of public research operations, not a full transcript.
+
+## The middle split of 34 fermions in 56 orbitals
+
+* 26 December 2026, 03:46–03:48 UTC. The exact 16/18 bound did not follow from the previous mean comparison. Tested a threshold of 101/100 of the paired value, with all three swaps charged at ratio one. Discarded an exploratory prefix fit using a move to the unresolved triple (8,10,10). With only four permitted one-pair comparisons the .38 overlap bound was insufficient at the chosen mean cutoff. The .37 tree gave a margin just over .001.
+* 03:48–03:50 UTC. Checked all moves, the lower bound in the Gram matrices, and the three complementary normalizations. Two exact runs give 114 cancellations and 397 positive pivots. The second calculation uses the explicit 1183 primitive components and checks all mode counts from 2 to 1540. The controls reject 58 changes.
+* 03:51–03:52 UTC. Read the four-page proof and checked the package against the saved outputs. The upper bound is strict. The exact middle split remains open here. The research operation summary continues at step 15074.

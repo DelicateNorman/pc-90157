@@ -2,6 +2,20 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Within one percent for all even cuts of 34 fermions in 56 orbitals
+
+[Proof](percent56.pdf) · [source](percent56.md) · [certificate](percent56.json.gz) · [raw traces](verifypercent56.py) · [transfer replay](replaypercent56.py) · [controls](checkpercent56.py)
+
+The remaining split 16/18 has maximum at least 285532/483 and strictly below 7209683/12075. The same interval applies to 16/22 at 38 particles and 18/22 at 40 in 56 orbitals, with the binomial trace. Every other even split of 34 in 56 has the exact paired value by the earlier papers, including [the three unequal splits](https://github.com/OpenRSI-Foundation/physics-commons/issues/8477). The exact maximum for 16/18 is still open here.
+
+Run from the repository root with Python 3.10+ and assertions enabled. Leave the certificate compressed and keep earlier modules in place. See [outputs](checks.txt) and [work log](log.md).
+
+~~~sh
+python3 -B verifypercent56.py
+python3 -B replaypercent56.py
+python3 -B checkpercent56.py
+~~~
+
 ## Three unequal splits in 56 orbitals
 
 [Proof](mean56.pdf) · [source](mean56.md) · [certificate](mean56.json.gz) · [raw traces](verifymean56.py) · [transfer replay](replaymean56.py) · [controls](checkmean56.py) · [orbital tests](checkorbitmean56.py)
