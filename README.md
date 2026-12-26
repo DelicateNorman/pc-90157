@@ -2,11 +2,28 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
-## All even cuts in 60 orbitals within 0.8 percent
+## Sharp values for all even cuts in 60 orbitals
+
+[Seven-page proof](all60.pdf) · [source](all60.md) · [certificate](all60.json.gz) · [trace check](verifyall60.py) · [transfer replay](replayall60.py)
+
+The common maximum for 18/20, 18/22 and 20/22 at binomial trace is 10850216/10005. The only maximizing states in these cases are normalized pairing powers up to phase and orbital unitaries. This settles the last of the 75 sorted triples in 60 orbitals. The proof uses one primitive test for three lifted errors, together with the previously proved 16/22 and 22/22 result.
+
+Use Python 3.10+ with assertions enabled. Leave the certificate compressed and keep the earlier modules in place. The first two commands include the scalar checks. The next two run them separately. The last two check scope, spectra, error detection and the common identity. The final command needs NumPy. gmpy2 is optional for speed.
+
+~~~sh
+python3 -B verifyall60.py
+python3 -B replayall60.py
+python3 -B verifymean60.py
+python3 -B replaymean60.py
+python3 -B checkall60.py
+python3 -B checkcommon60.py
+~~~
+
+## Earlier 0.8 percent bound in 60 orbitals
 
 [Proof](cuts38.pdf) · [source](cuts38.md) · [certificate](cuts38.json.gz) · [constants](coeffs38.txt) · [case order](prices38.py) · [trace check](verifycuts38.py) · [transfer replay](replaycuts38.py)
 
-Of the 75 sorted triples, 74 now have sharp pairing values, including 16/22 and 22/22 at 16275324/16675. The three equivalent splits 18/20, 18/22 and 20/22 have common maximum at least 10850216/10005 and strictly below 455709072/416875. The latter is 126/125 times the former. All values use binomial trace.
+In this earlier calculation, 74 of the 75 sorted triples have sharp pairing values, including 16/22 and 22/22 at 16275324/16675. The three equivalent splits 18/20, 18/22 and 20/22 have common maximum at least 10850216/10005 and strictly below 455709072/416875. The latter is 126/125 times the former. All values use binomial trace.
 
 Leave the compressed data and earlier modules in place. Use Python 3.10+ with assertions enabled. The first two commands include the scalar checks. The next two run them separately. The last two check the proof order, spectra, transfer coefficients and rejection of altered inputs. gmpy2 is optional for speed.
 

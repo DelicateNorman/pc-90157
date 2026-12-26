@@ -1034,3 +1034,11 @@ Selected operations and outputs continue at step 15253. See cuts36.pdf for the p
 * A test changing the coefficient on permutations showed that checking only the resulting prefix inequality did not guarantee its provenance. Added a separate test of the destination and coefficient for every move. Fixed a missing import in the new control and reran it. The six repository commands include 714 rejected changes, 9 paired spectra and 76 transfer quantities.
 
 Selected operations and outputs continue at step 15277. See cuts38.pdf. The exceptional triple is still open at the exact endpoint.
+
+## Sharp pairing at all even cuts in 60 orbitals
+
+* 26 December 2026 UTC. The earlier approach left (9,10,11) open. At the exact endpoint a trial error fit using the average second reduction improved all three residuals. Tested a weighted sum of the primitive third reductions against each of the three lifted errors. Chose the weights so that the two-body product uses only the mean and the one-body product uses a centered difference. The sum of the three one-body actions cancels the identity in the averaged Gram.
+* Used a single affine bound on the contracted square, with no spectral weight in either Cauchy estimate. Verified the scalar inequality by rational rectangle bounds and Bernstein subdivision. Recovered six integer records, five separate exclusions of threshold violations and one with the common comparison. Verified all six in raw traces and transfer coordinates. No factor from the earlier 0.8 percent bound is used.
+* Verified the leading estimate with 52 prefix leaves and 7482 pivots. The 64-digit interpolation cross-check gives a gap greater than .002. Audited the proof constants, all 406 ordered cuts and the individual case positions. Ran all six programs at the repository root, including 202 rejected changes, six paired spectra, 42 move quantities and 18 complex tests. The six single-block examples have zero primitive part. All three product and gain terms were nonzero in the other twelve. Also checked the double contraction independently on twelve general primitive tests.
+
+Selected operations and outputs continue at step 15300. The exact theorem is for 60 orbitals. The general finite problem remains open.
