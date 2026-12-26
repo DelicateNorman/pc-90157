@@ -1007,3 +1007,12 @@ The selected research summaries continue at step 15159. Search uses numerical op
 * Ran all checks again from the repository root. All 70 unordered triples and all 85 combinations of branch flags are covered. The controls reject 540 certificate changes and 22 changes to the cases or scalar bounds.
 
 Selected timestamped operations and outputs continue from step 15183. The numerical search is auxiliary. See all58.pdf and the exact checks for the proof. This result concerns a fixed dimension.
+
+## Every even cut of 34 fermions in 60 orbitals
+
+* 26 December 2026, from 06:50 UTC. Reduced the question to four triples after the earlier through-32 and eight-particle results. Recovered the first two exact comparisons using the basic prefix tests. The 14/20 split needed the strengthened prefix tests, followed by a comparison on the 20-form.
+* For 16/18, tested changes to lifting costs and the choice of input. Tightened the common overlap threshold to .400. Used the last input's one-body purity to restrict the leading direction. Interleaved the resulting mean bounds with successive variance and spectral remainder tests.
+* The first sampled scalar fits at degree 26 did not pass exact verification. Included the change of formula at 1.13, increased the quadratic majorants and checked all ten sets by exact subdivision and Bernstein coefficients. Computed 27 terminal records. Checked each group in two coordinate systems, including 91 norming leaves.
+* Ran all seven commands at the repository root. The controls check 24 paired spectra, 110 transfer quantities, and reject 784 alterations in total. Recomputed the mean majorants by interpolating every pair of nodes with 64-digit arithmetic as a numerical cross-check.
+
+Selected operations and outputs continue at step 15217. See full60.pdf for the exact argument. Other particle numbers in 60 orbitals are covered here only for the explicitly listed complementary splits.

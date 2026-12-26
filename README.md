@@ -2,6 +2,24 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Every even reduction of 34 fermions in 60 orbitals
+
+[Eight-page proof](full60.pdf) · [source](full60.md) · [certificate](full60.json.gz) · [parameters](data60.py) · [trace check](verifyfull60.py) · [transfer replay](replayfull60.py)
+
+At binomial trace the sharp maxima for 10/24, 12/22, 14/20 and 16/18 are 32368/87, 1229984/2175, 966416/1305 and 1691228/2001 respectively. The theorem includes the complementary splits listed in the proof. The last case conditions the mean two-body spectrum on the one-body purity of the 26-form.
+
+Keep the certificate compressed and the earlier modules in place. Use Python 3.10+ with assertions enabled. The first two commands include the scalar estimates. Commands three and four check them separately. The remaining controls test the cases, error detection and the mixed maps from the earlier 58-orbital proof. NumPy is needed for the last command. The transfer replay can use gmpy2 for speed.
+
+~~~sh
+python3 -B verifyfull60.py
+python3 -B replayfull60.py
+python3 -B verifyrates60.py
+python3 -B replayrates60.py
+python3 -B checkscope60.py
+python3 -B checkfull60.py
+python3 -B checkodd58.py
+~~~
+
 ## All even reductions in 58 orbitals
 
 [Seven-page proof](all58.pdf) · [source](all58.md) · [certificate](all58.json.gz) · [parameters](data58.py) · [trace check](verifyall58.py) · [transfer replay](replayall58.py)
