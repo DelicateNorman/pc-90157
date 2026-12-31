@@ -1,0 +1,19 @@
+{"timestamp": "2026-12-26T19:36:50.155140+00:00", "action": "Built the simultaneous overlap comparison at .504."}
+{"timestamp": "2026-12-26T19:37:15.250865+00:00", "action": "Generated basic prefix data for the middle split."}
+{"timestamp": "2026-12-26T19:38:52.036805+00:00", "action": "Constructed the four-outside-pair norming tree."}
+{"timestamp": "2026-12-26T20:58:07.968959+00:00", "action": "Produced a candidate final price identity with still unproved bounds."}
+{"timestamp": "2026-12-26T21:00:45.144596+00:00", "action": "Constructed the preliminary cubic cap record."}
+{"timestamp": "2026-12-31T05:02:07.491857+00:00", "action": "Detected a missing variable during the stronger-cap check."}
+{"timestamp": "2026-12-31T05:03:29.576117+00:00", "action": "Tested the revised spectral thresholds and the affine bound by Bernstein coefficients."}
+{"timestamp": "2026-12-31T05:10:01.941574+00:00", "action": "Recomputed both prefix thresholds by two methods."}
+{"timestamp": "2026-12-31T05:10:17.105437+00:00", "action": "Compared the affine bounds by interval bisection."}
+{"timestamp": "2026-12-31T05:10:22.369389+00:00", "action": "Retested both amplitude stages after correcting the cap check."}
+{"timestamp": "2026-12-31T05:12:32.667212+00:00", "action": "Verified the two sets of exact price identities."}
+{"timestamp": "2026-12-31T05:14:37.359085+00:00", "action": "Tested the fourth-order estimate near the high endpoint."}
+{"timestamp": "2026-12-31T05:18:02.287233+00:00", "action": "Compared costs of the three rows on both branches of all bands."}
+{"timestamp": "2026-12-31T05:32:27.061409+00:00", "action": "Checked the packaged overlap and prefix data in both constructions."}
+{"timestamp": "2026-12-31T05:33:37.158774+00:00", "action": "Checked preliminary and terminal cancellations in both bases."}
+{"timestamp": "2026-12-31T05:33:43.660716+00:00", "action": "Verified the spectral comparisons and six negative controls."}
+{"timestamp": "2026-12-31T05:33:55.289610+00:00", "action": "Independently evaluated the odd bounds and 36 comparisons using Bernstein subdivision."}
+{"timestamp": "2026-12-31T05:35:18.888854+00:00", "action": "Rechecked the strict inequalities with stationary point enclosures and verified prices."}
+{"timestamp": "2026-12-31T05:35:52.289551+00:00", "action": "Checked trial values, moves and rejection of corrupted records and false comparisons."}

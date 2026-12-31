@@ -2,11 +2,17 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## All even cuts through 36 fermions in 72 orbitals
+
+[Proof](central72/central72.pdf) · [Source](central72/central72.md) · [Reproduction and outputs](central72/README.md) · [Log](central72/log.md)
+
+The sharp value at 18/18 is 60928725/25172. Permuting the three slots also gives the sharp values at 18/36 and 36/18 for 54 particles. Together with the previous proof below, this completes all even cuts through 36 fermions in this dimension.
+
 ## 72 orbitals through 34 particles and unequal cuts at 36 particles
 
 [Proof](cut72.pdf) · [Source](cut72.md) · [Tables](cutparams72.py) · [Certificates](cut72.json.gz) · [Outputs](checks72.txt) · [Log](logcut72.md) · [Selected activities](trace/cut72.jsonl)
 
-The new comparisons give 3206775/1798 at 16/18 and 4061915/1798 at 16/20. The 18/18 cut remains open here. Keep the archive compressed. With Python 3.10 or later and assertions enabled, run from this directory
+The new comparisons give 3206775/1798 at 16/18 and 4061915/1798 at 16/20. The separate central72 proof above treats 18/18. Keep the archive compressed. With Python 3.10 or later and assertions enabled, run from this directory
 
 ~~~sh
 python3 -B verifycut72.py

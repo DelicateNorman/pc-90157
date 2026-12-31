@@ -1,0 +1,4 @@
+trial, permutations, moves, odd bounds and lift coefficients agree
+v 6 56 pivots 476 nonzero 28 [(0, 2, 17), (0, 0, 1), (0, 0, 4), (0, 2, 1)]
+u 6 56 pivots 476 nonzero 6 [(0, 2, 1), (0, 4), (0, 2, 4), (0, 2)]
+rejected 31 alterations and false inequalities
