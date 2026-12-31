@@ -1,0 +1,2 @@
+7194 floor 33681 in thousandths, verified lower bound 33.740945702735154
+7346 floor 37284 in thousandths, verified lower bound 37.34399631075247

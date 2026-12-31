@@ -2,6 +2,12 @@
 
 Partial result for [PC-90157](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90157) · [submission #2431](https://github.com/OpenRSI-Foundation/physics-commons/issues/2431). Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions.
 
+## Six further triples in 72 orbitals
+
+[Proof](more72/more72.pdf) · [Source](more72/more72.md) · [Reproduction and outputs](more72/README.md) · [Log](more72/log.md)
+
+The additional triples give 33 ordered cuts, including 10/28, 12/26 and 14/24 at 38 particles. They complete all 10- and 12-particle reductions at even particle counts in this dimension. The cuts 16/22 and 18/20 at 38 particles remain outside the result.
+
 ## All even cuts through 36 fermions in 72 orbitals
 
 [Proof](central72/central72.pdf) · [Source](central72/central72.md) · [Reproduction and outputs](central72/README.md) · [Log](central72/log.md)

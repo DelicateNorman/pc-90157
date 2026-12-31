@@ -1,0 +1,8 @@
+(5, 14, 17) value 3249/4 paired (840, 6) moves 24
+(6, 13, 17) value 174363/124 paired (844, 6) moves 21
+(7, 12, 17) value 323817/155 paired (850, 6) moves 21
+rejected 98
+(5, 15, 16) value 18411/22 paired (870, 6) moves 28
+(6, 14, 16) value 92055/62 paired (856, 6) moves 27
+(6, 15, 15) value 515508/341 paired (884, 3) moves 28
+rejected 88

@@ -1,0 +1,17 @@
+{"timestamp":"2026-12-26T19:17:29.984Z","action":"Saved the overlap tree at .505 for the 14/24 cut."}
+{"timestamp":"2026-12-26T19:19:57.028Z","action":"Recorded the thresholds and prefix targets for the third 38-particle row."}
+{"timestamp":"2026-12-26T19:22:03.852Z","action":"Recorded the repeated-degree candidate parameters."}
+{"timestamp":"2026-12-26T19:26:50.289Z","action":"Saved the terminal price vector for the repeated-degree candidate."}
+{"timestamp":"2026-12-26T19:35:34.852Z","action":"Saved two fourth-order bounds and three spectral intervals for the 14/24 row."}
+{"timestamp":"2026-12-26T19:35:38.735Z","action":"Saved its last price record."}
+{"timestamp":"2026-12-31T05:41:09.464Z","action":"Assembled the 38-particle archive."}
+{"timestamp":"2026-12-31T05:50:00.922Z","action":"Assembled the archive for the remaining rows at 40 and 42 particles."}
+{"timestamp":"2026-12-31T05:58:48.919Z","action":"Recorded the independent check of induction, equal slots, hole self traces and odd bounds."}
+{"timestamp":"2026-12-31T06:07:44.956Z","action":"Completed the two-coordinate checks of batch 38."}
+{"timestamp":"2026-12-31T06:10:48.261Z","action":"Verified the two floors with separate critical point enclosures."}
+{"timestamp":"2026-12-31T06:11:57.133Z","action":"After correcting the diagonal normalization, reproduced the polarization entries in 90 comparisons."}
+{"timestamp":"2026-12-31T06:13:55.563Z","action":"Recorded 98 rejected changes for the first batch."}
+{"timestamp":"2026-12-31T06:33:40.006Z","action":"Completed batch 42 including the transfer check with equal degrees."}
+{"timestamp":"2026-12-31T06:35:35.556Z","action":"Compared tables against the archives and independently enumerated the odd bounds and cuts."}
+{"timestamp":"2026-12-31T06:37:40.937Z","action":"Built the paper with the extra comparison arguments."}
+{"timestamp":"2026-12-31T06:38:01.579Z","action":"Recorded 88 rejected changes for the second batch."}

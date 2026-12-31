@@ -1,0 +1,38 @@
+cut (5, 15, 16) costs
+verifycost72 ok
+replaycost72 ok
+cut (6, 14, 16) costs
+verifycost72 ok
+Bernstein minimum 5 0 300.26998695676525
+Bernstein minimum 5 1 3813.1075032975136
+replaycost72 ok
+cut (6, 15, 15) costs
+verifycost72 ok
+Bernstein minimum 6 0 331.2536883832603
+Bernstein minimum 6 1 8441.801697424078
+replaycost72 ok
+cut (5, 15, 16) records
+record 0 (870, 237, 412, 122)
+cut (6, 14, 16) records
+record 0 (856, 241, 411, 124)
+record 1 (856, 241, 411, 124)
+record 2 (856, 241, 411, 124)
+record 3 (856, 241, 411, 124)
+record 4 (856, 241, 411, 124)
+record 5 (856, 241, 411, 124)
+cut (6, 15, 15) records
+record 0 (884, 245, 422, 126)
+record 1 (884, 245, 422, 126)
+record 2 (884, 245, 422, 126)
+record 3 (884, 245, 422, 126)
+record 4 (884, 245, 422, 126)
+record 5 (884, 245, 422, 126)
+cut (5, 15, 16) head
+direct (17, 131) 755 0.003030551192057568
+transfer (17, 131) 755 0.0030305903261001487
+cut (6, 14, 16) head
+direct (21, 202) 755 0.00266540589899609
+transfer (21, 202) 755 0.002665408856055434
+cut (6, 15, 15) head
+direct (25, 228) 759 0.0020903455710251334
+transfer (25, 228) 759 0.0020904274799322356
